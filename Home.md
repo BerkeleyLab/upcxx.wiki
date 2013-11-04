@@ -1,8 +1,8 @@
 ### UPC\+\+ is a PGAS extension for C\+\+. ###
 
-Installing UPC\+\+ (upcxx)
+## Installing UPC\+\+ (upcxx) ##
 
-* Obtain the upcxx source code from the git repo
+###  1. Obtain the upcxx source code from the git repo ###
 
 ```
 #!sh
@@ -10,6 +10,4 @@ Installing UPC\+\+ (upcxx)
 ```
 
 
-
-* Install GASNet.  Please see GASNet installation instructions at: 
-https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation
+### 2. Install GASNet.  Please see https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation ###
