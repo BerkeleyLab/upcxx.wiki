@@ -1,35 +1,49 @@
 ## Obtain the GASNet source code ##
 
-1. Download the source tar ball from the GASNet website: http://gasnet.lbl.gov/
-   
-   ```
-   #!sh
-   tar zxvf GASNet.tar.gz
-   ```
-
-2. Checkout (clone) the repo from Bitbucket: https://bitbucket.org/berkeleylab/gasnet
-   
-   ```
-   #!sh
-   git clone git@bitbucket.org:berkeleylab/gasnet.git
-   ```
+* Download the source tar ball from the GASNet website: http://gasnet.lbl.gov/
+```
+#!sh
+     tar zxvf GASNet.tar.gz
+```
+* Checkout (clone) the repo from Bitbucket: https://bitbucket.org/berkeleylab/gasnet
+```
+#!sh
+     git clone git@bitbucket.org:berkeleylab/gasnet.git
+```
  
+Suppose *gasnet_src* is the path to the GASNet source code, *gasnet_build* is the directory for compiling GASNet and *gasnet_install* is the path where GASNet will be installed.
 
+
+## Bootstrap to create the configure script if it's not in the source dir ##
 ```
 #!sh
-
-tar zxvf GASNet.tar.gz
-## Suppose gasnet_src is the path to the GASNet source code
-cd gasnet_src
+     cd gasnet_src
+     ./Bootstrap
 ```
 
-3) Bootstrap to create the configure script
-./Bootstrap
-
-4) Configure 
+## Optional: create symbolic links for cross configure helper scripts if you need to cross compile GASNet ##
 ```
 #!sh
-
-tar zxvf GASNet.tar.gz
-cd gasnet
+     ln -s gasnet/other/contrib/cross-configure-bgq .           # for BG/Q
+     ln -s gasnet/other/contrib/cross-configure-crayxe-linux .  # for Cray XE or XK 
+     ln -s gasnet/other/contrib/cross-configure-crayxc-linux .  # for Cray XC
+     ln -s gasnet/other/contrib/cross-configure-intel-mic .     # for Intel MIC
 ```
+
+## Configure GASNet in an empty build directory ##
+```
+#!sh
+     cd ..  # back to the top dir
+     mkdir gasnet_build
+     cd gasnet_build
+     ../gasnet_src/configure --prefix=/path/to/gasnet_install CC=my_C_compiler CXX=my_C++_compiler
+```
+
+## Build GASNet ##
+```
+#!sh
+     make
+     make install
+```
+
+## Check GASNet Installation ##
