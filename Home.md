@@ -1,6 +1,6 @@
 ### UPC\+\+ is a PGAS extension for C\+\+. ###
 
-## Installing UPC\+\+ (upcxx) ##
+## Installing UPC\+\+ ##
 
 ###  1. Obtain the upcxx source code from the git repo ###
 
