@@ -11,7 +11,7 @@
      git clone git@bitbucket.org:berkeleylab/gasnet.git
 ```
  
-Suppose *gasnet_src* is the path to the GASNet source code, *gasnet_build* is the directory for compiling GASNet and *gasnet_install* is the path where GASNet will be installed.
+Suppose ***gasnet_src*** is the path to the GASNet source code, ***gasnet_build*** is the directory for compiling GASNet and ***gasnet_install*** is the path where GASNet will be installed.
 
 
 ## Bootstrap to create the configure script if it's not in the source dir ##
@@ -24,10 +24,10 @@ Suppose *gasnet_src* is the path to the GASNet source code, *gasnet_build* is th
 ## Optional: create symbolic links for cross configure helper scripts if you need to cross-compile GASNet ##
 ```
 #!sh
-     ln -s gasnet/other/contrib/cross-configure-bgq .           # for BG/Q
-     ln -s gasnet/other/contrib/cross-configure-crayxe-linux .  # for Cray XE or XK 
-     ln -s gasnet/other/contrib/cross-configure-crayxc-linux .  # for Cray XC
-     ln -s gasnet/other/contrib/cross-configure-intel-mic .     # for Intel MIC
+     ln -s other/contrib/cross-configure-bgq .           # for BG/Q
+     ln -s other/contrib/cross-configure-crayxe-linux .  # for Cray XE or XK 
+     ln -s other/contrib/cross-configure-crayxc-linux .  # for Cray XC
+     ln -s other/contrib/cross-configure-intel-mic .     # for Intel MIC
 ```
 Please see http://upc.lbl.gov/download/berkeley_upc-2.18.0/docs/README.crosscompile for more info about cross-compiling Berkeley UPC and GASnet
 
@@ -39,7 +39,7 @@ Please see http://upc.lbl.gov/download/berkeley_upc-2.18.0/docs/README.crosscomp
      cd gasnet_build
      ../gasnet_src/configure --prefix=/path/to/gasnet_install CC=my_C_compiler CXX=my_C++_compiler
 ```
-Different platforms and software environments may require using different GASNet configure options.  And here are some examples for common platforms:
+Different platforms and software environments may require using different GASNet configure options.  And here are some ***examples*** for common platforms:
 
 * Linux with Intel compilers 
 ```
