@@ -14,14 +14,14 @@
 Suppose ***gasnet_src*** is the path to the GASNet source code, ***gasnet_build*** is the directory for compiling GASNet and ***gasnet_install*** is the path where GASNet will be installed.
 
 
-## Bootstrap to create the configure script if it's not in the source dir ##
+## Bootstrap to create the configure script if it's not already in the source dir ##
 ```
 #!sh
      cd gasnet_src
      ./Bootstrap
 ```
 
-## Optional: create symbolic links for cross configure helper scripts if you need to cross-compile GASNet ##
+## Optional: create symbolic links for cross-configure helper scripts if you need to cross-compile GASNet ##
 ```
 #!sh
      ln -s other/contrib/cross-configure-bgq .           # for BG/Q
@@ -44,11 +44,14 @@ Different platforms and software environments may require using different GASNet
 * Linux with Intel compilers 
 ```
 #!sh
+~/gasnet_src/configure --prefix=$HOME/gasent_install --disable-aligned-segments CC=icc CXX=icpc
+## "--disable-aligned-segments" is generally needed for Linux systems.
 ```
 
 * Mac with Clang/LLVM compilers
 ```
 #!sh
+../gasnet_src/configure --prefix=/$HOME/gasnet_install CC=clang CXX=clang++ MPI_CC=mpicc MPI_CFLAGS=-I/Users/yzheng/work/mpich2-1.5_install/include MPI_LIBS="-L/Users/yzheng/work/mpich2-1.5_install/lib -lpmpich -lmpich -lopa -lmpl -lpthread"
 ```
 
 * NERSC Edison (Cray XC30)
