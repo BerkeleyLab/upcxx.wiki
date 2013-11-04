@@ -27,7 +27,8 @@ cd ..
 ## "bupc_path/opt/opt/include/aries-conduit/aries-seq.mak" for the
 ## GASNet aries conduit on Edison (Cray XC30).  Or use
 ## "gasnet_install_path/include/mpi-conduit/mpi-seq.mak" for the
-## GASNet mpi conduit.
+## GASNet mpi conduit.  
+## Change "-seq" to "-par" to use the thread-safe version of gasnet
 
 mkdir upcxx_build
 cd upcxx_build
