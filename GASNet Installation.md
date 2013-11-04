@@ -14,7 +14,7 @@
 Suppose ***gasnet_src*** is the path to the GASNet source code, ***gasnet_build*** is the directory for compiling GASNet and ***gasnet_install*** is the path where GASNet will be installed.
 
 
-### Bootstrap to create the configure script if it's not already in the source director ###
+### Bootstrap to create the configure script if it's not already in the source directory ###
 ```
 #!sh
      cd gasnet_src
