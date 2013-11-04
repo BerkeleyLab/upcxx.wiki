@@ -1,12 +1,14 @@
 ## Obtain the GASNet source code ##
 
 1. Download the source tar ball from the GASNet website: http://gasnet.lbl.gov/
+   
    ```
    #!sh
    tar zxvf GASNet.tar.gz
    ```
 
 2. Checkout (clone) the repo from Bitbucket: https://bitbucket.org/berkeleylab/gasnet
+   
    ```
    #!sh
    git clone git@bitbucket.org:berkeleylab/gasnet.git
