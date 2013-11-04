@@ -86,12 +86,12 @@ Please see http://gasnet.lbl.gov/dist/README for complete info about GASNet.
 
 ## Check GASNet Installation ##
 * go to *gasnet_install* and see if the header and library files are installed
-* go to *gasnet_build/xxx-conduit* and try to "make tests"   
+* go to *gasnet_build/xxx-conduit* and try to build and run tests   
 ```
 #!sh
-## build all the GASNet tests in a given mode
-make tests-seq  # or make tests-par  
+     ## build all the GASNet tests in a given mode
+     make tests-seq  # or make tests-par  
    
-## run all the GASNet tests in a given mode  
-make run-tests-seq  # or make tests-par   
+     ## run all the GASNet tests in a given mode  
+     make run-tests-seq  # or make run-tests-par   
 ```
