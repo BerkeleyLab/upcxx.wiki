@@ -1,4 +1,4 @@
-## Obtain the GASNet source code ##
+### Obtain the GASNet source code ###
 
 * Download the source tar ball from the GASNet website: http://gasnet.lbl.gov/
 ```
@@ -14,14 +14,14 @@
 Suppose ***gasnet_src*** is the path to the GASNet source code, ***gasnet_build*** is the directory for compiling GASNet and ***gasnet_install*** is the path where GASNet will be installed.
 
 
-## Bootstrap to create the configure script if it's not already in the source director ##
+### Bootstrap to create the configure script if it's not already in the source director ###
 ```
 #!sh
      cd gasnet_src
      ./Bootstrap
 ```
 
-## Optional: create symbolic links for cross-configure helper scripts if you need to cross-compile GASNet ##
+### Optional: create symbolic links for cross-configure helper scripts if you need to cross-compile GASNet ###
 ```
 #!sh
      ln -s other/contrib/cross-configure-bgq .           # for BG/Q
@@ -31,7 +31,7 @@ Suppose ***gasnet_src*** is the path to the GASNet source code, ***gasnet_build*
 ```
 Please see http://upc.lbl.gov/download/berkeley_upc-2.18.0/docs/README.crosscompile for more info about cross-compiling Berkeley UPC and GASnet
 
-## Configure GASNet in an empty build directory ##
+### Configure GASNet in an empty build directory ###
 ```
 #!sh
      cd ..  # back to the top dir
@@ -52,7 +52,7 @@ Different platforms and software environments may require using different GASNet
 ```
 #!sh
 ../gasnet_src/configure --prefix=/$HOME/gasnet_install CC=clang CXX=clang++ MPI_CC=mpicc MPI_CFLAGS=-I$HOME/mpich2-1.5_install/include MPI_LIBS="-L$HOME/mpich2-1.5_install/lib -lpmpich -lmpich -lopa -lmpl -lpthread"
-## The MPI flags are not needed if you don't use mpi-conduit or the configure can pick it up by itself
+## The MPI flags are not needed if you don't use mpi-conduit or configure can pick them up by itself.
 ## If you plan to use mpi-conduit, MPICH (or other MPI implemenation) needs to be installed first.
 ```
 
@@ -60,7 +60,7 @@ Different platforms and software environments may require using different GASNet
 ```
 #!sh
 ../gasnet_src/cross-configure-crayxc-linux --prefix=$HOME/gasnet_install
-## the cross-configure usually sets all options automatically since it's customized for the platform
+## the cross-configure usually sets all options automatically since it's customized for the platform.
 ```
 
 * NERSC Hopper (Cray XE6)
@@ -77,14 +77,14 @@ Different platforms and software environments may require using different GASNet
 
 Please see http://gasnet.lbl.gov/dist/README for complete info about GASNet.
 
-## Build GASNet ##
+### Build GASNet ###
 ```
 #!sh
      make
      make install
 ```
 
-## Check GASNet Installation ##
+### Check the GASNet Installation ###
 * go to *gasnet_install* and see if the header and library files are installed
 * go to *gasnet_build/xxx-conduit* and try to build and run tests   
 ```
