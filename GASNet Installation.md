@@ -5,7 +5,7 @@
 #!sh
      tar zxvf GASNet.tar.gz
 ```
-* Checkout (clone) the repo from Bitbucket: https://bitbucket.org/berkeleylab/gasnet
+* Or checkout (clone) the repo from Bitbucket: https://bitbucket.org/berkeleylab/gasnet
 ```
 #!sh
      git clone git@bitbucket.org:berkeleylab/gasnet.git
