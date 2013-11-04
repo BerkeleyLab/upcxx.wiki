@@ -14,7 +14,7 @@
 Suppose ***gasnet_src*** is the path to the GASNet source code, ***gasnet_build*** is the directory for compiling GASNet and ***gasnet_install*** is the path where GASNet will be installed.
 
 
-## Bootstrap to create the configure script if it's not already in the source dir ##
+## Bootstrap to create the configure script if it's not already in the source director ##
 ```
 #!sh
      cd gasnet_src
@@ -48,17 +48,32 @@ Different platforms and software environments may require using different GASNet
 ## "--disable-aligned-segments" is generally needed for Linux systems.
 ```
 
-* Mac with Clang/LLVM compilers
+* Mac with Clang/LLVM compilers with MPICH for the mpi-conduit
 ```
 #!sh
-../gasnet_src/configure --prefix=/$HOME/gasnet_install CC=clang CXX=clang++ MPI_CC=mpicc MPI_CFLAGS=-I/Users/yzheng/work/mpich2-1.5_install/include MPI_LIBS="-L/Users/yzheng/work/mpich2-1.5_install/lib -lpmpich -lmpich -lopa -lmpl -lpthread"
+../gasnet_src/configure --prefix=/$HOME/gasnet_install CC=clang CXX=clang++ MPI_CC=mpicc MPI_CFLAGS=-I$HOME/mpich2-1.5_install/include MPI_LIBS="-L$HOME/mpich2-1.5_install/lib -lpmpich -lmpich -lopa -lmpl -lpthread"
+## The MPI flags are not needed if you don't use mpi-conduit or the configure can pick it up by itself
+## If you plan to use mpi-conduit, MPICH (or other MPI implemenation) needs to be installed first.
 ```
 
 * NERSC Edison (Cray XC30)
+```
+#!sh
+../gasnet_src/cross-configure-crayxc-linux --prefix=$HOME/gasnet_install
+## the cross-configure usually sets all options automatically since it's customized for the platform
+```
 
 * NERSC Hopper (Cray XE6)
+```
+#!sh
+../gasnet_src/cross-configure-crayxe-linux --prefix=$HOME/gasnet_install
+```
 
 * ALCF Mira/Vesta (IBM BG/Q)
+```
+#!sh
+../gasnet_src/cross-configure-bgq --prefix=$HOME/gasnet_install
+```
 
 Please see http://gasnet.lbl.gov/dist/README for complete info about GASNet.
 
