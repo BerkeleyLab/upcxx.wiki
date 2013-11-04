@@ -44,11 +44,11 @@ Different platforms and software environments may require using different GASNet
 * Linux with Intel compilers 
 ```
 #!sh
-~/gasnet_src/configure --prefix=$HOME/gasent_install --disable-aligned-segments CC=icc CXX=icpc
+../gasnet_src/configure --prefix=$HOME/gasent_install --disable-aligned-segments CC=icc CXX=icpc
 ## "--disable-aligned-segments" is generally needed for Linux systems.
 ```
 
-* Mac with Clang/LLVM compilers with MPICH for the mpi-conduit
+* Mac with Clang/LLVM compilers and MPICH for the mpi-conduit
 ```
 #!sh
 ../gasnet_src/configure --prefix=/$HOME/gasnet_install CC=clang CXX=clang++ MPI_CC=mpicc MPI_CFLAGS=-I$HOME/mpich2-1.5_install/include MPI_LIBS="-L$HOME/mpich2-1.5_install/lib -lpmpich -lmpich -lopa -lmpl -lpthread"
