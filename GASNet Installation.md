@@ -1,9 +1,8 @@
-1. Obtain the GASNet source
-## Your title here... ##
+## Obtain the GASNet source ##
 
-Download from the tar ball from the GASNet website: http://gasnet.lbl.gov/
+1. Download from the tar ball from the GASNet website: http://gasnet.lbl.gov/
 
-Checkout (clone) the repo from Bitbucket: https://bitbucket.org/berkeleylab/gasnet
+2. Checkout (clone) the repo from Bitbucket: https://bitbucket.org/berkeleylab/gasnet
 
 2) 
 
