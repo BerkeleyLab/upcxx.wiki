@@ -6,7 +6,8 @@
 
 ```
 #!sh
-     git clone git@bitbucket.org:upcxx/upcxx.git
+     git clone git@bitbucket.org:upcxx/upcxx.git  ## using ssh protocol 
+     git clone https://bitbucket.org/upcxx/upcxx.git  ## using https protocol
 ```
 
 
@@ -38,4 +39,6 @@ make install
 
 ## Check the UPC++ installation
 cd /path/to/install
+## There should be some UPC++ example executables in bin.
+## include /path/to/install/include/upcxx.mak in the Makefile of your upcxx app.
 ```
