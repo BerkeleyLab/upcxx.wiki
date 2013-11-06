@@ -2,6 +2,11 @@
 
 ## Installing UPC\+\+ ##
 
+###  0. Prerequisite tools and packages ###
+* C and C\+\+ compilers, such as gcc/g\+\+, clang/clang\+\+, icc/icpc, xlc/xlC, cc/CC 
+* GNU make and autotools
+* Optional: MPI (e.g., MPICH) if you want to use the mpi-conduit in GASNet)
+
 ###  1. Obtain the upcxx source code from the git repo ###
 
 ```
