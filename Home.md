@@ -51,3 +51,5 @@ cd /path/to/install
 ## There should be some UPC++ example executables in bin.
 ## include /path/to/install/include/upcxx.mak in the Makefile of your upcxx app.
 ```
+
+### Contact: upcxx@googlegroups.com ###
