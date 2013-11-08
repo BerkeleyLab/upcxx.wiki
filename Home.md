@@ -11,7 +11,7 @@
 * C and C\+\+ compilers, such as gcc/g\+\+, clang/clang\+\+, icc/icpc, xlc/xlC, cc/CC 
 * GNU make and autotools (autoconf, automake and libtool)
 * Optional: MPI (e.g., MPICH or Open MPI) if you want to use the mpi-conduit in GASNet
-* Optional: doxygen if you want to build the documentation
+* Optional: [doxygen](http://www.stack.nl/~dimitri/doxygen/) if you want to build the documentation
 
 ###  1. Obtain the upcxx source code from the git repo ###
 
@@ -33,7 +33,7 @@ cd upcxx
 autoreconf -i
 cd ..
 
-## Run the configure script in the build directory and make
+## Run the configure script in the build directory
 ## /path/to/${conduit}-seq.mak is the absolute path to the GASNet
 ## Makefile fragment. E.g, use
 ## "bupc_path/opt/opt/include/aries-conduit/aries-seq.mak" for the
@@ -44,12 +44,37 @@ cd ..
 mkdir upcxx_build
 cd upcxx_build
 ../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install CXX=my_c++_compiler CC=my_c_compiler 
-make 
+
+```
+Here are some examples for common platforms:
+* Mac OS with clang compilers and GASNet mpi-conduit 
+```
+#!sh
+## mpicxx is the MPI C++ compiler wrapper
+../upcxx/configure --with-gasnet=$HOME/upc_runtime_install/opt/include/mpi-conduit/mpi-seq.mak --prefix=/tmp/upcxx_install CC=clang CXX=mpicxx
+```
+
+* NERSC Edison (Cray XC30)
+```
+#!sh
+ ../upcxx/configure --with-gasnet=/usr/common/ftg/upc/2.18.0/PrgEnv-intel-5.0.41-13.1.3.192/runtime/inst/opt/include/aries-conduit/aries-seq.mak --prefix=$HOME/upcxx_install CC=cc CXX=CC
+```
+Tips: You may use the pre-installed GASNet (part of Berkeley UPC) on NERSC systems by
+```
+#!sh
+module load bupc
+which upcc ## find out the installation path of BUPC
+## if the output is /usr/common/ftg/upc/2.18.0/PrgEnv-intel-5.0.41-13.1.3.192/runtime/inst/bin/upcc
+## then the gasnet path is /usr/common/ftg/upc/2.18.0/PrgEnv-intel-5.0.41-13.1.3.192/runtime/inst/opt/include/aries-conduit/aries-seq.mak
+## I.e., replace bin/upcc with opt/include/${conduit-name}/${conduit}-seq.mak
+```
+
+Don't forget to make and make install
+```
+#!sh
+make
 make install
 ```
-Different platforms and software environments may require using different GASNet configure options. And here are some examples for common platforms:
-
-
 
 ### 4. Check the UPC++ installation
 ``` 
