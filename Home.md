@@ -25,33 +25,31 @@
 ### 2. Install GASNet.  Please see https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation ###
 
 ### 3. Configure and build UPC\+\+ ###
-
+Generate the configure script 
 ``` 
 #!sh
-## Generate the configure script 
 cd upcxx
 autoreconf -i
 cd ..
+```
 
-## Run the configure script in the build directory
-## /path/to/${conduit}-seq.mak is the absolute path to the GASNet
-## Makefile fragment. E.g, use
-## "bupc_path/opt/opt/include/aries-conduit/aries-seq.mak" for the
-## GASNet aries conduit on Edison (Cray XC30).  Or use
-## "gasnet_install_path/include/mpi-conduit/mpi-seq.mak" for the
-## GASNet mpi conduit.  
-
+Create an empty build directory and run the configure script in it. 
+```
+#!sh
 mkdir upcxx_build
 cd upcxx_build
 ../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install CXX=my_c++_compiler CC=my_c_compiler 
-
+## "/path/to/${conduit}-seq.mak" is the absolute path to the GASNet Makefile fragment. 
+## E.g, "gasnet_install_path/include/mpi-conduit/mpi-seq.mak" for the GASNet mpi conduit.  
 ```
+
 Here are some examples for common platforms:
+
 * Mac OS with clang compilers and GASNet mpi-conduit 
 ```
 #!sh
 ## mpicxx is the MPI C++ compiler wrapper
-../upcxx/configure --with-gasnet=$HOME/upc_runtime_install/opt/include/mpi-conduit/mpi-seq.mak --prefix=/tmp/upcxx_install CC=clang CXX=mpicxx
+../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=upcxx_install CC=clang CXX=mpicxx
 ```
 
 * NERSC Edison (Cray XC30)
