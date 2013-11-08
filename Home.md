@@ -80,7 +80,10 @@ make install
 cd /path/to/upcxx_install
 ```
 
-There should be some UPC++ example executables in the "bin" directory.  You may run them as you would for MPI applications.  For example,
+There should be some UPC++ example executables in the "bin" directory.  
+
+## Running UPC++ applications
+You can run UPC++ executables as you would for MPI applications or GASNet applications.  For example,
 ```
 #!sh
 mpirun -np 4 ./hello
@@ -94,8 +97,27 @@ mpirun -np 4 ./app
 ```
 Please see GASNet documentation for complete info about available knobs.
 
+## Build you own UPC++ applications
 
-## include /path/to/install/include/upcxx.mak in the Makefile of your upcxx app.
+### 1. include <upcxx.h> in your code
 ```
+#!c++
+#include <upcxx.h>
+```
+
+### 2. include ***upcxx_install/include/upcxx.mak*** in the Makefile of your upcxx app.
+```
+#!make
+## Add the following line in the UPC++ application Makefile
+include $(UPCXX_INSTALL_DIR)/include/upcxx.mak
+
+## Example rule for compiling a UPC++ source file in your Makefile
+$(CXX) $(UPCXX_CXXFLAGS) -o $@ -c $<
+
+## Example rule for linking a UPC++ executable
+$(CXX) $(LDFLAGS) $(UPCXX_LDFLAGS) -o $@ $^ $(UPCXX_LDLIBS)
+```
+
+Please see upcxx/examples/matrixmul/Makefile for an example.
 
 ### Contact: upcxx@googlegroups.com ###
