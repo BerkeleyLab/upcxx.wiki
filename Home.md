@@ -43,12 +43,15 @@ cd ..
 
 mkdir upcxx_build
 cd upcxx_build
-../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install
-make
+../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install \
+   CC=my_c_compiler CXX=my_c++_compiler
+make 
 make install
 ```
 
-### 4. Check the UPC++ installation
+
+
+### 5. Check the UPC++ installation
 ``` 
 #!sh
 cd /path/to/install
