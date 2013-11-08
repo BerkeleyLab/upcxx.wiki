@@ -96,7 +96,7 @@ mpirun -np 4 ./app
 ```
 Please see [GASNet documentation](http://gasnet.lbl.gov/) for complete info about available knobs.
 
-## Building you own UPC++ applications
+## Building UPC++ applications
 
 ### 1. include <upcxx.h> in your code
 ```
