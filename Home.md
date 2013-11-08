@@ -79,11 +79,10 @@ make install
 #!sh
 cd /path/to/upcxx_install
 ```
-
-There should be some UPC++ example executables in the "bin" directory.  
+UPC++ headers files are in "include" and libraries files are in "lib".  In addition, you may find some UPC++ example executables in "bin".  
 
 ## Running UPC++ applications
-You can run UPC++ executables as you would for MPI applications or GASNet applications.  For example,
+You can run UPC++ applications in the same way as you would for MPI or GASNet applications.  For example,
 ```
 #!sh
 mpirun -np 4 ./hello
@@ -95,9 +94,9 @@ You may need to set some GASNet environment variables occasionally.  For example
 export GASNET_MAX_SEGSIZE='128MB'  ## increase the global address space per process
 mpirun -np 4 ./app
 ```
-Please see GASNet documentation for complete info about available knobs.
+Please see [GASNet documentation](http://gasnet.lbl.gov/) for complete info about available knobs.
 
-## Build you own UPC++ applications
+## Building you own UPC++ applications
 
 ### 1. include <upcxx.h> in your code
 ```
