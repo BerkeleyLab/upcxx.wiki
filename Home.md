@@ -43,15 +43,15 @@ cd ..
 
 mkdir upcxx_build
 cd upcxx_build
-../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install \
-   CC=my_c_compiler CXX=my_c++_compiler
+../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install CXX=my_c++_compiler CC=my_c_compiler 
 make 
 make install
 ```
+Different platforms and software environments may require using different GASNet configure options. And here are some examples for common platforms:
 
 
 
-### 5. Check the UPC++ installation
+### 4. Check the UPC++ installation
 ``` 
 #!sh
 cd /path/to/install
