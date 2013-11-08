@@ -3,13 +3,15 @@
 ## UPC++ Application Examples ##
 * Embree (ray tracing kernels): https://github.com/mbdriscoll/embree/tree/upcxx
 * Convergent Matrix: https://github.com/swfrench/convergent-matrix
+* GUPS, Sample Sort, 2-D FFT, Matrix Multiplication, LULESH in the upcxx/examples directory
 
 ## Installing UPC\+\+ ##
 
 ###  0. Prerequisite tools and packages ###
 * C and C\+\+ compilers, such as gcc/g\+\+, clang/clang\+\+, icc/icpc, xlc/xlC, cc/CC 
-* GNU make and autotools
+* GNU make and autotools (autoconf, automake and libtool)
 * Optional: MPI (e.g., MPICH or Open MPI) if you want to use the mpi-conduit in GASNet
+* Optional: doxygen if you want to build the documentation
 
 ###  1. Obtain the upcxx source code from the git repo ###
 
@@ -38,15 +40,17 @@ cd ..
 ## GASNet aries conduit on Edison (Cray XC30).  Or use
 ## "gasnet_install_path/include/mpi-conduit/mpi-seq.mak" for the
 ## GASNet mpi conduit.  
-## Change "-seq" to "-par" to use the thread-safe version of gasnet
 
 mkdir upcxx_build
 cd upcxx_build
 ../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install
 make
 make install
+```
 
-## Check the UPC++ installation
+### 4. Check the UPC++ installation
+``` 
+#!sh
 cd /path/to/install
 ## There should be some UPC++ example executables in bin.
 ## include /path/to/install/include/upcxx.mak in the Makefile of your upcxx app.
