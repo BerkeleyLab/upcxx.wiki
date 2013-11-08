@@ -121,4 +121,4 @@ matmul: matmul.o
 
 Please see upcxx/examples/matrixmul/Makefile for a complete example.
 
-### If you have questions or suggestions about UPC\+\+, or would like to contribute to UPC\+\+ , please contact: upcxx@googlegroups.com. ###
+### If you have questions or suggestions about UPC\+\+, or would like to contribute to UPC\+\+ , please contact: *upcxx@googlegroups.com*. ###
