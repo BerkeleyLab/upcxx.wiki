@@ -79,10 +79,10 @@ make install
 #!sh
 cd /path/to/upcxx_install
 ```
-UPC++ headers files are in "include" and libraries files are in "lib".  In addition, you may find some UPC++ example executables in "bin".  
+UPC\+\+ headers files are in "include" and libraries files are in "lib".  In addition, you may find some UPC\+\+ example executables in "bin".  
 
 ## Running UPC++ applications
-You can run UPC++ applications in the same way as you would for MPI or GASNet applications.  For example,
+You can run UPC\+\+ applications in the same way as you would for MPI or GASNet applications.  For example,
 ```
 #!sh
 mpirun -np 4 ./hello
