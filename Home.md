@@ -111,12 +111,14 @@ Please see [GASNet documentation](http://gasnet.lbl.gov/) for complete info abou
 include $(UPCXX_INSTALL_DIR)/include/upcxx.mak
 
 ## Example rule for compiling a UPC++ source file in your Makefile
-$(CXX) $(UPCXX_CXXFLAGS) -o $@ -c $<
+matmul.o: matmul.cpp matrix.h verify.cpp
+  $(CXX) $(UPCXX_CXXFLAGS) -o $@ -c $<
 
 ## Example rule for linking a UPC++ executable
-$(CXX) $(LDFLAGS) $(UPCXX_LDFLAGS) -o $@ $^ $(UPCXX_LDLIBS)
+matmul: matmul.o
+  $(CXX) $(LDFLAGS) $(UPCXX_LDFLAGS) -o $@ $^ $(UPCXX_LDLIBS) $(BLAS)
 ```
 
-Please see upcxx/examples/matrixmul/Makefile for an example.
+Please see upcxx/examples/matrixmul/Makefile for a complete example.
 
 ### Contact: upcxx@googlegroups.com ###
