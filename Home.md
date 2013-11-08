@@ -52,7 +52,7 @@ Here are some examples for common platforms:
 ../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=upcxx_install CC=clang CXX=mpicxx
 ```
 
-* NERSC Edison (Cray XC30)
+* NERSC Edison (Cray XC30) with the default Intel compilers and GASNet aries-conduit
 ```
 #!sh
  ../upcxx/configure --with-gasnet=/usr/common/ftg/upc/2.18.0/PrgEnv-intel-5.0.41-13.1.3.192/runtime/inst/opt/include/aries-conduit/aries-seq.mak --prefix=$HOME/upcxx_install CC=cc CXX=CC
@@ -77,8 +77,24 @@ make install
 ### 4. Check the UPC++ installation
 ``` 
 #!sh
-cd /path/to/install
-## There should be some UPC++ example executables in bin.
+cd /path/to/upcxx_install
+```
+
+There should be some UPC++ example executables in the "bin" directory.  You may run them as you would for MPI applications.  For example,
+```
+#!sh
+mpirun -np 4 ./hello
+aprun -n 128 ./hello
+```
+You may need to set some GASNet environment variables occasionally.  For example, 
+```
+#!sh
+export GASNET_MAX_SEGSIZE='128MB'  ## increase the global address space per process
+mpirun -np 4 ./app
+```
+Please see GASNet documentation for complete info about available knobs.
+
+
 ## include /path/to/install/include/upcxx.mak in the Makefile of your upcxx app.
 ```
 
