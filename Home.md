@@ -104,7 +104,7 @@ Please see [GASNet documentation](http://gasnet.lbl.gov/) for complete info abou
 #include <upcxx.h>
 ```
 
-### 2. include ***upcxx_install/include/upcxx.mak*** in the Makefile of your upcxx app.
+### 2. include "upcxx_install/include/upcxx.mak" in the Makefile of your upcxx app.
 ```
 #!make
 ## Add the following line in the UPC++ application Makefile
