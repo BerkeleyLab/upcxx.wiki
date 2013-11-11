@@ -1,47 +1,54 @@
-## A short tutorial of UPC++ ##
+## A quick tutorial of UPC++ ##
 
 
 ### Self introspection ###
 ```
 #!c++
-THREADS // number of UPC\+\+ threads in the job
-MYTHREAD // my UPC\+\+ thread ID, from 0 ... THREADS-1
+THREADS // number of UPC++ threads in the job
+MYTHREAD // my UPC++ thread ID, from 0 ... THREADS-1
 ```
 
 ### Shared variables ###
 ```
 #!c++
-shared_var<Type> var_name;
+upcxx::shared_var<Type> var_name;
+// Example usage
+upcxx::shared_var<int> sv;
+sv = 5;
+cout << sv;
 ```
 
 ### Shared arrays ###
 ```
 #!c++
-shared_array<Type> array_name;
+upcxx::shared_array<Type, Block_Size> sa;
+sa.init(size_t sz); // dynamic initialization at runtime
+sa[1] = 5;
+cout << sa[5];
 ```
 
 ### Global pointers ###
 ```
 #!c++
-global_ptr<Type> ptr;
+upcxx::global_ptr<Type> ptr;
 ```
 ### Dynamic memory allocation ###
 ```
 #!c++
-global_ptr<Type> allocate<Type>(int thread_id, size_t count);
+upcxx::global_ptr<Type> upcxx::allocate<Type>(int thread_id, size_t count);
 ```
 
-### One-sided memcpy ###
+### One-sided data transfer ###
 ```
 #!c++
-copy(global_ptr<Type> src, global_ptr<Type> dst, size_t count);
+upcxx::copy(upcxx::global_ptr<Type> src, upcxx::global_ptr<Type> dst, size_t count);
 ```
 
 ### Async remote function calls ###
 ```
 #!c++
-async(thread_id)(Function, arg1, arg2, ...);
-
+upcxx::async(thread_id)(Function, arg1, arg2, ...);
+upcxx::wait();
 ```
 
 ### Implementation notes ###
