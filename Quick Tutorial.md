@@ -52,4 +52,4 @@ upcxx::wait();
 ```
 
 ### Implementation notes ###
-A UPC\+\+ is implemented by an OS process.
+Each UPC\+\+ thread is implemented as an OS process, the same as an MPI rank.
