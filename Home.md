@@ -1,5 +1,7 @@
 ### UPC\+\+ is a PGAS extension for C\+\+. ###
 
+### [Quick tutorial for writing UPC++ programs](https://bitbucket.org/upcxx/upcxx/wiki/Quick%20Tutorial) ###
+
 ## UPC++ Application Examples ##
 * Embree (ray tracing kernels): https://github.com/mbdriscoll/embree/tree/upcxx
 * Convergent Matrix: https://github.com/swfrench/convergent-matrix
