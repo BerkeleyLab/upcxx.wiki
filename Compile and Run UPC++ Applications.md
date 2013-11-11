@@ -1,10 +1,10 @@
-## Building UPC++ applications
-### 1. include <upcxx.h> in your code
+## Compiling UPC++ applications ##
+### 1. include <upcxx.h> in your code ###
 ```
 #!c++
 #include <upcxx.h>
 ```
-### 2. include "upcxx_install/include/upcxx.mak" in the Makefile of your upcxx app.
+### 2. include "upcxx_install/include/upcxx.mak" in the Makefile of your upcxx app. ###
 ```
 #!make
 ## Add the following line in the UPC++ application Makefile
@@ -20,7 +20,7 @@ matmul: matmul.o
 ```
 Please see upcxx/examples/matrixmul/Makefile for a complete example.
 
-## Running UPC++ applications
+## Running UPC++ applications ##
 You can run UPC\+\+ applications in the same way as you would for MPI or GASNet applications.  For example,
 ```
 #!sh
