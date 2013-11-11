@@ -2,6 +2,7 @@
 
 * [Installing UPC++](https://bitbucket.org/upcxx/upcxx/wiki/Installing%20UPC++) 
 * [Compiling and Running UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Compiling%20and%20Running%20UPC++%20Applications)
+[Running UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Running%20UPC++%20Applications)
 * [A quick tutorial for writing UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Quick%20Tutorial) 
 
 ## UPC++ Application Examples ##
