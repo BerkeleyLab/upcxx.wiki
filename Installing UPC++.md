@@ -1,5 +1,3 @@
-### Installing UPC\+\+ ###
-
 ###  0. Prerequisite tools and packages ###
 * C and C\+\+ compilers, such as gcc/g\+\+, clang/clang\+\+, icc/icpc, xlc/xlC, cc/CC 
 * GNU make and autotools (autoconf, automake and libtool)
