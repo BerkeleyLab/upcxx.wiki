@@ -1,14 +1,10 @@
-### Obtain the GASNet source code ###
+### Obtain the GASNet source code patched for UPC++ ###
 
-* Download the source tar ball from the GASNet website: http://gasnet.lbl.gov/
+* Download the source tar ball ([click](https://drive.google.com/folderview?id=0B45DXGnrKmIwZ1hMY1BFY2hwXzQ&usp=sharing))
+
 ```
 #!sh
-     tar zxvf GASNet.tar.gz
-```
-* Or checkout (clone) the repo from Bitbucket: https://bitbucket.org/berkeleylab/gasnet
-```
-#!sh
-     git clone git@bitbucket.org:berkeleylab/gasnet.git
+     tar zxvf gasnet_patched4upcxx.tar.gz
 ```
  
 Suppose ***gasnet_src*** is the path to the GASNet source code, ***gasnet_build*** is the directory for compiling GASNet and ***gasnet_install*** is the path where GASNet will be installed.
