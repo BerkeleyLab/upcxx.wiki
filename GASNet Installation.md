@@ -1,7 +1,7 @@
 ### Obtain the GASNet source code patched for UPC++ ###
 
-* Download the source tar ball ([click](https://drive.google.com/folderview?id=0B45DXGnrKmIwZ1hMY1BFY2hwXzQ&usp=sharing))
-
+* Download the source tar ball ([click](https://drive.google.com/folderview?id=0B45DXGnrKmIwZ1hMY1BFY2hwXzQ&usp=sharing)).  Here is why we need a patch for GASNet ([link](https://bitbucket.org/upcxx/upcxx/wiki/Why%20need%20a%20patched%20version%20of%20GASNet%20for%20UPC++)).
+If you prefer to use the standard release of GASNet, please add "--disable-pshm" when you run "configure" or change the C compiler to something like "CC=cc -DGASNETI_PSHM_BARRIER_HIER=0", where you replace "cc" with your preferred C compiler.
 ```
 #!sh
      tar zxvf gasnet_patched4upcxx.tar.gz
