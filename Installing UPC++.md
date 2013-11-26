@@ -40,22 +40,13 @@ Here are some examples for common platforms:
 ```
 #!sh
 ## mpicxx is the MPI C++ compiler wrapper
-../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=upcxx_install CC=clang CXX=mpicxx
+../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=$HOME/upcxx_install CC=clang CXX=mpicxx
 ```
 
 * NERSC Edison (Cray XC30) with the default Intel compilers and GASNet aries-conduit
 ```
 #!sh
- ../upcxx/configure --with-gasnet=/usr/common/ftg/upc/2.18.0/PrgEnv-intel-5.0.41-13.1.3.192/runtime/inst/opt/include/aries-conduit/aries-seq.mak --prefix=$HOME/upcxx_install CC=cc CXX=CC
-```
-Tips: You may use the pre-installed GASNet (part of Berkeley UPC) on NERSC systems by
-```
-#!sh
-module load bupc
-which upcc ## find out the installation path of BUPC
-## if the output is /usr/common/ftg/upc/2.18.0/PrgEnv-intel-5.0.41-13.1.3.192/runtime/inst/bin/upcc
-## then the gasnet path is /usr/common/ftg/upc/2.18.0/PrgEnv-intel-5.0.41-13.1.3.192/runtime/inst/opt/include/aries-conduit/aries-seq.mak
-## I.e., replace bin/upcc with opt/include/${conduit-name}/${conduit}-seq.mak
+ ../upcxx/configure --with-gasnet=$gasnet_install_path/include/aries-conduit/aries-seq.mak --prefix=$HOME/upcxx_install CC=cc CXX=CC
 ```
 
 Don't forget to make and make install
