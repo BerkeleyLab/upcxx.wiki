@@ -15,3 +15,5 @@ diff extended-ref/gasnet_extended_refbarrier.c  extended-ref/gasnet_extended_ref
 < #define GASNETI_PSHM_BARRIER 0
 < #define GASNETI_PSHM_BARRIER_HIER 0
 ```
+
+If you prefer to use the standard release of GASNet, please add "--disable-pshm" when you run "configure" for GASNet or change the C compiler to something like CC="cc -DGASNETI_PSHM_BARRIER_HIER=0", where you replace "cc" with your preferred C compiler.
