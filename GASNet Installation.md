@@ -1,6 +1,6 @@
 ### Obtain the GASNet source code patched for UPC++ ###
 
-* Download the source tar ball ([click](https://drive.google.com/folderview?id=0B45DXGnrKmIwZ1hMY1BFY2hwXzQ&usp=sharing)).  Here is why we need a patch for GASNet ([link](https://bitbucket.org/upcxx/upcxx/wiki/Why%20need%20a%20patched%20version%20of%20GASNet%20for%20UPC++)).
+* Download the source tar ball ([click](https://drive.google.com/folderview?id=0B45DXGnrKmIwelZuRGxCOGs3Rzg&usp=sharing)).  Here is why we need a patch for GASNet ([link](https://bitbucket.org/upcxx/upcxx/wiki/Why%20need%20a%20patched%20version%20of%20GASNet%20for%20UPC++)).
 
 ```
 #!sh
