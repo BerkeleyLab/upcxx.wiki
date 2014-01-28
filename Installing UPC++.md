@@ -48,6 +48,12 @@ Here are some examples for common platforms:
 #!sh
  ../upcxx/configure --with-gasnet=$gasnet_install_path/include/aries-conduit/aries-seq.mak --prefix=$HOME/upcxx_install CC=cc CXX=CC
 ```
+* NERSC Hopper (Cray XE6) with the Intel compilers and GASNet gemini-conduit
+```
+#!sh
+ module swap PrgEnv-pgi PrgEnv-intel ## Intel compilers are recommended
+ ../upcxx/configure --with-gasnet=$gasnet_install_path/include/gemini-conduit/gemini-seq.mak --prefix=$HOME/upcxx_install --disable-shared CC=cc CXX=CC
+```
 
 Don't forget to make and make install
 ```
