@@ -43,12 +43,12 @@ Here are some examples for common platforms:
 ../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=$HOME/upcxx_install CC=clang CXX=mpicxx
 ```
 
-* NERSC Edison (Cray XC30) with the default Intel compilers and GASNet aries-conduit
+* NERSC Edison (Cray XC30) with default Intel compilers and GASNet aries-conduit
 ```
 #!sh
  ../upcxx/configure --with-gasnet=$gasnet_install_path/include/aries-conduit/aries-seq.mak --prefix=$HOME/upcxx_install CC=cc CXX=CC
 ```
-* NERSC Hopper (Cray XE6) with the Intel compilers and GASNet gemini-conduit
+* NERSC Hopper (Cray XE6) with Intel compilers and GASNet gemini-conduit
 ```
 #!sh
  module swap PrgEnv-pgi PrgEnv-intel ## Intel compilers are recommended
