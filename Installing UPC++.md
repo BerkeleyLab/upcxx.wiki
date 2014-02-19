@@ -5,11 +5,17 @@
 * Optional: [doxygen](http://www.stack.nl/~dimitri/doxygen/) if you want to build the documentation
 
 ###  1. Obtain the upcxx source code from the git repo ###
+If you're a first-time user, here is a general tutorial about how to clone a git repo from Bitbucket: [link](https://confluence.atlassian.com/display/BITBUCKET/Clone+Your+Git+Repo+and+Add+Source+Files)
 
+For example, 
 ```
 #!sh
-     git clone git@bitbucket.org:upcxx/upcxx.git  ## using ssh protocol 
-     git clone https://bitbucket.org/upcxx/upcxx.git  ## using https protocol
+     git clone git@bitbucket.org:upcxx/upcxx.git  
+```
+or
+```
+#!sh
+     git clone https://bitbucket.org/upcxx/upcxx.git 
 ```
 
 
