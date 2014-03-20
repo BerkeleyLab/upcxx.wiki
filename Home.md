@@ -12,4 +12,4 @@ If you would like to have access to UPC++ source code, please contact *yzheng@lb
 * GUPS, Sample Sort, 2-D FFT, Matrix Multiplication, LULESH in the upcxx/examples directory
 
 
-#### If you have questions or suggestions about UPC\+\+, or would like to contribute to UPC\+\+ , please contact *upcxx@googlegroups.com*. ####
+#### If you have questions or suggestions about UPC\+\+, or would like to contribute to UPC\+\+, please contact *upcxx@googlegroups.com*. ####
