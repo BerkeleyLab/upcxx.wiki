@@ -7,13 +7,13 @@
 ###  1. Obtain the upcxx source code from the git repo ###
 If you're a first-time user, here is a general tutorial about how to clone a git repo from Bitbucket: [link](https://confluence.atlassian.com/display/BITBUCKET/Clone+Your+Git+Repo+and+Add+Source+Files)
 
-Note: We currently keep the source code repo private.  If you would like to have access to UPC++ source code, please contact *yzheng@lbl.gov*.
+* Note: We currently keep the source code repo private but plan to make it public in the near future.  If you would like to have access to the UPC++ source code right now, please contact *yzheng@lbl.gov*.
 
 For example, 
 ```
 #!sh
      #git clone git@bitbucket.org:upcxx/upcxx.git  
-     git@bitbucket.org:berkeleylab/upcxx.git
+     git clone git@bitbucket.org:berkeleylab/upcxx.git
 ```
 or
 ```
