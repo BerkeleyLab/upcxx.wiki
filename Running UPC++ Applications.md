@@ -8,6 +8,7 @@ Occasionally, you may need to set some GASNet environment variables.  For exampl
 ```
 #!sh
 export GASNET_MAX_SEGSIZE='256MB'  ## increase the global address space per process
+export GASNET_SUPERNODE_MAXSIZE=1  ## disable process shared memory (pshm) if your code deadlocks
 mpirun -np 4 ./app
 ```
-Please see [GASNet documentation](http://gasnet.lbl.gov/) for complete info about available knobs.
+Please see [GASNet documentation](http://gasnet.lbl.gov/) for the details about available knobs.
