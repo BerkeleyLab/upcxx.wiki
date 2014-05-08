@@ -8,7 +8,7 @@ Bibtex:
 @inproceedings{ZKDSY14,
   author = {Yili Zheng and Amir Kamil and Michael B. Driscoll and Hongzhang Shan and Katherine Yelick},
   title = {{UPC++: a PGAS extension for C++}},
-  booktitle={28th IEEE International Parallel and Distributed Processing Symposium (IPDPS)},
+  booktitle = {28th IEEE International Parallel and Distributed Processing Symposium (IPDPS)},
   year = {2014},
 }
 ```
