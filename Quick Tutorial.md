@@ -1,11 +1,13 @@
 ## A quick tutorial of UPC++ ##
-(Under development)
+(Not yet complete, sample codes in "upcxx/examples/basic" are also very helpful to get you started.)
 
 ### Self introspection ###
 ```
 #!c++
-THREADS // number of UPC++ threads in the job
-MYTHREAD // my UPC++ thread ID, from 0 ... THREADS-1
+upcxx::ranks() // number of total ranks (processes) in the UPC++ job
+upcxx::myrank() // my rank in the UPC++ job, which should be in {0, 1, ..., ranks()-1}
+// THREADS is the same as upcxx::ranks() and is for backward compatibility with UPC
+// MYTHREAD is the same as upcxx::myrank() and is for backward compatibility with UPC
 ```
 
 ### Shared variables ###
@@ -21,8 +23,9 @@ cout << sv;
 ### Shared arrays ###
 ```
 #!c++
-upcxx::shared_array<Type, Block_Size> sa;
-sa.init(size_t sz); // dynamic initialization at runtime
+upcxx::shared_array<Type> sa;
+sa.init(128); // dynamic allocation at runtime with a total size of 128 elements
+sa.init(128, 4); // dynamic allocation with a total size of 128 elements and a blocking factor of 4 elements 
 sa[1] = 5;
 cout << sa[5];
 ```
@@ -35,21 +38,28 @@ upcxx::global_ptr<Type> ptr;
 ### Dynamic memory allocation ###
 ```
 #!c++
-upcxx::global_ptr<Type> upcxx::allocate<Type>(int thread_id, size_t count);
+upcxx::global_ptr<Type> upcxx::allocate<Type>(uint32_t rank, size_t count); // allocate "count" elements on rank
+upcxx::deallocate(upcxx::global_ptr<Type> ptr); // free the global memory
 ```
 
 ### One-sided data transfer ###
 ```
 #!c++
+// Blocking copy of "count" elements
 upcxx::copy(upcxx::global_ptr<Type> src, upcxx::global_ptr<Type> dst, size_t count);
+
+// Non-blocking copy of "count" elements
+upcxx::async_copy(upcxx::global_ptr<Type> src, upcxx::global_ptr<Type> dst, size_t count);
+upcxx::async_wait(); // wait for the completion of all previously issued async_copy and async operations.
+upcxx::async_try();  // return 1 if all previously issued async operations are completed; return 0 otherwise
 ```
 
 ### Async remote function calls ###
 ```
 #!c++
-upcxx::async(thread_id)(Function, arg1, arg2, ...);
-upcxx::wait();
+upcxx::async(rank)(Function, arg1, arg2, ...);
+upcxx::async_wait(); // wait for the completion of all previously issued async_copy and async operations.
 ```
 
 ### Implementation notes ###
-Each UPC\+\+ thread is implemented as an OS process, the same as an MPI rank.
+Each UPC\+\+ rank is implemented as an OS process, the same as an MPI rank.
