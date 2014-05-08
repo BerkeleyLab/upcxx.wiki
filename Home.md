@@ -11,5 +11,7 @@
 * GUPS, Sample Sort, 2-D FFT, Matrix Multiplication, LULESH in the upcxx/examples directory
 * miniGMG 
 
+### UPC++ Publications ###
+* <https://bitbucket.org/upcxx/upcxx/wiki/Publications>
 
 #### If you have questions or suggestions about UPC\+\+, or would like to contribute to UPC\+\+, please contact *upcxx@googlegroups.com*. ####
