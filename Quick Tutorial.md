@@ -38,8 +38,11 @@ upcxx::global_ptr<Type> ptr;
 ### Dynamic memory allocation ###
 ```
 #!c++
-upcxx::global_ptr<Type> upcxx::allocate<Type>(uint32_t rank, size_t count); // allocate "count" elements on rank
-upcxx::deallocate(upcxx::global_ptr<Type> ptr); // free the global memory
+ptr = upcxx::allocate<Type>(uint32_t rank, size_t count); // allocate "count" elements on rank
+upcxx::deallocate(ptr); // free the global memory
+// Note that upcxx::allocate does Not call the object constructor so you would need to call 
+// "placement new" (e.g., new (ptr.raw_ptr()) Obj(); ) on the owner rank of the memory if you
+// want to invoke the constructor. 
 ```
 
 ### One-sided data transfer ###
@@ -51,7 +54,7 @@ upcxx::copy(upcxx::global_ptr<Type> src, upcxx::global_ptr<Type> dst, size_t cou
 // Non-blocking copy of "count" elements
 upcxx::async_copy(upcxx::global_ptr<Type> src, upcxx::global_ptr<Type> dst, size_t count);
 upcxx::async_wait(); // wait for the completion of all previously issued async_copy and async operations.
-upcxx::async_try();  // return 1 if all previously issued async operations are completed; return 0 otherwise
+int upcxx::async_try();  // return 1 if all previously issued async operations are completed; return 0 otherwise
 ```
 
 ### Async remote function calls ###
