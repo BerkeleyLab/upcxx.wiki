@@ -4,7 +4,7 @@ You can run UPC\+\+ applications in the same way as you would for MPI or GASNet 
 mpirun -np 4 ./hello
 aprun -n 128 ./hello
 ```
-Occasionally, you may need to set some GASNet environment variables.  For example, 
+You may need to set some GASNet environment variables in your job script or in the interactive shell.  For example, 
 ```
 #!sh
 export GASNET_MAX_SEGSIZE='256MB'  ## increase the global address space per process
