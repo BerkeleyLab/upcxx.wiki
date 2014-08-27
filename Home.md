@@ -9,7 +9,7 @@
 * Embree (ray tracing kernels): https://github.com/mbdriscoll/embree/tree/upcxx
 * Convergent Matrix: https://github.com/swfrench/convergent-matrix
 * GUPS, Sample Sort, 2-D FFT, Matrix Multiplication, LULESH in the upcxx/examples directory
-* miniGMG 
+* miniGMG: https://bitbucket.org/upcxx/minigmg 
 
 ### UPC++ Publications ###
 * <https://bitbucket.org/upcxx/upcxx/wiki/Publications>
