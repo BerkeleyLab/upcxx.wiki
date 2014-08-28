@@ -6,10 +6,12 @@
 * [A quick tutorial for writing UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Quick%20Tutorial) 
 
 ### UPC++ Application Examples ###
-* Embree (ray tracing kernels): https://github.com/mbdriscoll/embree/tree/upcxx
-* Convergent Matrix: https://github.com/swfrench/convergent-matrix
-* GUPS, Sample Sort, 2-D FFT, Matrix Multiplication, LULESH in the upcxx/examples directory
-* miniGMG: https://bitbucket.org/upcxx/minigmg 
+* [Embree](https://github.com/mbdriscoll/embree/tree/upcxx): ray tracing kernels 
+* [Convergent Matrix](https://github.com/swfrench/convergent-matrix): a dense matrix abstraction for distributed-memory HPC platforms, supporting matrix assembly via asynchronous commutative update operations. 
+* [miniGMG](https://bitbucket.org/upcxx/minigmg): a geometric multigrid mini-benchmark  
+* GUPS, sample sort, 2-D FFT, dense matrix-matrix multiplication (SUMMA), LULESH 
+* NPB CG and MG, merge sort, knapsack, stencil (required upcxx_array extension) 
+* oughtred: a distributed-memory path-tracer
 
 ### UPC++ Publications ###
 * <https://bitbucket.org/upcxx/upcxx/wiki/Publications>
