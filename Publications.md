@@ -1,8 +1,12 @@
+## Publications using UPC++ ##
+* Jan C Kässens, Jorge González-Domínguez, Lars Wienbrandt, and Bertil Schmidt; "UPC++ for Bioinformatics: A Case Study Using Genome-Wide Association Studies", 15th IEEE International Conference on Cluster Computing (Cluster), September 2014
+
+* Amir Kamil, Yili Zheng, Katherine Yelick; “A Local-View Array Library for Partitioned Global Address Space C++ Programs”, ACM SIGPLAN Workshop on Libraries, Languages and Compilers for Array Programming (ARRAY'14), co-located with PLDI 2014
+
+* Yili Zheng, Amir Kamil, Michael B. Driscoll, Hongzhang Shan, Katherine Yelick; "UPC++: A PGAS Extension for C++", International Parallel and Distributed Processing Symposium (IPDPS), May 2014
+
 ## Referencing UPC++ ##
-If you find UPC++ useful in your work, could you please cite the following UPC++ paper and [email](mailto:upcxx@googlegroups.com) us about your paper/presentation/project?  Thanks!
-
 Bibtex:
-
 ```
 #!bibtex
 @inproceedings{ZKDSY14,
@@ -13,5 +17,4 @@ Bibtex:
 }
 ```
 
-## Publications using UPC++ ##
-* To be added... 
+
