@@ -9,8 +9,8 @@
 * [Embree](https://github.com/mbdriscoll/embree/tree/upcxx): ray tracing kernels 
 * [Convergent Matrix](https://github.com/swfrench/convergent-matrix): a dense matrix abstraction for distributed-memory HPC platforms, supporting matrix assembly via asynchronous commutative update operations. 
 * [miniGMG](https://bitbucket.org/upcxx/minigmg): a geometric multigrid mini-benchmark  
-* [GUPS, sample sort, 2-D FFT, dense matrix-matrix multiplication (SUMMA), LULESH](https://bitbucket.org/upcxx/upcxx/src/5f438c2496592bfdda0c042471d538cde7e937d7/examples/?at=master) 
-* [NPB CG and MG, merge sort, knapsack, stencil](https://bitbucket.org/upcxx/upcxx/src/5f438c2496592bfdda0c042471d538cde7e937d7/examples/?at=master)  (required [upcxx-arrays](https://bitbucket.org/upcxx/upcxx-arrays) extension)]
+* GUPS, sample sort, 2-D FFT, dense matrix-matrix multiplication (SUMMA), LULESH ([in upcxx/examples](https://bitbucket.org/upcxx/upcxx/src/5f438c2496592bfdda0c042471d538cde7e937d7/examples/?at=master)) 
+* NPB CG and MG, merge sort, knapsack, stencil (required [upcxx-arrays](https://bitbucket.org/upcxx/upcxx-arrays) extension)
 * oughtred: a distributed-memory path-tracer
 
 ### UPC++ Publications ###
