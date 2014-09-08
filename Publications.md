@@ -1,5 +1,10 @@
 ## Publications using UPC++ ##
-* Jan C Kässens, Jorge González-Domínguez, Lars Wienbrandt, and Bertil Schmidt; "UPC++ for Bioinformatics: A Case Study Using Genome-Wide Association Studies", 15th IEEE International Conference on Cluster Computing (Cluster), September 2014
+
+* Hongzhang Shan, Amir Kamil, Samuel Williams, Yili Zheng, Katherine Yelick; "Evaluation of PGAS Communication Paradigms with Geometric Multigrid", 8th International Conference on Partitioned Global Address Space Programming Models (PGAS), October 2014
+
+* Vivek Kumar, Yili Zheng, Vincent Cavé, Zoran Budimlic, Vivek Sarkar; "HabaneroUPC++: a Compiler-free PGAS Library", 8th International Conference on Partitioned Global Address Space Programming Models (PGAS), October 2014
+
+* Jan C Kässens, Jorge González-Domínguez, Lars Wienbrandt, Bertil Schmidt; "UPC++ for Bioinformatics: A Case Study Using Genome-Wide Association Studies", 15th IEEE International Conference on Cluster Computing (Cluster), September 2014
 
 * Amir Kamil, Yili Zheng, Katherine Yelick; “A Local-View Array Library for Partitioned Global Address Space C++ Programs”, ACM SIGPLAN Workshop on Libraries, Languages and Compilers for Array Programming (ARRAY'14), co-located with PLDI 2014
 
