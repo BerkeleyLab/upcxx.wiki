@@ -1,5 +1,10 @@
 ## Publications using UPC++ ##
 
+### 2015 ###
+
+* Scott French, Yili Zheng, Barbara Romanowicz, Katherine Yelick; "Parallel Hessian Assembly for Seismic Waveform Inversion Using Global Updates", International Parallel and Distributed Processing Symposium (IPDPS), May 2015
+### 2014 ###
+
 * Hongzhang Shan, Amir Kamil, Samuel Williams, Yili Zheng, Katherine Yelick; "Evaluation of PGAS Communication Paradigms with Geometric Multigrid", 8th International Conference on Partitioned Global Address Space Programming Models (PGAS), October 2014
 
 * Vivek Kumar, Yili Zheng, Vincent Cavé, Zoran Budimlic, Vivek Sarkar; "HabaneroUPC++: a Compiler-free PGAS Library", 8th International Conference on Partitioned Global Address Space Programming Models (PGAS), October 2014
@@ -21,5 +26,4 @@ Bibtex:
   year      = {2014},
 }
 ```
-
 
