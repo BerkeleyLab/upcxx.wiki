@@ -3,6 +3,9 @@
 ### 2015 ###
 
 * Scott French, Yili Zheng, Barbara Romanowicz, Katherine Yelick; "Parallel Hessian Assembly for Seismic Waveform Inversion Using Global Updates", International Parallel and Distributed Processing Symposium (IPDPS), May 2015
+
+* Jorge González-Domínguez; "Using a CUDA-Accelerated PGAS Model on a GPU Cluster for Bioinformatics", NVIDIA GPU Technology Conference (GTC), March 2015
+
 ### 2014 ###
 
 * Hongzhang Shan, Amir Kamil, Samuel Williams, Yili Zheng, Katherine Yelick; "Evaluation of PGAS Communication Paradigms with Geometric Multigrid", 8th International Conference on Partitioned Global Address Space Programming Models (PGAS), October 2014
