@@ -1,4 +1,8 @@
 # UPC++ Equivalents of UPC Features #
+
+*All UPC++ types and functions are default to be in the upcxx:: name space!  For example, shared_var is upcxx::shared_var.
+*
+
 |   Feature |  UPC  |   UPC++ |  
 |------------- |----------|-------------|
 | Header file | #include <upc.h> | #include <upcxx.h> |
