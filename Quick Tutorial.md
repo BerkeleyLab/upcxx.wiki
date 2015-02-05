@@ -1,5 +1,5 @@
 ## A quick tutorial of UPC++ ##
-(Not yet complete, sample codes in "upcxx/examples/basic" are also very helpful to get you started.)
+(Please also see UPC++ examples in "upcxx/examples/basic",  which are very helpful to get you started.)
 
 ### Self introspection ###
 ```
