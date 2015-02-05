@@ -1,11 +1,14 @@
-```
-#!c
-/* UPC */
-#include <upc.h>
-```
+* Change the header file
 
 ```
 #!c++
-// UPC++
-#include <upcxx.h>
+#include <upc.h> // UPC
+
+#include <upcxx.h> // UPC++
 ```
+|   Feature |  UPC  |   UPC++ |  
+|------------- |----------|-------------|
+| Job Size | THREADS | THREADS or upcxx::ranks() |
+|   My ID    |  MYTHREAD |   MYTHREAD or upcxx::myrank() |  
+|  shared variables |  shared Type v;  |   shared_var<Type> v; | 
+|
