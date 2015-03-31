@@ -35,15 +35,17 @@ cout << sa[5];
 #!c++
 upcxx::global_ptr<Type> ptr;
 ```
+Unlike the pointer-to-shared type in UPC, global_ptr doesn't have a "*phase*" field and only stores the rank and the local address of the object that it points to.  Therefore, pointer arithmetic on a global_ptr only changes the local address with the arithmetic operation, and never changes the rank of the global_ptr. 
+
+
 ### Dynamic memory allocation ###
 ```
 #!c++
 ptr = upcxx::allocate<Type>(uint32_t rank, size_t count); // allocate "count" elements on rank
 upcxx::deallocate(ptr); // free the global memory
-// Note that upcxx::allocate does Not call the object constructor so you would need to call 
-// "placement new" (e.g., new (ptr.raw_ptr()) Obj(); ) on the owner rank of the memory if you
-// want to invoke the constructor. 
 ```
+Note that upcxx::allocate does *not* call the object constructor so you would need to call "placement new" (e.g., new (ptr.raw_ptr()) Obj(); ) on the owner rank of the memory if you want to invoke the constructor. 
+
 
 ### One-sided data transfer ###
 ```
