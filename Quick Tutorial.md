@@ -10,11 +10,11 @@ int init(int *argc, char ***argv);
 int finalize();
 ```
 
-### Self introspection ###
+### Knowing my rank and the number of ranks in the run ###
 ```
 #!c++
-uint32_t upcxx::ranks() // total number of ranks (processes) in the UPC++ job
-uint32_t upcxx::myrank() // my rank in the UPC++ job, which should be in {0, 1, ..., ranks()-1}
+uint32_t upcxx::ranks(); // total number of ranks (processes) in the UPC++ job
+uint32_t upcxx::myrank(); // my rank in the UPC++ job, which should be in {0, 1, ..., ranks()-1}
 ```
 UPC users may replace THREADS and MYTHREAD by upcxx::ranks() and upcxx::myrank(), respectively.  Or a simple macro can save the change.
 ```
@@ -42,13 +42,14 @@ int main (int argc, char **argv)
 ```
 
 ### Shared variables ###
-Shared variables should be defined in the global file scope.
+UPC++ shared data in the global address space can be read and written by all UPC++
+ranks. UPC++ static shared variable types are implemented by a generic template:
 ```
 #!c++
-upcxx::shared_var<Type> var_name;
+template<typename T> struct upcxx::shared_var;
 ```
-
-An example of using shared variable
+A shared variable should be defined in the global scope and its lifetime is the entire duration of the program's execution.
+Below is an example of accessing shared variable:
 ```
 #!c++
 #include <upcxx.h>
