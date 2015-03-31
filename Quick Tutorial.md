@@ -1,23 +1,69 @@
 ## A quick tutorial of UPC++ ##
 (Please also see UPC++ examples in "upcxx/examples/basic",  which are very helpful to get you started.)
 
+### Initialization and Finalization ###
+```
+#!c++
+
+int init(int *argc, char ***argv);
+
+int finalize();
+```
+
 ### Self introspection ###
 ```
 #!c++
-upcxx::ranks() // number of total ranks (processes) in the UPC++ job
-upcxx::myrank() // my rank in the UPC++ job, which should be in {0, 1, ..., ranks()-1}
-// THREADS is the same as upcxx::ranks() and is for backward compatibility with UPC
-// MYTHREAD is the same as upcxx::myrank() and is for backward compatibility with UPC
+uint32_t upcxx::ranks() // total number of ranks (processes) in the UPC++ job
+uint32_t upcxx::myrank() // my rank in the UPC++ job, which should be in {0, 1, ..., ranks()-1}
+```
+UPC users may replace THREADS and MYTHREAD by upcxx::ranks() and upcxx::myrank(), respectively.  Or a simple macro can save the change.
+```
+#!c++
+#define THREADS upcxx::ranks()
+#define MYTHREAD upcxx::myrank()
+```
+
+A complete UPC++ example
+```
+#!c++
+// hello.cpp - Hello world in UPC++
+#include <upcxx.h>
+#include <iostream>
+
+using namespace upcxx;
+
+int main (int argc, char **argv)
+{
+  init(&argc, &argv);
+  std::cout << "I'm rank " << myrank() << " of " << ranks() << "\n";
+  finalize();
+  return 0;
+}
 ```
 
 ### Shared variables ###
+Shared variables should be defined in the global file scope.
 ```
 #!c++
 upcxx::shared_var<Type> var_name;
-// Example usage
+```
+
+An example of using shared variable
+```
+#!c++
+#include <upcxx.h>
+#include <iostream>
+
 upcxx::shared_var<int> sv;
-sv = 5;
-cout << sv;
+
+int main(int argc, char **argv)
+{ 
+  upcxx::init(&argc, &argv);
+  sv = 5;
+  std::cout << sv;
+  upcxx::finalize();
+  return 0;
+}
 ```
 
 ### Shared arrays ###
