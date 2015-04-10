@@ -31,3 +31,5 @@ Bibtex:
   year      = {2014},
 }
 ```
+
+Please email upcxx@googlegroups.com if you would like to add your UPC++ related publications here.
