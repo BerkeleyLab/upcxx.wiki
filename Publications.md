@@ -8,6 +8,8 @@
 
 ### 2014 ###
 
+* Scott French, Barbara Romanowicz; "Whole-mantle radially anisotropic shear velocity structure from spectral-element waveform tomography", Geophysical Journal International, 2014. [paper](doi: 10.1093/gji/ggu334)
+
 * Hongzhang Shan, Amir Kamil, Samuel Williams, Yili Zheng, Katherine Yelick; "Evaluation of PGAS Communication Paradigms with Geometric Multigrid", 8th International Conference on Partitioned Global Address Space Programming Models (PGAS), October 2014. [paper](http://nic.uoregon.edu/pgas14/papers/pgas14_submission_4.pdf)
 
 * Vivek Kumar, Yili Zheng, Vincent Cavé, Zoran Budimlic, Vivek Sarkar; "HabaneroUPC++: a Compiler-free PGAS Library", 8th International Conference on Partitioned Global Address Space Programming Models (PGAS), October 2014. [paper](http://nic.uoregon.edu/pgas14/papers/pgas14_submission_11.pdf)
