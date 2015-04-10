@@ -3,7 +3,7 @@
 * [Installing UPC++](https://bitbucket.org/upcxx/upcxx/wiki/Installing%20UPC++) 
 * [Compiling UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Compiling%20UPC++%20Applications)
 * [Running UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Running%20UPC++%20Applications)
-* [A tutorial for writing UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Tutorial) 
+* [A tutorial of writing UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Tutorial) 
 
 ### UPC++ Application Examples ###
 * [Embree](https://github.com/mbdriscoll/embree/tree/upcxx): ray tracing kernels 
