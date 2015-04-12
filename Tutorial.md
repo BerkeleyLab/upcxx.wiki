@@ -91,6 +91,21 @@ upcxx::global_ptr<Type> ptr;
 ```
 Unlike the pointer-to-shared type in UPC, global_ptr doesn't have a "*phase*" field and only stores the rank and the local address of the object that it points to.  Therefore, pointer arithmetic on a global_ptr only changes the local address with the arithmetic operation, and never changes the rank of the global_ptr. 
 
+A global pointer has two fields: owner's rank (affinity) and the local address (pointer) on the owner's rank.
+```
+#!c++
+upcxx::global_ptr<Type> ptr;
+uint32_t ptr.where(); // return the affinity (owner rank) of the global pointer
+Type *local_ptr = ptr.raw_ptr(); // return the local raw pointer 
+```
+
+Pointer arithmetic: adding or subtract an integer type of value to/from a global_ptr only changes it's raw pointer and would *not* change its rank.
+
+Global pointer can be dereferenced by the "*" operator as follows:
+```
+#!c++
+*ptr;
+```
 
 ### Dynamic memory allocation ###
 ```
@@ -142,5 +157,12 @@ Each UPC++ process (rank) should call the *advance* function to execute incoming
 upcxx::advance();
 ```
 
+#### Synchronization ####
+In UPC++, barriers can be used to synchronize across all ranks.  In addition, each rank would call the *advance* function while waiting in a barrier so that progress can be made during a synchronization phase.
+
+```
+#!c++
+upcxx::barrier();
+```
 ### Implementation notes ###
 Each UPC\+\+ rank is implemented as an OS process, the same as an MPI rank.
