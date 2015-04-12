@@ -113,20 +113,30 @@ int upcxx::async_try();  // return 1 if all previously issued async operations a
 ```
 
 ### Async remote function calls ###
+Making a remote function call in UPC++ is almost as easy as making a regular local function call. 
 ```
 #!c++
-upcxx::async(rank)(Function, arg1, arg2, ...);
-upcxx::async_wait(); // wait for the completion of all previously issued async_copy and async operations.
+upcxx::async(rank)(Function, args, ...);
+upcxx::async_wait(); // wait for the completion of all previously issued async and async_copy operations.
+
 ```
 
 You may use the upcxx_finish keyword to group several async operations together by a lexical scope, i.e., a pair of braces "{ ... }".  Note that the keyword "upcxx_finish" replaces "finish" in our original IPDPS14 paper and earlier implementation.  We change from "finish" to "upcxx_finish" to have naming consistency for all UPC++ macro-based features and avoid name collisions.
 ```
 #!c++
 upcxx_finish {
-  upcxx::async(rank)(Function1, args, ...);
-  upcxx::async(rank)(Function2, args, ...);
+  upcxx::async(rank1)(Function1, args1, ...);
+  upcxx::async(rank2)(Function2, args2, ...);
   upcxx::async_copy(src, dst, count); 
-} // all previously issued async_copy and async operations are done at this point
+} // all previously issued async and async_copy operations are done at this point
 ```
+
+#### Progress function ####
+Each UPC++ process (rank) should call the *advance* function to execute incoming tasks sent by other processes. 
+```
+#!c++
+upcxx::advance();
+```
+
 ### Implementation notes ###
 Each UPC\+\+ rank is implemented as an OS process, the same as an MPI rank.
