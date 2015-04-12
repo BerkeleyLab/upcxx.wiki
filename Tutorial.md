@@ -4,6 +4,10 @@ Note: If you're already familiar with UPC, you may want to checkout a quick [UPC
 
 All UPC++ functions and global variables are in the "upcxx" namespace.  Because C++ doesn't support encapsulating macros in a namepsace. UPC++ marcos use "upcxx_" prefix.  If you prefer not to type the "upcxx::" namespace qualifier and are certain that there are no naming conflicts, you may put "using namespace upcxx;" at the beginning of your program.
 
+### Execution Model ###
+
+The execution model of UPC++ is  SPMD (single program multiple data), which is the same as MPI and UPC.   At the parallel job startup time, a UPC++ program creates a user-specified number of logical execution units. Each UPC++ execution unit has its stream of instructions, a private data space, and a partition of the global address space and is uniquely labeled with a rank. The current UPC++ implementation maps each rank to an OS process but it’s also possible to use OS threads or user-level Pthreads for UPC++ ranks.
+
 ### Initialization and Finalization ###
 ```
 #!c++
