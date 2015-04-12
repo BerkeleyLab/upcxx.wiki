@@ -1,5 +1,6 @@
 ## A tutorial of UPC++ ##
-(Please also see UPC++ examples in "upcxx/examples/basic",  which are very helpful to get you started.)
+
+If you're already familiar with UPC, you may want to checkout a quick [UPC to UPC++ migration guide](https://bitbucket.org/upcxx/upcxx/wiki/Migrate%20UPC%20Programs%20to%20UPC++).  In addition, please see UPC++ examples in "upcxx/examples/basic",  which are very helpful to get you started.
 
 All UPC++ functions and global variables are in the "upcxx" namespace.  Because C++ doesn't support encapsulating macros in a namepsace. UPC++ marcos use "upcxx_" prefix.  If you prefer not to type the "upcxx::" namespace qualifier and are certain that there are no naming conflicts, you may put "using namespace upcxx;" at the beginning of your program.
 
