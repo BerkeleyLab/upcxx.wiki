@@ -119,7 +119,7 @@ upcxx::async(rank)(Function, arg1, arg2, ...);
 upcxx::async_wait(); // wait for the completion of all previously issued async_copy and async operations.
 ```
 
-You may use the upcxx_finish keyword to group several async operations together by a lexical scope, i.e., a pair of braces "{ ... }".  Note that the keyword "upcxx_finish" was the same as "finish" in our original IPDPS14 paper and earlier implementation.  We change from "finish" to "upcxx_finish" to have naming consistency for all UPC++ macro-based features and avoid name collisions.
+You may use the upcxx_finish keyword to group several async operations together by a lexical scope, i.e., a pair of braces "{ ... }".  Note that the keyword "upcxx_finish" replaces "finish" in our original IPDPS14 paper and earlier implementation.  We change from "finish" to "upcxx_finish" to have naming consistency for all UPC++ macro-based features and avoid name collisions.
 ```
 #!c++
 upcxx_finish {
