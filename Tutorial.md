@@ -94,9 +94,12 @@ Unlike the pointer-to-shared type in UPC, global_ptr doesn't have a "*phase*" fi
 ptr = upcxx::allocate<Type>(uint32_t rank, size_t count); // allocate "count" elements on rank
 upcxx::deallocate(ptr); // free the global memory
 ```
-Note that upcxx::allocate does *not* call the object constructor so you would need to call "placement new" (e.g., new (ptr.raw_ptr()) Obj(); ) on the owner rank of the memory if you want to invoke the constructor. 
-
-
+Note that upcxx::allocate does *not* call the object constructor so you need to call "*placement new*" on the rank of the memory owner/target if you want to invoke the constructor. 
+```
+#!c++
+if (ptr.where() == upcxx::myrank()) 
+  new (ptr.raw_ptr()) Obj(); // placement new on the owner/target rank for calling the constructor
+```
 ### One-sided data transfer ###
 ```
 #!c++
@@ -116,5 +119,14 @@ upcxx::async(rank)(Function, arg1, arg2, ...);
 upcxx::async_wait(); // wait for the completion of all previously issued async_copy and async operations.
 ```
 
+You may use the upcxx_finish keyword to group several async operations together by a lexical scope, i.e., a pair of braces "{ ... }".  Note that the keyword "upcxx_finish" was the same as "finish" in our original IPDPS14 paper and earlier implementation.  We change from "finish" to "upcxx_finish" to have naming consistency for all UPC++ macro-based features and avoid name collisions.
+```
+#!c++
+upcxx_finish {
+  upcxx::async(rank)(Function1, args, ...);
+  upcxx::async(rank)(Function2, args, ...);
+  upcxx::async_copy(src, dst, count); 
+} // all previously issued async_copy and async operations are done at this point
+```
 ### Implementation notes ###
 Each UPC\+\+ rank is implemented as an OS process, the same as an MPI rank.
