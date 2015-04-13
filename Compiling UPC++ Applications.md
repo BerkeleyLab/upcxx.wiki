@@ -5,8 +5,9 @@
 ```
 
 #### 2. Add UPC++ compiler/linker flags when compiling and linking a UPC++ application program
+You can get the required UPC++ compiler/linker flags by one of the following two methods:
 
-##### 2.1. load the UPC++ flags into your environment variables 
+2.1. load the UPC++ flags into your environment variables 
 
 ```
 #!sh
@@ -14,19 +15,24 @@ source $upcxx_install/bin/upcxx_var.sh
 env | grep UPCXX  ## you should see UPCXX_CXXFLAGS, UPCXX_LDFLAGS and UPCXX_LDLIBS defined
 ```
 
-For example, on Linux systems with GASNet and MPI-conduit:
+UPCXX_CXXFLAGS is the compiler flags for compiling a UPC++ source file to a ".o" file.  UPCXX_LDFLAGS is the linker flags for linking UPC++ object files together to an executable.  UPCXX_LDLIBS are the libraries that you should link with your application to generate the final executable, otherwise, you would get a bunch of "undefined references" kind of errors from the linker.
+ 
+For example, on Linux systems with GASNet and MPI-conduit (replace mpicxx with the corresponding C++ compiler on your system):
 ```
 #!sh
-mpicxx ${UPCXX_CXXFLAGS} upcxx/examples/basic/hello.cpp ${UPCXX_LDLIBS}
+## Compile hello.cpp to hello.o
+mpicxx ${UPCXX_CXXFLAGS} -c upcxx/examples/basic/hello.cpp
+
+## Link hello.o with libraries to get hello executable
+mpicxx ${UPCXX_LDFLAGS} -o hello hello.o ${UPCXX_LDLIBS}
+
+## Combine the compilation and linking steps
+mpicxx ${UPCXX_CXXFLAGS} ${UPCXX_LDFLAGS} -o hello upcxx/examples/basic/hello.cpp ${UPCXX_LDLIBS}
 ```
 
-On Cray systems:
-```
-#!sh
-CC ${UPCXX_CXXFLAGS} upcxx/examples/basic/hello.cpp ${UPCXX_LDLIBS}
-```
+On Cray systems (e.g., NERSC Edison and Hopper), replace "mpicxx" with "CC" in the above commands.
 
-##### 2.2. Include "upcxx_install/include/upcxx.mak" in the Makefile of your upcxx app.
+2.2. Include "$upcxx_install/include/upcxx.mak" in the Makefile of your upcxx app.
 ```
 #!make
 ## Add the following line in the UPC++ application Makefile
