@@ -55,7 +55,7 @@ ranks. UPC++ static shared variable types are implemented by a generic template:
 #!c++
 template<typename T> struct upcxx::shared_var;
 ```
-A shared variable should be defined in the global scope and its lifetime is the entire duration of the program's execution.
+A shared variable should be defined in the global scope and its lifetime is the entire program execution.
 Below is an example of accessing shared variable:
 ```
 #!c++
