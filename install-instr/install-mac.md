@@ -1,0 +1,63 @@
+###  0. Prerequisite tools and packages ###
+* C and C\+\+ compilers, such as gcc/g\+\+, clang/clang\+\+, icc/icpc, xlc/xlC, cc/CC 
+* GNU make and autotools (autoconf, automake and libtool)
+* Optional: MPI (e.g., MPICH or Open MPI) if you want to use the mpi-conduit in GASNet
+* Optional: [doxygen](http://www.stack.nl/~dimitri/doxygen/) if you want to build the documentation
+
+###  1. Obtain the upcxx source code from the git repo ###
+If you're a first-time user, here is a general tutorial about how to clone a git repo from Bitbucket: [link](https://confluence.atlassian.com/display/BITBUCKET/Clone+Your+Git+Repo+and+Add+Source+Files)
+
+For example, 
+```
+#!sh
+     git clone git@bitbucket.org:upcxx/upcxx.git  
+```
+or
+```
+#!sh
+     git clone https://bitbucket.org/upcxx/upcxx.git
+```
+
+
+### 2. Install GASNet.  Please see https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation ###
+
+### 3. Configure and build UPC\+\+ ###
+Generate the configure script 
+``` 
+#!sh
+cd upcxx
+autoreconf -i
+cd ..
+```
+
+Create an empty build directory and run the configure script in it. 
+```
+#!sh
+mkdir upcxx_build
+cd upcxx_build
+../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install CXX=my_c++_compiler CC=my_c_compiler 
+## "/path/to/${conduit}-seq.mak" is the absolute path to the GASNet Makefile fragment. 
+## E.g, "gasnet_install_path/include/mpi-conduit/mpi-seq.mak" for the GASNet mpi conduit.  
+```
+
+Here are some examples for common platforms:
+
+* Mac OS with clang compilers and GASNet mpi-conduit 
+```
+#!sh
+## mpicxx is the MPI C++ compiler wrapper
+../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=$HOME/upcxx_install CC=clang CXX=mpicxx
+```
+Next is the easy part: make and make install
+```
+#!sh
+make
+make install
+```
+
+### 4. Check the UPC++ installation
+``` 
+#!sh
+cd /path/to/upcxx_install
+```
+UPC\+\+ headers files are in "include" and libraries files are in "lib".  In addition, you may find some UPC\+\+ example executables in "bin".  
