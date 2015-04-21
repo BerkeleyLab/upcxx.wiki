@@ -15,7 +15,7 @@ source $upcxx_install/bin/upcxx_var.sh  ## this will add $upcxx_install/bin in y
 upc++ -c hello.cpp  ## compile hello.cpp to hello.o
 upc++ hello.cpp     ## compile hello.cpp and link it to a.out
 upc++ -show  ## print the command line that upc++ would execute
-upc++ -help  ## print the help message
+upc++ -h     ## print the help message
 ```
 
 2.2. load the UPC++ flags into your environment variables 
