@@ -19,7 +19,9 @@ or
 ```
 
 
-### 2. Install GASNet.  Please see https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation ###
+### 2. If your system doesn't have GASNet or Berkeley UPC, which includes GASNet, installed, please install GASNet first (or Berkeley UPC if needed) ###
+
+Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README), [Berkeley UPC docs](http://upc.lbl.gov/docs/), [the tips here](https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation). 
 
 ### 3. Configure and build UPC\+\+ ###
 Generate the configure script 
