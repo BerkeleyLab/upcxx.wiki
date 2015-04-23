@@ -1,7 +1,8 @@
 ###  0. Prerequisite tools and packages ###
 * C and C\+\+ compilers, such as gcc/g\+\+, clang/clang\+\+, icc/icpc, xlc/xlC, cc/CC 
 * GNU make and autotools (autoconf, automake and libtool)
-* Optional: MPI (e.g., MPICH or Open MPI) if you want to use the mpi-conduit in GASNet
+* Python and BASH
+* Recommend but optional: MPI (e.g., [MPICH](https://www.mpich.org/downloads/)) if you want to use the mpi-conduit of GASNet for multi-process execution
 * Optional: [doxygen](http://www.stack.nl/~dimitri/doxygen/) if you want to build the documentation
 
 ###  1. Obtain the upcxx source code from the git repo ###
@@ -10,18 +11,20 @@ If you're a first-time user, here is a general tutorial about how to clone a git
 For example, 
 ```
 #!sh
-     git clone git@bitbucket.org:upcxx/upcxx.git  
+     git clone git@bitbucket.org:upcxx/upcxx.git
+     git checkout develop  ## get the latest features from the develop branch  
 ```
 or
 ```
 #!sh
      git clone https://bitbucket.org/upcxx/upcxx.git
+     git checkout develop  ## get the latest features from the develop branch
 ```
 
 
 ### 2. If your system doesn't have GASNet or Berkeley UPC installed, please install GASNet first (or Berkeley UPC if you want both) ###
 
-Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README), [Berkeley UPC docs](http://upc.lbl.gov/docs/), and the [tips here](https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation). 
+Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README), [Berkeley UPC docs](http://upc.lbl.gov/docs/), and [the tips here](https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation). 
 
 A simple way to find out if you have Berkeley UPC (BUPC) installed is to run "which upcc".  You can load BUPC into your environment on NERSC systems by "module load bupc".
 
@@ -41,7 +44,7 @@ Generate the configure script
 ``` 
 #!sh
 cd upcxx
-autoreconf -i
+./Bootstrap.sh
 cd ..
 ```
 
@@ -76,7 +79,7 @@ Here are some examples for common platforms:
  ../upcxx/configure --with-gasnet=$gasnet_install_path/include/gemini-conduit/gemini-seq.mak --prefix=$HOME/upcxx_install --disable-shared CC=cc CXX=CC
 ```
 
-Don't forget to make and make install
+Next is the easy part: make and make install
 ```
 #!sh
 make
@@ -88,4 +91,4 @@ make install
 #!sh
 cd /path/to/upcxx_install
 ```
-UPC\+\+ headers files are in "include" and libraries files are in "lib".  In addition, you may find some UPC\+\+ example executables in "bin".  
+UPC\+\+ headers files are in "include" and libraries files are in "lib".  In addition, you may find the UPC\+\+ complier wrapper (upc++), environment shell scripts (upcxx_vars.sh) and some example executables in "bin".  
