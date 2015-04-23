@@ -19,9 +19,24 @@ or
 ```
 
 
-### 2. If your system doesn't have GASNet or Berkeley UPC, which includes GASNet, installed, please install GASNet first (or Berkeley UPC if needed) ###
+### 2. If your system doesn't have GASNet or Berkeley UPC installed, please install GASNet first (or Berkeley UPC if you want both) ###
 
-Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README), [Berkeley UPC docs](http://upc.lbl.gov/docs/), [the tips here](https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation). 
+Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README), [Berkeley UPC docs](http://upc.lbl.gov/docs/), and the [tips here](https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation). 
+
+A simple way to find out if you have Berkeley UPC (BUPC) installed is to run "which upcc".  You can load BUPC into your environment on NERSC systems by "module load bupc".
+
+```
+#!sh
+module load bupc
+which upcc
+/usr/common/ftg/upc/2.20.0/PrgEnv-intel-5.2.40-15.0.1.133/runtime/inst/bin/upcc
+
+For this example, 
+"/usr/common/ftg/upc/2.20.0/PrgEnv-intel-5.2.40-15.0.1.133/runtime/inst/opt/include/aries-conduit/aries-seq.mak"
+is the file name that you should provide to UPC++ configure argument "--with-gasnet".  
+And please replace "aries" to other conduit names available in GASNet and replace the path to GASNet with 
+the one on your system.
+```
 
 ### 3. Configure and build UPC\+\+ ###
 Generate the configure script 
