@@ -27,15 +27,13 @@ A simple way to find out if you have Berkeley UPC (BUPC) installed is to run "wh
 
 ```
 #!sh
-module load bupc
 which upcc
-/usr/common/ftg/upc/2.20.0/PrgEnv-intel-5.2.40-15.0.1.133/runtime/inst/bin/upcc
+/opt/install/bupc_2.18.2_clang/bin/upcc
 
-For this example, 
-"/usr/common/ftg/upc/2.20.0/PrgEnv-intel-5.2.40-15.0.1.133/runtime/inst/opt/include/aries-conduit/aries-seq.mak"
+For this example, "/opt/install/bupc_2.18.2_clang/opt/include/mpi-conduit/mpi-seq.mak"
 is the file name that you should provide to UPC++ configure argument "--with-gasnet".  
-And please replace "aries" to other conduit names available in GASNet and replace the path to GASNet with 
-the one on your system.
+And please replace "mpi" to other conduit names available in GASNet and replace the path 
+to GASNet with the one on your system.
 ```
 
 ### 3. Configure and build UPC\+\+ ###
