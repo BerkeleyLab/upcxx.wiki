@@ -11,16 +11,10 @@ If you're a first-time user, here is a general tutorial about how to clone a git
 For example, 
 ```
 #!sh
-     git clone git@bitbucket.org:upcxx/upcxx.git
-     git checkout develop  ## get the latest features from the develop branch  
-```
-or
-```
-#!sh
-     git clone https://bitbucket.org/upcxx/upcxx.git
+     
+     git clone https://bitbucket.org/upcxx/upcxx.git ## or git clone git@bitbucket.org:upcxx/upcxx.git  
      git checkout develop  ## get the latest features from the develop branch
 ```
-
 
 ### 2. If your system doesn't have GASNet or Berkeley UPC installed, please install GASNet first (or Berkeley UPC if you want both) ###
 
