@@ -31,7 +31,7 @@ which upcc
 /opt/install/bupc_2.18.2_clang/bin/upcc
 
 For this example, "/opt/install/bupc_2.18.2_clang/opt/include/mpi-conduit/mpi-seq.mak"
-is the file name that you should provide to UPC++ configure argument "--with-gasnet".  
+is the file name that you should pass to UPC++ configure argument "--with-gasnet" in the next step.  
 And please replace "mpi" to other conduit names available in GASNet and replace the path 
 to GASNet with the one on your system.
 ```
