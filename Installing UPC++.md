@@ -12,7 +12,7 @@ For example,
 ```
 #!sh
      
-     git clone https://bitbucket.org/upcxx/upcxx.git ## or git clone git@bitbucket.org:upcxx/upcxx.git  
+     git clone https://bitbucket.org/upcxx/upcxx.git ## Or git clone git@bitbucket.org:upcxx/upcxx.git  
      git checkout develop  ## get the latest features from the develop branch
 ```
 
@@ -38,7 +38,7 @@ Generate the configure script
 ``` 
 #!sh
 cd upcxx
-./Bootstrap.sh
+./Bootstrap.sh  ## Or autoreconf -fi
 cd ..
 ```
 
