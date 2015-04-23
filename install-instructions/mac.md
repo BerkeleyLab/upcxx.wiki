@@ -11,20 +11,14 @@ If you're a first-time user, here is a general tutorial about how to clone a git
 For example, 
 ```
 #!sh
-     git clone git@bitbucket.org:upcxx/upcxx.git  
+     
+     git clone https://bitbucket.org/upcxx/upcxx.git ## Or git clone git@bitbucket.org:upcxx/upcxx.git  
      git checkout develop  ## get the latest features from the develop branch
 ```
-or
-```
-#!sh
-     git clone https://bitbucket.org/upcxx/upcxx.git
-     git checkout develop  ## get the latest features from the develop branch
-```
-
 
 ### 2. If your system doesn't have GASNet or Berkeley UPC installed, please install GASNet first (or Berkeley UPC if you want both) ###
 
-Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README), [Berkeley UPC docs](http://upc.lbl.gov/docs/), and the [tips here](https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation). 
+Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README), [Berkeley UPC docs](http://upc.lbl.gov/docs/), and [the tips here](https://bitbucket.org/upcxx/upcxx/wiki/GASNet%20Installation). 
 
 A simple way to find out if you have Berkeley UPC (BUPC) installed is to run "which upcc".  You can load BUPC into your environment on NERSC systems by "module load bupc".
 
@@ -44,7 +38,7 @@ Generate the configure script
 ``` 
 #!sh
 cd upcxx
-./Bootstrap.sh
+./Bootstrap.sh  ## Or autoreconf -fi
 cd ..
 ```
 
