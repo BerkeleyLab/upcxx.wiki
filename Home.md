@@ -1,4 +1,3 @@
-![upc++ logo 20150505.png](https://bitbucket.org/repo/KbBG4B/images/2293941897-upc++%20logo%2020150505.png)
 ### UPC\+\+ is a PGAS extension for C\+\+. ###
 
 * [Installing UPC++](https://bitbucket.org/upcxx/upcxx/wiki/Installing%20UPC++) 
