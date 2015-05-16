@@ -1,4 +1,4 @@
-### UPC++ License Agreement (BSD kind)
+### UPC++ License Agreement (Modified BSD License)
 
 UPC++, Copyright (c) 2014, The Regents of the University of
 California, through Lawrence Berkeley National Laboratory (subject to

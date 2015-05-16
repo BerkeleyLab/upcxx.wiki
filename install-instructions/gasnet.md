@@ -1,15 +1,15 @@
 ### Obtain the GASNet source code patched for UPC++ ###
 
-* Download the source tar ball ([click](https://drive.google.com/folderview?id=0B45DXGnrKmIwelZuRGxCOGs3Rzg&usp=sharing)).  Here is why we need a patch for GASNet ([link](https://bitbucket.org/upcxx/upcxx/wiki/Why%20need%20a%20patched%20version%20of%20GASNet%20for%20UPC++)).
+* Download the source tar ball from [gasnet.lbl.gov](http://gasnet.lbl.gov/#download).  It is highly recommended to disable the PSHM Barrier feature in GASNet because it may cause ***deadlocks*** in UPC++ applications. Here is [why and how to apply the patch](https://bitbucket.org/upcxx/upcxx/wiki/Why%20need%20a%20patched%20version%20of%20GASNet%20for%20UPC++).
 
 ```
 #!sh
-     tar zxvf GASNet-1.22.0-patched.tar.gz
+     tar zxvf GASNet-1.24.0.tar.gz 
 ```
  
 Suppose ***gasnet_src*** is the path to the GASNet source code, ***gasnet_build*** is the directory for compiling GASNet and ***gasnet_install*** is the path where GASNet will be installed.  
 
-### Bootstrap to create the configure script if it's not already in the source directory ###
+### Optional: generate the configure script if it's not already in the source directory ###
 ```
 #!sh
      cd gasnet_src
