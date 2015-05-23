@@ -2,7 +2,7 @@
 
 ### 2015 ###
 
-* Jorge González-Domínguez , Jan C. Kässens, Lars Wienbrandt, Bertil Schmidt; "Large-Scale Genome-Wide Association Studies on a GPU Cluster Using a CUDA-Accelerated PGAS Programming Model", accepted to International Journal of High Performance Computing Applications (IJHPCA) 
+* Jorge González-Domínguez , Jan C. Kässens, Lars Wienbrandt, Bertil Schmidt; "Large-Scale Genome-Wide Association Studies on a GPU Cluster Using a CUDA-Accelerated PGAS Programming Model", International Journal of High Performance Computing Applications (IJHPCA). [paper](http://gac.udc.es/~jgonzalezd/publications/IJHPCA15.pdf) 
 
 * Scott French, Yili Zheng, Barbara Romanowicz, Katherine Yelick; "Parallel Hessian Assembly for Seismic Waveform Inversion Using Global Updates", International Parallel and Distributed Processing Symposium (IPDPS), May 2015
 
