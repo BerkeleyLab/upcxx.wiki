@@ -12,7 +12,17 @@ For example,
 ```
 #!sh
      
-     git clone https://bitbucket.org/upcxx/upcxx.git ## Or git clone git@bitbucket.org:upcxx/upcxx.git  
+     git clone https://bitbucket.org/upcxx/upcxx.git ## Or git clone git@bitbucket.org:upcxx/upcxx.git
+     cd upcxx
+     git checkout develop  ## get the latest features from the develop branch
+```
+
+Optional: obtain the source code for the UPC++ multidimensional array library, which should be placed in the `include` directory of upcxx:
+```
+#!sh
+     cd include
+     git clone https://bitbucket.org/upcxx/upcxx-arrays.git ## Or git clone git@bitbucket.org:upcxx/upcxx-arrays.git
+     cd upcxx-arrays
      git checkout develop  ## get the latest features from the develop branch
 ```
 
@@ -50,6 +60,7 @@ cd upcxx_build
 ../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install CXX=my_c++_compiler CC=my_c_compiler 
 ## "/path/to/${conduit}-seq.mak" is the absolute path to the GASNet Makefile fragment. 
 ## E.g, "gasnet_install_path/include/mpi-conduit/mpi-seq.mak" for the GASNet mpi conduit.  
+## Add --enable-md-arrays to build the UPC++ multidimensional array library as well.
 ```
 
 Here are some examples for common platforms:
