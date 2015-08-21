@@ -150,6 +150,8 @@ upcxx_finish {
 } // all previously issued async and async_copy operations are done at this point
 ```
 
+Additional information about [async](https://bitbucket.org/upcxx/upcxx/wiki/async).
+
 #### Progress function ####
 Each UPC++ process (rank) should call the *advance* function to execute incoming tasks sent by other processes. 
 ```
