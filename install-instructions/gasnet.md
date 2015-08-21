@@ -1,6 +1,6 @@
 ### Obtain the GASNet source code patched for UPC++ ###
 
-* Download the source tar ball from [gasnet.lbl.gov](http://gasnet.lbl.gov/#download).  It is highly recommended to disable the PSHM Barrier feature in GASNet because it may cause ***deadlocks*** in UPC++ applications. Here is [why and how to apply the patch](https://bitbucket.org/upcxx/upcxx/wiki/Why%20need%20a%20patched%20version%20of%20GASNet%20for%20UPC++).
+* Download the source tar ball from [gasnet.lbl.gov](http://gasnet.lbl.gov/#download).  It is highly recommended to disable the PSHM barrier feature in GASNet because it may cause ***deadlocks*** in UPC++ applications. Here is [how to turn PSHM barrier off](https://bitbucket.org/upcxx/upcxx/wiki/Turning%20off%20GASNet%20PSHM%20barrier%20for%20UPC++).
 
 ```
 #!sh

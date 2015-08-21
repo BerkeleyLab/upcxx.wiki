@@ -6,7 +6,6 @@
 
 #### 2. Add UPC++ compiler/linker flags when compiling and linking a UPC++ application program
 You can get the required UPC++ compiler/linker flags by one of the following three methods:
-(Note: you need the latest version of the UPC++ "develop" branch to get these features.)
 
 2.1. use the "upc++" compiler driver (wrapper) to compile and link your code. upc++ is installed in $upcxx_install/bin.  You may add it to your PATH by "source $upcxx_install/bin/upcxx_var.sh".  Please replace "$upcxx_install" with the path where UPC++ is installed on your system.
 ```
