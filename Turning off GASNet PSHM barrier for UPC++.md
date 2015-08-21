@@ -4,7 +4,7 @@ For example, the following command is for running configure on Cray XC30:
 #!sh
 ~/gasnet/cross-configure-crayxc-linux CC="cc -DGASNETI_PSHM_BARRIER_HIER=0"
 ```
-Please replace "cc" with your preferred C compiler on your systems.  Note that GASNet's configure will ignore any setting of CFLAGS or CXXFLAGS.  Therefore we need to pass the required "-DGASNETI_PSHM_BARRIER_HIER=0" flag to the C compiler by setting CC.
+Please replace "cc" with your preferred C compiler on your systems.  Note that GASNet's configure will ignore any setting of CFLAGS or CXXFLAGS.  Therefore, we need to pass the required "-DGASNETI_PSHM_BARRIER_HIER=0" flag to the C compiler by setting CC.
 
 If you use a standard installation of GASNet, you may turn off the PSHM feature completely at runtime by setting the following environment variable:
 ```
