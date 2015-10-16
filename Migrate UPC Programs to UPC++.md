@@ -1,6 +1,6 @@
 # UPC++ Equivalents of UPC Features #
 
-*All UPC++ types and functions are default to be in the `upcxx` namespace!  For example, `shared_var` is `upcxx::shared_var`.
+*All UPC++ types and functions are default to be in the `upcxx` namespace.  For example, `shared_var` is `upcxx::shared_var`.  In the table below, we assume `using namespace upcxx;`.
 *
 
 |   Feature |  UPC  |   UPC++ |  
