@@ -26,11 +26,12 @@ Optional: obtain the source code for the UPC++ multidimensional array library, w
      git checkout develop  ## get the latest features from the develop branch
 ```
 
-### 2. If your system doesn't have GASNet or Berkeley UPC installed, please install GASNet first (or Berkeley UPC if you want both) ###
+### 2. Install GASNet ###
 
-Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README), [Berkeley UPC docs](http://upc.lbl.gov/docs/), and [the tips of installing GASNet for UPC++](https://bitbucket.org/upcxx/upcxx/wiki/install-instructions/gasnet). 
+UPC++ is implemented on top of GASNet so we need to install GASNet before installing UPC++. Please see [GASNet Readme](http://gasnet.lbl.gov/dist/README) and [the tips of installing GASNet for UPC++](https://bitbucket.org/upcxx/upcxx/wiki/install-instructions/gasnet). 
 
-A simple way to find out if you have Berkeley UPC (BUPC) installed is to run "which upcc".  You can load BUPC into your environment on NERSC systems by "module load bupc".
+
+ You might already have GASNet installed if you have an existing Berkeley UPC compiler installed. A simple way to find out if you have Berkeley UPC (BUPC) installed is to run "which upcc".  You can load BUPC into your environment on NERSC systems by "module load bupc".
 
 ```
 #!sh
