@@ -1,4 +1,4 @@
-### Obtain the GASNet source code patched for UPC++ ###
+### Download GASNet source code ###
 
 * Download the source tar ball from [gasnet.lbl.gov](http://gasnet.lbl.gov/#download).  
 ```
