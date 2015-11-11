@@ -2,7 +2,7 @@
 * C and C\+\+ compilers, such as gcc/g\+\+, clang/clang\+\+, icc/icpc, xlc/xlC, cc/CC 
 * GNU make and autotools (autoconf, automake and libtool)
 * Python and BASH
-* Recommend but optional: MPI (e.g., [MPICH](https://www.mpich.org/downloads/)) if you want to use the mpi-conduit of GASNet for multi-process execution
+* Optional: MPI (e.g., [MPICH](https://www.mpich.org/downloads/)) if you want to use the mpi-conduit of GASNet for multi-process execution
 * Optional: [doxygen](http://www.stack.nl/~dimitri/doxygen/) if you want to build the documentation
 
 ###  1. Obtain the upcxx source code from the git repo ###
