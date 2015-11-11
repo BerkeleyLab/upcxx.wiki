@@ -2,8 +2,10 @@
 * C and C\+\+ compilers, such as gcc/g\+\+, clang/clang\+\+, icc/icpc, xlc/xlC, cc/CC 
 * GNU make and autotools (autoconf, automake and libtool)
 * Python and BASH
-* Optional: MPI (e.g., [MPICH](https://www.mpich.org/downloads/)) if you want to use the mpi-conduit of GASNet for multi-process execution
+* Optional: MPI (e.g., [MPICH](https://www.mpich.org/downloads/) or [OpenMPI](http://www.open-mpi.org/)) if you want to use the mpi-conduit of GASNet for multi-process execution
 * Optional: [doxygen](http://www.stack.nl/~dimitri/doxygen/) if you want to build the documentation
+
+If your autoconf and automake tools were installed using brew (for instance, on OSX platforms where you don't get these packages as part of the XCode command line tools) you will need to install libtool with brew as well.  The aclocal default path will not find the libtool you already have on your system.  brew will see the existing libtool and name it's tool glibtool and glibtoolize but aclocal will recognize them.
 
 ###  1. Obtain the upcxx source code from the git repo ###
 If you're a first-time user, here is a general tutorial about how to clone a git repo from Bitbucket: [link](https://confluence.atlassian.com/display/BITBUCKET/Clone+Your+Git+Repo+and+Add+Source+Files)
