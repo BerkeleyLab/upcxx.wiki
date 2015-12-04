@@ -2,9 +2,11 @@
 
 ### 2015 ###
 
+* Akihiro Hayashi, Jisheng Zhao, Michael Ferguson, Vivek Sarkar, "LLVM-based Communication Optimizations for PGAS Programs", LLVM-HPC2015, co-located with SC15, November 15-20, 2015. [paper](http://ahayashi.blogs.rice.edu/files/2013/07/Chapel_LLVM_camera_ready-q6usv4.pdf)
+
 * Scott French, Barbara Romanowicz; "Broad plumes rooted at the base of the Earth's mantle beneath major hotspots", Nature 525, 95–99 (03 September 2015). [paper](http://www.nature.com/nature/journal/v525/n7567/abs/nature14876.html)
 
-* Hongzhang Shan, Samuel Williams, Yili Zheng, Amir Kamil and Katherine Yelick; "Implementing High-Performance Geometric Multigrid Solver With Naturally-Grained Messages", 9th International Conference on Partitioned Global Address Space Programming Models (PGAS), September 2015.
+* Hongzhang Shan, Samuel Williams, Yili Zheng, Amir Kamil and Katherine Yelick; "Implementing High-Performance Geometric Multigrid Solver With Naturally-Grained Messages", 9th International Conference on Partitioned Global Address Space Programming Models (PGAS), September 2015. [paper](http://web.eecs.umich.edu/~akamil/papers/pgas15.pdf), [slides](http://hpcl.seas.gwu.edu/pgas15/slides/pgas15_shan.pdf)
  
 * Jorge González-Domínguez , Jan C. Kässens, Lars Wienbrandt, Bertil Schmidt; "Large-Scale Genome-Wide Association Studies on a GPU Cluster Using a CUDA-Accelerated PGAS Programming Model", International Journal of High Performance Computing Applications (IJHPCA). [paper](http://gac.udc.es/~jgonzalezd/publications/IJHPCA15.pdf) 
 
