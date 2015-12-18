@@ -19,13 +19,18 @@ finish {
 ```
 
 ### async with events ###
-`async` and `async_copy` can take an optional argument, the pointer to an event object that will be signaled after the current non-blocking operation is completed remotely.
+`async` and `async_copy` can take an optional argument, the pointer to an event object that will be signaled after the current non-blocking operation is completed remotely.  The event object must be pre-allocated by the async caller (e.g., using `new` or defined somewhere).
 
 ```
 #!c++
+event ack;
+
 async(uint32_t rank, event *ack)(FuncType function, T1 arg1, T2 arg2, ...);
 async_copy(T* src, T* dst, size_t count, event *ack);
 ```
+
+You may call the `wait` member function of `event` to wait for the completion of a task, for example, `ack->wait()`.
+If you just want to check the completion status of an event without blocking or doing any other UPC++ work, you can use the `try` member function, which returns 1 if the event is signaled and returns 0 otherwise.
 
 Eaxample
 ```
