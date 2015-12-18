@@ -19,6 +19,15 @@ finish {
 ```
 
 ### async with events ###
+`async` and `async_copy` can take an optional argument, the pointer to an event object that will be signaled after the current non-blocking operation is completed remotely.
+
+```
+#!c++
+async(uint32_t rank, event *ack)(FuncType function, T1 arg1, T2 arg2, ...);
+async_copy(T* src, T* dst, size_t count, event *ack);
+```
+
+Eaxample
 ```
 #!c++
 #include <upcxx.h>
