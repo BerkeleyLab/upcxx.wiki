@@ -1,8 +1,12 @@
 ## Publications using UPC++ ##
 
+### 2016 ###
+
+* David Ozog, Amir Kamil, Yili Zheng, Paul Hargrove, Jeff R. Hammond, Allen Malony, Wibe de Jong, Katherine Yelick; "A Hartree-Fock Application using UPC++ and the New DArray Library", to appear in IPDPS2016
+
 ### 2015 ###
 
-* Akihiro Hayashi, Jisheng Zhao, Michael Ferguson, Vivek Sarkar, "LLVM-based Communication Optimizations for PGAS Programs", LLVM-HPC2015, co-located with SC15, November 15-20, 2015. [paper](http://ahayashi.blogs.rice.edu/files/2013/07/Chapel_LLVM_camera_ready-q6usv4.pdf)
+* Akihiro Hayashi, Jisheng Zhao, Michael Ferguson, Vivek Sarkar; "LLVM-based Communication Optimizations for PGAS Programs", LLVM-HPC2015, co-located with SC15, November 15-20, 2015. [paper](http://ahayashi.blogs.rice.edu/files/2013/07/Chapel_LLVM_camera_ready-q6usv4.pdf)
 
 * Scott French, Barbara Romanowicz; "Broad plumes rooted at the base of the Earth's mantle beneath major hotspots", Nature 525, 95–99 (03 September 2015). [paper](http://www.nature.com/nature/journal/v525/n7567/abs/nature14876.html)
 
