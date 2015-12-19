@@ -2,7 +2,7 @@
 
 ### 2016 ###
 
-* David Ozog, Amir Kamil, Yili Zheng, Paul Hargrove, Jeff R. Hammond, Allen Malony, Wibe de Jong, Katherine Yelick; "A Hartree-Fock Application using UPC++ and the New DArray Library", to appear in IPDPS2016
+* David Ozog, Amir Kamil, Yili Zheng, Paul Hargrove, Jeff R. Hammond, Allen Malony, Wibe de Jong, Katherine Yelick; "A Hartree-Fock Application using UPC++ and the New DArray Library", International Parallel and Distributed Processing Symposium (IPDPS), May 2016.
 
 ### 2015 ###
 
