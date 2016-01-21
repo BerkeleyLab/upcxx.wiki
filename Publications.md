@@ -4,6 +4,8 @@
 
 * David Ozog, Amir Kamil, Yili Zheng, Paul Hargrove, Jeff R. Hammond, Allen Malony, Wibe de Jong, Katherine Yelick; "A Hartree-Fock Application using UPC++ and the New DArray Library", International Parallel and Distributed Processing Symposium (IPDPS), May 2016.
 
+* Jorge González-Domínguez, Yongchao Liu, Bertil Schmidt; "Parallel and Scalable Short-Read Alignment on Multi-Core Clusters Using UPC++", PLoS ONE 11(1), January 5, 2016. [paper](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0145490)
+
 ### 2015 ###
 
 * Akihiro Hayashi, Jisheng Zhao, Michael Ferguson, Vivek Sarkar; "LLVM-based Communication Optimizations for PGAS Programs", LLVM-HPC2015, co-located with SC15, November 15-20, 2015. [paper](http://ahayashi.blogs.rice.edu/files/2013/07/Chapel_LLVM_camera_ready-q6usv4.pdf)
