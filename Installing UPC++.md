@@ -32,7 +32,7 @@ Optional: obtain the source code for the UPC++ multidimensional array library, w
 
 UPC++ is implemented on top of GASNet.  Please see [Installing GASNet for UPC++](https://bitbucket.org/upcxx/upcxx/wiki/install-instructions/gasnet) for details. 
 
-Your system might already have GASNet if the Berkeley UPC compiler has been installed. A simple way to find out if you have Berkeley UPC (BUPC) installed is to run "which upcc".  You can load BUPC into your environment on NERSC systems by "module load bupc".
+Your system might already have GASNet if the Berkeley UPC compiler has been installed. A simple way to find out if you have Berkeley UPC (BUPC) installed is to run `which upcc`.  You can load BUPC into your environment on NERSC systems by `module load bupc`.
 
 ```
 #!sh
@@ -94,8 +94,17 @@ make install
 ```
 
 ### 4. Check the UPC++ installation
+You may run automated testing in the build directory:
 ``` 
 #!sh
-cd /path/to/upcxx_install
+cd /path/to/upcxx_build
+make check 
 ```
-UPC\+\+ headers files are in "include" and libraries files are in "lib".  In addition, you may find the UPC\+\+ complier wrapper (upc++), environment shell scripts (upcxx_vars.sh) and some example executables in "bin".  
+Note that the default `make check` rule only works for mpi-conduit and smp-conduit.  You may need to customize it for your system environment (e.g., setting `TESTS_ENVIRONMENT`).
+
+If the installation process completes successfully, you should be able to find UPC\+\+ in the install directory.
+``` 
+#!sh
+ls /path/to/upcxx_install
+```
+UPC\+\+ header files are in `include` and the libraries are in `lib`.  UPC\+\+ complier wrapper `upc++`, environment shell scripts `upcxx_vars.sh` and `upcxx_vars.csh`, and some examples are in `bin`.  
