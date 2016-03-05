@@ -14,6 +14,8 @@
 * oughtred: a distributed-memory path-tracer
 * [HPGMG-FV](https://bitbucket.org/upcxx/hpgmg/branch/hpgmg-upcxx): High-performance Geometric Multigrid (only the finite-volume solver part has a UPC++ version.)  
 * [parSRA](http://sourceforge.net/projects/parsra/): a framework to execute short read aligners on compute clusters. 
+* [BoxLib](https://github.com/BoxLib-Codes/BoxLib): Block-Structured AMR Framework
+
 ### UPC++ Publications ###
 * <https://bitbucket.org/upcxx/upcxx/wiki/Publications>
 
