@@ -12,9 +12,10 @@
 * GUPS, sample sort, 2-D FFT, dense matrix-matrix multiplication (SUMMA), LULESH ([in upcxx/examples](https://bitbucket.org/upcxx/upcxx/src/5f438c2496592bfdda0c042471d538cde7e937d7/examples/?at=master)) 
 * NPB CG and MG, merge sort, knapsack, stencil (require [upcxx-arrays](https://bitbucket.org/upcxx/upcxx-arrays) extension)
 * oughtred: a distributed-memory path-tracer
-* [HPGMG-FV](https://bitbucket.org/upcxx/hpgmg/branch/hpgmg-upcxx): High-performance Geometric Multigrid (only the finite-volume solver part has a UPC++ version.)  
+* [HPGMG-FV](https://bitbucket.org/upcxx/hpgmg/branch/hpgmg-upcxx): High-performance Geometric Multigrid
 * [parSRA](http://sourceforge.net/projects/parsra/): a framework to execute short read aligners on compute clusters. 
 * [BoxLib](https://github.com/BoxLib-Codes/BoxLib): Block-Structured AMR Framework
+* [symPACK](http://www.sympack.org): solver for sparse symmetric matrices
 
 ### UPC++ Publications ###
 * <https://bitbucket.org/upcxx/upcxx/wiki/Publications>
