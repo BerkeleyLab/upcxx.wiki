@@ -1,4 +1,4 @@
-### UPC\+\+ is a PGAS extension for C\+\+. ###
+### How to use UPC\+\+ ###
 
 * [Installing UPC++](https://bitbucket.org/upcxx/upcxx/wiki/Installing%20UPC++) 
 * [Compiling UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Compiling%20UPC++%20Applications)
