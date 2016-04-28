@@ -20,4 +20,9 @@
 ### UPC++ Publications ###
 * <https://bitbucket.org/upcxx/upcxx/wiki/Publications>
 
+### Related Projects ###
+* UPC++ Multidimensional Arrays: <https://bitbucket.org/upcxx/upcxx-arrays>
+* UPC++ Distributed Arrays: <https://bitbucket.org/upcxx/upcxx-darrays>
+* Habanero-UPC++: <http://habanero-rice.github.io/habanero-upc> 
+
 #### If you have questions or suggestions about UPC\+\+, or would like to contribute to UPC\+\+, please contact *upcxx@googlegroups.com*. ####
