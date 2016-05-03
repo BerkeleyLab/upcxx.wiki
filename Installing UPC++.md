@@ -67,11 +67,25 @@ cd upcxx_build
 
 Here are some examples for common platforms:
 
-* Mac OS with clang compilers and GASNet mpi-conduit 
+* Mac OS with Clang compilers and GASNet mpi-conduit 
 ```
 #!sh
-## mpicxx is the MPI C++ compiler wrapper
-../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=$HOME/upcxx_install CC=clang CXX=mpicxx
+## mpicxx should use clang++ as the underlying C++ compiler in this case
+../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=$HOME/upcxx_install CC="clang -g" CXX="mpicxx -g"
+```
+
+* Linux with GCC compilers and GASNet mpi-conduit 
+```
+#!sh
+## mpicxx should use g++ as the underlying C++ compiler in this case
+../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=$HOME/upcxx_install CC="gcc -g" CXX="mpicxx -g"
+```
+
+* Linux with Intel compilers and GASNet mpi-conduit 
+```
+#!sh
+## mpicxx should use icpc as the underlying C++ compiler in this case
+../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=$HOME/upcxx_install CC="icc -g" CXX="mpicxx -g"
 ```
 
 * NERSC Edison (Cray XC30) with default Intel compilers and GASNet aries-conduit
