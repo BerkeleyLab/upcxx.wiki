@@ -66,8 +66,8 @@ cd upcxx_build
 
 Commonly used configure options:
 
-  * `--enable-md-arrays`: build the UPC++ multidimensional array library
-  * `--enable-64bit-global-ptr`: store global pointer in a 64-bit date type; global pointer is stored in a 96-bit struct by default
+  * `--enable-md-arrays`: build multidimensional array library (you need to have `upcxx-arrays` in `upcxx/include`)
+  * `--enable-64bit-global-ptr`: use 64-bit global pointer type; otherwise global pointers may be larger than 64 bits
   * `--enable-short-names`: define `foreach finish teamsplit memberof` for the equivalent macros prefixed by `upcxx_`
 
 Here are some examples for common platforms:
@@ -93,7 +93,7 @@ Here are some examples for common platforms:
 ../upcxx/configure --with-gasnet=$gasnet_install_path/include/mpi-conduit/mpi-seq.mak --prefix=$HOME/upcxx_install CC="icc -g" CXX="mpicxx -g"
 ```
 
-* NERSC Edison (Cray XC30) with default Intel compilers and GASNet aries-conduit
+* NERSC Edison (Cray XC30) and Cori (Cray XC40) with default Intel compilers and GASNet aries-conduit
 ```
 #!sh
  ../upcxx/configure --with-gasnet=$gasnet_install_path/include/aries-conduit/aries-seq.mak --prefix=$HOME/upcxx_install CC=cc CXX=CC
