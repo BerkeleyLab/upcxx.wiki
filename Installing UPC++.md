@@ -62,8 +62,13 @@ cd upcxx_build
 ../upcxx/configure --with-gasnet=/path/to/${conduit}-seq.mak --prefix=/path/to/install CXX=my_c++_compiler CC=my_c_compiler 
 ## "/path/to/${conduit}-seq.mak" is the absolute path to the GASNet Makefile fragment. 
 ## E.g, "gasnet_install_path/include/mpi-conduit/mpi-seq.mak" for the GASNet mpi conduit.  
-## Add --enable-md-arrays to build the UPC++ multidimensional array library as well.
 ```
+
+Commonly used configure options:
+
+  * `--enable-md-arrays`: build the UPC++ multidimensional array library
+  * `--enable-64bit-global-ptr`: store global pointer in a 64-bit date type; global pointer is stored in a 96-bit struct by default
+  * `--enable-short-names`: define `foreach finish teamsplit memberof` for the equivalent macros prefixed by `upcxx_`
 
 Here are some examples for common platforms:
 
