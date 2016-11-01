@@ -1,18 +1,22 @@
 ### ** *2016-11-1: UPC++ Transition Period...* ** ###
 
-Due to the arrival of new funding and a restructuring of the development team, for the next few months UPC++ will be undergoing a transition phase. During this time the code will be refactored substantially to support some enhancements and new features that we are really excited about. As a consequence, development of the main repository will be frozen with respect to outside contributions (write access to the repository will be universally repealed). The standing repository will remain available in a read-only state indefinitely, but technical support will be limited.
+Due to the arrival of new funding and a restructuring of the development team, for the next few months UPC++ will be undergoing a transition phase. During this time the code will be refactored substantially to support some enhancements and new features that we are really excited about. As a consequence, development of the main repository will be frozen with respect to outside contributions (write access to the repository will be universally repealed). The standing repository will remain available in a read-only state indefinitely.
 
-Upon the unveiling of the new repository, users may encounter some degree of backward-incompatability. Large parts of the API will be undergoing deprecation. For most of those we will try to maintain a functional implementation over the newer API. Though 100% coverage will not be guaranteed, we are hopeful for something closer to 90%.
+Upon the unveiling of the new repository, users may encounter some degree of backward-incompatability. Large parts of the UPC++ "core" are undergoing upheaval, and so many facets of the API may be deprecated. For most of those we will try to maintain a functional implementation against the newer API. Though 100% coverage will not be guaranteed, we are hopeful for something closer to 90%. As for non-core functionality (e.g. the "upcxx-arrays" extension), initial support will be utterly lacking until some later date.
 
-Things to look forward to in the new UPC++:
+Core enhancements invoking deprecation:
 
-* More flexible lambda shipping (was `upcxx::async`).
-* Proper `future's` for organizing asynchrony (was `upcxx::event`).
-* Hooks for datatype serialization so that non-trivial types can be bound in shipped lambda's.
-* Better support for threading, especially user controlled thread specialization for handling in-bound lambda's concurrently with ongoing local compute in a synchronization free manner.
+* Deprecation of `upcxx::async` to support a more general notion of shipping lambdas.
+* Deprecation of `upcxx::event` in favor of proper `future's` for organizing asynchrony.
+
+New features under consideration for UPC++:
+
+* Better support for threading, especially thread specialization for handling remotely invoked tasks concurrently with ongoing local compute in a synchronization free manner.
 * Remote atomics (compare-and-swap, fetch-add, etc.)
 * Teams (subsets of ranks).
 * Improved remote strided data access.
+
+Stay tuned!
 
 ** *...end of transition announcement.* **
 
