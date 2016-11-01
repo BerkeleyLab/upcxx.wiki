@@ -1,4 +1,4 @@
-### ** *11/1/2016: UPC++ Transition Period...* ** ###
+### ** *2016-11-1: UPC++ Transition Period...* ** ###
 
 Due to the arrival of new funding and a restructuring of the development team, for the next few months UPC++ will be undergoing a transition phase. During this time the code will be refactored substantially to support some enhancements and new features that we are really excited about. As a consequence, development of the main repository will be frozen with respect to outside contributions (write access to the repository will be universally repealed). The standing repository will remain available in a read-only state indefinitely, but technical support will be limited.
 
@@ -11,8 +11,10 @@ Things to look forward to in the new UPC++:
 * Hooks for datatype serialization so that non-trivial types can be bound in shipped lambda's.
 * Better support for threading, especially user controlled thread specialization for handling in-bound lambda's concurrently with ongoing local compute in a synchronization free manner.
 * Remote atomics (compare-and-swap, fetch-add, etc.)
+* Teams (subsets of ranks).
+* Improved remote strided data access.
 
-** *...end of transition text* **
+** *...end of transition announcement.* **
 
 ### How to use UPC\+\+ ###
 
