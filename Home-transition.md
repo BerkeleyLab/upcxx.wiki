@@ -4,17 +4,19 @@ Due to the arrival of new funding and a restructuring of the development team, f
 
 Upon the unveiling of the new repository, users may encounter some degree of backward-incompatability. Large parts of the UPC++ "core" are undergoing upheaval, and so many facets of the API may be deprecated. For most of those we will try to maintain a functional implementation against the newer API. Though 100% coverage will not be guaranteed, we are hopeful for something closer to 90%. As for non-core functionality (e.g. the "upcxx-arrays" extension), initial support will be utterly lacking until some later date.
 
-Core enhancements invoking deprecation:
-
-* Deprecation of `upcxx::async` to support a more general notion of shipping lambdas.
-* Deprecation of `upcxx::event` in favor of proper `future's` for organizing asynchrony.
-
 New features under consideration for UPC++:
 
 * Better support for threading, especially thread specialization for handling remotely invoked tasks concurrently with ongoing local compute in a synchronization free manner.
 * Remote atomics (compare-and-swap, fetch-add, etc.)
 * Teams (subsets of ranks).
 * Improved remote strided data access.
+
+Core enhancements invoking deprecation:
+
+* Deprecation of `upcxx::async` to support a more general notion of shipping lambdas.
+* Deprecation of `upcxx::event` in favor of proper `future's` for organizing asynchrony.
+
+
 
 Stay tuned!
 
