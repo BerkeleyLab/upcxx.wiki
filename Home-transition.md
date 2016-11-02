@@ -12,12 +12,6 @@ New features under consideration:
 * Teams (subsets of ranks).
 * Improved strided and indexed remote data access.
 
-Core enhancements invoking deprecation:
-
-* Deprecation of `upcxx::async` to support a more general notion of shipping lambdas.
-* Deprecation of `upcxx::event` in favor of proper `future's` for organizing asynchrony.
-
-
 
 Stay tuned!
 
