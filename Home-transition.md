@@ -9,7 +9,7 @@ New features under consideration for UPC++:
 * Better support for threading, especially thread specialization for handling remotely invoked tasks concurrently with ongoing local compute in a synchronization free manner.
 * Remote atomics (compare-and-swap, fetch-add, etc.)
 * Teams (subsets of ranks).
-* Improved remote strided data access.
+* Improved remote strided and indexed data access.
 
 Core enhancements invoking deprecation:
 
