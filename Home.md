@@ -1,3 +1,5 @@
+# THIS WIKI WAS CLONED FROM "OLD" REPO ON 2017-01-18 #
+
 ### ** *2016-11-1: UPC++ Transition Period...* ** ###
 
 Due to the arrival of new funding and a restructuring of the development team, for the next few months UPC++ will be undergoing a transition phase. During this time the code will be refactored substantially to support some enhancements and new and exciting features. As a consequence, development of the main repository will be frozen with respect to outside contributions (write access to the repository will be universally repealed). The standing repository will remain available in a read-only state indefinitely.
