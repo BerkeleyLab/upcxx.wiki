@@ -1,50 +1,62 @@
-# THIS WIKI WAS CLONED FROM "OLD" REPO ON 2017-01-18 #
+# UPC++ Version 1.0
 
-### ** *2016-11-1: UPC++ Transition Period...* ** ###
+### Overview
 
-Due to the arrival of new funding and a restructuring of the development team, for the next few months UPC++ will be undergoing a transition phase. During this time the code will be refactored substantially to support some enhancements and new and exciting features. As a consequence, development of the main repository will be frozen with respect to outside contributions (write access to the repository will be universally repealed). The standing repository will remain available in a read-only state indefinitely.
-Please contact us (addresses at bottom of this page) if you have plans to work with your own enhancements to UPC++ during the transition period.
+Last November we froze the main UPC++ repository as part of a transition phase. Today we would like to inform you of coming changes. The current status of the main UPC++ repository is that it will remain frozen in maintenance-only mode. 
+ 
+By June 30, 2017, we will post a specification for UPC++ that differs substantially from version 0.1.  With even greater vigor than before, UPC++ will offer performance delivered by the hardware. It will leverage GASNet-EX to deliver on this commitment. UPC++ is a high-productivity communication library. It will be designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs.
+ 
+UPC++ is also a sounding board for new ideas that may be incorporated in C++20 and beyond, or influence the direction of the efforts. UPC++ v1.0 will deploy new capabilities, some of which were experimental in v0.1, remove some and modify others. The table at the end of this document lists the UPC++ features for v0.1 (left) and planned additions, deletions and changes coming in v1.0.
 
-Upon the unveiling of the new repository, users may encounter some degree of backward-incompatability. Parts of the UPC++ "core" API will change, and some parts may be deprecated. For most of those we will try to maintain a functional implementation against the newer API.  As for non-core functionality (e.g. the "upcxx-arrays" extension), initial support will be lacking until some later date. Contact us if you have special needs.
+### Design Philosophy
 
-New features under consideration:
+As always UPC++ exposes a PGAS memory model, including 1-sided communication (RMA and RPC). However, there are two major changes. These changes reflect a design philosophy that encourages the UPC++ programmer to directly express what can be implemented efficiently (ie without a need for parallel compiler analysis)
 
-* Improved support for threading, especially thread specialization for handling remotely invoked tasks concurrently with ongoing local compute in a synchronization free manner.
-* Remote atomics (compare-and-swap, fetch-add, etc.)
-* Teams (subsets of ranks).
-* Improved strided and indexed remote data access.
+1. Most operations are non-blocking, and the powerful synchronization mechanisms encourage applications to design for aggressive asynchrony.
 
+1. All communication is explicit - there is no implicit data motion.
 
-Stay tuned!
+### What New Features are Coming?
 
-** *...end of transition announcement.* **
+1. *Futures, promises and continuations*. Futures are central to handling asynchronous operations: RMA and RPC. Futures are free-standing in that they do not depend on other parts of the library. Whereas v0.1 used an event-based mechanism for expressing task dependencies, v1.0 relies on a continuation-based model instead. 
 
-### How to use UPC\+\+ ###
+1. *Progress guarantees*. Because UPC++  has no internal service threads, the library makes progress only when a core enters an active UPC++ call. UPC++ v1.0 will have a more well-defined progress semantics than v0.1, especially in multithreaded scenarios.
 
-* [Installing UPC++](https://bitbucket.org/upcxx/upcxx/wiki/Installing%20UPC++) 
-* [Compiling UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Compiling%20UPC++%20Applications)
-* [Running UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Running%20UPC++%20Applications)
-* [A tutorial of writing UPC++ applications](https://bitbucket.org/upcxx/upcxx/wiki/Tutorial) 
+1. *Remote atomics* were experimental in v0.1 and did not necessarily utilize available hardware support. Any available hardware support will now be leveraged, and the user will see significant performance benefits in certain combinations of hardware and applications. Remote atomics will use the C++11 memory model and free function API. We will restrict atomics to fetch and add in the near term, but may consider others later.
 
-### UPC++ Application Examples ###
-* [Embree](https://github.com/mbdriscoll/embree/tree/upcxx): ray tracing kernels 
-* [Convergent Matrix](https://github.com/swfrench/convergent-matrix): a dense matrix abstraction for distributed-memory HPC platforms, supporting matrix assembly via asynchronous commutative update operations. 
-* [miniGMG](https://bitbucket.org/upcxx/minigmg): a geometric multigrid mini-benchmark  
-* GUPS, sample sort, 2-D FFT, dense matrix-matrix multiplication (SUMMA), LULESH ([in upcxx/examples](https://bitbucket.org/upcxx/upcxx/src/b122d9d77b4a7a2130cc78489d0140d8a54906ba/examples/?at=master)) 
-* NPB CG and MG, merge sort, knapsack, stencil (require [upcxx-arrays](https://bitbucket.org/upcxx/upcxx-arrays) extension)
-* oughtred: a distributed-memory path-tracer
-* [HPGMG-FV](https://bitbucket.org/upcxx/hpgmg/branch/hpgmg-upcxx): High-performance Geometric Multigrid
-* [parSRA](http://sourceforge.net/projects/parsra/): a framework to execute short read aligners on compute clusters. 
-* [BoxLib](https://github.com/BoxLib-Codes/BoxLib): Block-Structured AMR Framework
-* [symPACK](http://www.sympack.org): solver for sparse symmetric matrices
+1. *Teams* are a mechanism for grouping ranks, and are similar to MPI_Group. Teams play a role in collective communication and also in storage allocation. Initially, we plan to support barriers and reductions for specialized types supported in hardware. Others (such as the vector ‘v’ variants of alltoall) will be added over time.
 
-### UPC++ Publications ###
-* <https://bitbucket.org/upcxx/upcxx/wiki/Publications>
+1. *Distributed objects*. UPC++ will enable a C++ object of any type to be made into a distributed object, with one instance on every rank of a team. RPC can be used to scalably access remote instances within a team.
 
-### Related Projects ###
-* UPC++ Multidimensional Arrays: <https://bitbucket.org/upcxx/upcxx-arrays>
-* UPC++ Distributed Arrays: <https://bitbucket.org/upcxx/upcxx-darrays>
-* Habanero-UPC++: <http://habanero-rice.github.io/habanero-upc> 
+1. *Memory kinds*. UPC++ will support global operations on memory with different kinds of access methods or performance properties, such as GPUs, HBM, NUMA and NVRAM, while providing a uniform interface for transfers between such memories.
 
-#### If you have questions or suggestions about UPC\+\+, or would like to contribute to UPC\+\+, please use our public users list *upcxx@googlegroups.com*, archived [here](https://groups.google.com/forum/#!forum/upcxx).####
-#### To reach our team privately, contact *pagoda@lbl.gov*. ####
+### Feature Comparison
+| | Version 0.1 |Version 1.0
+|---|---|---|
+Global Pointers|✔|✔
+Futures, Continuations, Promises|✔ (Events)|✔
+Put and Get|✔|✔
+Non-contiguous transfers|Experimental|✔
+Distributed 1D Arrays|✔|Subsumed by distributed objects
+RPC|✔|✔
+Distributed Objects||✔
+Collectives|Experimental|✔
+Teams|Experimental|✔
+Global Pointer Dereference|✔ (Implicit blocking)|
+Memory Kinds (e.g. GPU)||✔
+Shared Scalar Variables|✔ (Little use)| 
+Non-Distributed MD Arrays|✔ ndarray prototype| 
+Progress Guarantees|✔|✔ More rigorous 
+Atomics|Experimental|✔
+
+### What Will Be Removed from UPC++?
+
+In developing UPC++ v1.0 we also strove for simplicity and we have removed some obsolete features present in v0.1:
+
+1. Multidimensional arrays (local only). We plan to interoperate with 3rd party solutions for multidimensional arrays. 
+
+1. Distributed shared arrays - this functionality has been subsumed by generalized distributed objects, which provide a more scalable solution.
+
+1. Shared scalars
+
+1. Blocking communication (e.g. implicit global pointer dereference)
