@@ -35,7 +35,7 @@ As always UPC++ exposes a PGAS memory model, including 1-sided communication (RM
 |---|---|---|
 Global Pointers|✔|✔
 Futures, Continuations, Promises||✔
-Event|✔|Subsumed by futures, continuations, promises
+Events|✔|Subsumed by futures, continuations, promises
 Put and Get|✔|✔
 Non-contiguous transfers|Experimental|✔
 Distributed 1D Arrays|✔|Subsumed by distributed objects
