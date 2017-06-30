@@ -1,5 +1,9 @@
 # UPC++ Version 1.0
 
+### NEWS:
+
+On June 30, 2017 we released the first public draft of the [UPC++ Version 1.0 specification](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft2).  
+
 ### Overview
 
 Last November we froze the main UPC++ repository as part of a transition phase. Today we would like to inform you of coming changes. The current status of the main UPC++ repository is that it will remain frozen in maintenance-only mode. 
