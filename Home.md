@@ -2,7 +2,7 @@
 
 ### NEWS:
 
-On June 30, 2017 we released the first public draft of the [UPC++ Version 1.0 specification](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft2.pdf).  
+On June 30, 2017 we released Draft 2 (the first public draft) of the [UPC++ Version 1.0 specification](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft2.pdf).  
 
 ### Overview
 
