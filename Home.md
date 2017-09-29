@@ -8,24 +8,26 @@
 
 * [UPC++ Implementation, v2017.9.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2017.9.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms (currently x86_64 Linux, Mac OS and Cray XC)
+     * Note this initial release has not yet been tuned for performance and some specified features remain unimplemented
      * See README.md and INSTALL.md in the archive for details.
-     * Installation automatically downloads the GASNet-EX communication library (so internet connection required)
+     * Installation automatically downloads the GASNet-EX communication library (internet connection required)
      * Includes both of the documents below
 * [UPC++ Programmer's Guide v1.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
 * [UPC++ Specification, v1.0 Draft 4](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
-### Overview
 
-Last November we froze the main UPC++ repository as part of a transition phase. Today we would like to inform you of coming changes. The current status of the main UPC++ repository is that it will remain frozen in maintenance-only mode. 
+### Transition from v0.1 to v1.0
+
+In November, 2016, we froze the old UPC++ repository as part of a transition phase. Today we would like to inform you of coming changes. The current status of the old UPC++ repository is that it will remain frozen in maintenance-only mode. 
  
-On June 30, 2017, we posted a specification for UPC++ that differs substantially from version 0.1.  With even greater vigor than before, UPC++ offers performance delivered by the hardware. It leveragse GASNet-EX to deliver on this commitment. UPC++ is a high-productivity communication library. It is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs.
+On June 30, 2017, we posted a specification for UPC++ that differs substantially from version 0.1.  With even greater rigor than before, UPC++ offers performance delivered by the hardware. It leverages GASNet-EX to deliver on this commitment. UPC++ is a high-productivity communication library. It is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs.
  
 UPC++ is also a sounding board for new ideas that may be incorporated in C++20 and beyond, or influence the direction of the efforts. UPC++ v1.0 deploys new capabilities, some of which were experimental in v0.1, removes some and modifies others. The table at the end of this document lists the UPC++ features for v0.1 (left) and planned additions, deletions and changes in v1.0.
 
 ### Design Philosophy
 
-As always UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RPC). However, there are two major changes. These changes reflect a design philosophy that encourages the UPC++ programmer to directly express what can be implemented efficiently (ie without a need for parallel compiler analysis)
+UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RPC). However, there are two major changes. These changes reflect a design philosophy that encourages the UPC++ programmer to directly express what can be implemented efficiently (ie without a need for parallel compiler analysis).
 
 1. Most operations are non-blocking, and the powerful synchronization mechanisms encourage applications to design for aggressive asynchrony.
 
