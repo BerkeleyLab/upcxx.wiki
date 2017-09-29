@@ -8,10 +8,10 @@
 
 * [UPC++ Implementation, v2017.9.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2017.9.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms (currently x86_64 Linux, Mac OS and Cray XC)
-     * Note this initial release has not yet been tuned for performance and some specified features remain unimplemented
-     * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) (both contained in the archive)
      * Installation automatically downloads the GASNet-EX communication library (internet connection required)
-     * Includes both of the documents below
+     * Note this initial release has not yet been tuned for performance and some specified features remain unimplemented
+     * Includes all of the documents below
+     * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
 * [UPC++ Programmer's Guide v1.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
 * [UPC++ Specification, v1.0 Draft 4](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf) (PDF)
