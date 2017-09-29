@@ -2,8 +2,19 @@
 
 ### NEWS:
 
-On June 30, 2017 we released Draft 2 (the first public draft) of the [UPC++ Version 1.0 specification](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft2.pdf).  
+**Sept 30, 2017**: We are proud to announce the initial release of the UPC++ implementation (v2017.9.0), with accompanying Specification and Programmer's Guide.
 
+### Downloads:
+
+* [UPC++ Implementation, v2017.9.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2017.9.0.tar.gz) (tar.gz)
+     * Contains everything you need to start using UPC++ on supported platforms (currently x86_64 Linux, Mac OS and Cray XC)
+     * See README.md and INSTALL.md in the archive for details.
+     * Installation automatically downloads the GASNet-EX communication library (so internet connection required)
+     * Includes both of the documents below
+* [UPC++ Programmer's Guide v1.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf) (PDF)
+     * A gentle introduction to UPC++ with examples and descriptions.
+* [UPC++ Specification, v1.0 Draft 4](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf) (PDF)
+     * Formal specification of the UPC++ library interface.
 ### Overview
 
 Last November we froze the main UPC++ repository as part of a transition phase. Today we would like to inform you of coming changes. The current status of the main UPC++ repository is that it will remain frozen in maintenance-only mode. 
