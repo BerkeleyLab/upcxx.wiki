@@ -12,9 +12,9 @@
      * Note this initial release has not yet been tuned for performance and some specified features remain unimplemented
      * Includes all of the documents below
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
-* [UPC++ Programmer's Guide v1.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf) (PDF)
+* [UPC++ Programmer's Guide v1.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf) (PDF) ([citation](../wiki/Publications))
      * A gentle introduction to UPC++ with examples and descriptions.
-* [UPC++ Specification, v1.0 Draft 4](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf) (PDF)
+* [UPC++ Specification, v1.0 Draft 4](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf) (PDF) ([citation](../wiki/Publications))
      * Formal specification of the UPC++ library interface.
 
 ### Transition from v0.1 to v1.0
