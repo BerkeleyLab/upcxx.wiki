@@ -2,20 +2,21 @@
 1. Update nobs default URL to point at EX release tarball
 1. Commit final guide PDF to docs/guide.pdf
     1. upload to upcxx/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
-    1. TAG the guide repo
+    1. TAG the [guide repo](https://bitbucket.org/berkeleylab/upcxx-prog-guide)
 1. Commit final spec PDF to docs/spec.pdf
     1. upload to upcxx/upcxx downloads area with name like `upcxx-spec-V1.0-Draft4.pdf`
-    1. TAG the guide repo
+    1. TAG the [spec repo](https://bitbucket.org/berkeleylab/upcxx-spec)
 1. Generate source release-candidate tarball (from git working dir)  
     Be sure to change version in the following:  
     `git archive --remote=origin develop --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`
     Upload this release candidate to (private) berkeleylab/upcxx downloads area
-1. Group to review the release-candidate  
+1. Email local group to review the release-candidate  
 1. Merge to master (updating version below)  
     `git remote update`  
     `git checkout master`   
     `git pull --ff-only`  
-    `git merge --no-ff -m 'Merge develop for 2017.9.0 release' origin/develop`  
+    `git merge --no-ff -m 'Merge develop for 2017.9.0 release' origin/develop`    
+    (push to a private fork on BitBucket or inspect locally with git log)    
     `git push origin master`  
 1. TAG master (updating version below)  
     `git tag -a -m 'UPC++ 2017.9.0 release' upcxx-2017.9.0 master`  
@@ -26,7 +27,7 @@
     `git archive --remote=origin master --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`  
     Upload this final release to (public) upcxx/upcxx downloads area  
 1. Advance patch version number on develop branch in src/upcxx.hpp  
-1. Change URL back to collaborator-snapshot on develop   
+1. Change nobs URL back to collaborator-snapshot on develop   
 1. Review and revise the release announcement  
 1. Update wiki w/ three links: spec, guide and impl  
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
