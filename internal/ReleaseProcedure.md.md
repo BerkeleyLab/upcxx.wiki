@@ -7,9 +7,10 @@
     1. upload to upcxx/upcxx downloads area with name like `upcxx-spec-V1.0-Draft4.pdf`
     1. TAG the guide repo
 1. Generate source release-candidate tarball (from git working dir)  
-    Be sure to change version in the following:
+    Be sure to change version in the following:  
     `git archive --remote=origin develop --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`
     Upload this release candidate to (private) berkeleylab/upcxx downloads area
+1. Group to review the release-candidate  
 1. Merge to master (updating version below)  
     `git remote update`  
     `git checkout master`   
