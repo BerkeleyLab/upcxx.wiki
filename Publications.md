@@ -1,3 +1,4 @@
+# UPC++ v1.0 Publications #
 Please use the following information for citations:
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, Lelbach B, van Straalen B.
@@ -8,3 +9,4 @@ Please use the following information for citations:
 
 * Bonachea D, Hargrove P. "**GASNet Specification, v1.8.1**", Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages. http://escholarship.org/uc/item/03b5g0q4
 
+## [UPC++ v0.1 Publications](https://bitbucket.org/upcxx/upcxx/wiki/Publications) ##
