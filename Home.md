@@ -47,6 +47,19 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 
 1. *Memory kinds*. UPC++ will support global operations on memory with different kinds of access methods or performance properties, such as GPUs, HBM, NUMA and NVRAM, while providing a uniform interface for transfers between such memories. [Not yet implemented]
 
+
+### What has been removed from UPC++?
+
+In developing UPC++ v1.0 we also strove for simplicity and we have removed some obsolete features present in v0.1:
+
+1. Multidimensional arrays (local only). We plan to interoperate with 3rd party solutions for multidimensional arrays. 
+
+1. Distributed shared arrays - this functionality has been subsumed by generalized distributed objects, which provide a more scalable solution.
+
+1. Shared scalars
+
+1. Blocking communication (e.g. implicit global pointer dereference)
+
 ### Feature Comparison
 | | Version 0.1 |Version 1.0
 |---|---|---|
@@ -66,15 +79,3 @@ Shared Scalar Variables|✔ (Little use)|
 Non-Distributed MD Arrays|✔ ndarray prototype| 
 Progress Guarantees|✔|✔ More rigorous 
 Atomics|Experimental|✔
-
-### What has been removed from UPC++?
-
-In developing UPC++ v1.0 we also strove for simplicity and we have removed some obsolete features present in v0.1:
-
-1. Multidimensional arrays (local only). We plan to interoperate with 3rd party solutions for multidimensional arrays. 
-
-1. Distributed shared arrays - this functionality has been subsumed by generalized distributed objects, which provide a more scalable solution.
-
-1. Shared scalars
-
-1. Blocking communication (e.g. implicit global pointer dereference)
