@@ -23,7 +23,7 @@ In November, 2016, we froze the old UPC++ repository as part of a transition pha
  
 The recent release of UPC++, version 1.0, implements a subset of the specification that was updated to Draft version 4 for this software release.  UPC++ leverages GASNet-EX to deliver lower overhead fine grained communication. It is a high-productivity communication library designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs.
  
-UPC++ is also a sounding board for new ideas that may be incorporated in C++20 and beyond, or influence the direction of the efforts. UPC++ v1.0 deploys new capabilities, some of which were experimental in v0.1, removes some and modifies others. The table at the end of this document lists the UPC++ features for v0.1 (left) and planned additions, deletions and changes in v1.0.
+UPC++ is also a sounding board for new ideas that may be incorporated in C++20 and beyond, or influence the direction of the efforts. UPC++ v1.0 deploys new capabilities, some of which were experimental in v0.1, removes some and modifies others. The table at the end of this document lists the UPC++ features for v0.1 (left) and planned additions, deletions and changes in v1.0. Features that have not yet been implemented, or only in part, are labelled in the table accordingly.
 
 ### Design Philosophy
 
@@ -33,7 +33,7 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 
 1. All communication is explicit - there is no implicit data motion.
 
-### What New Features are Coming?
+### What New Features are in version 1.0?
 
 1. *Futures, promises and continuations*. Futures are central to handling asynchronous operations: RMA and RPC. Futures are free-standing in that they do not depend on other parts of the library. Whereas v0.1 used an event-based mechanism for expressing task dependencies, v1.0 relies on a continuation-based model instead. 
 
