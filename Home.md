@@ -19,9 +19,9 @@
 
 ### Transition from v0.1 to v1.0
 
-In November, 2016, we froze the old UPC++ repository as part of a transition phase. Today we would like to inform you of coming changes. The current status of the old UPC++ repository is that it will remain frozen in maintenance-only mode. 
+In November, 2016, we froze the old UPC++ repository as part of a transition phase. The transition phase is over with the current v1.0 release, and the v0.1 UPC++ repository  will remain frozen in maintenance-only mode. 
  
-On June 30, 2017, we posted a specification for UPC++ that differs substantially from version 0.1.  With even greater rigor than before, UPC++ offers performance delivered by the hardware. It leverages GASNet-EX to deliver on this commitment. UPC++ is a high-productivity communication library. It is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs.
+The recent release of UPC++, version 1.0, implements a subset of the specification that was updated to Draft version 4 for this software release.  UPC++ leverages GASNet-EX to deliver lower overhead fine grained communication. It is a high-productivity communication library designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs.
  
 UPC++ is also a sounding board for new ideas that may be incorporated in C++20 and beyond, or influence the direction of the efforts. UPC++ v1.0 deploys new capabilities, some of which were experimental in v0.1, removes some and modifies others. The table at the end of this document lists the UPC++ features for v0.1 (left) and planned additions, deletions and changes in v1.0.
 
