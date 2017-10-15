@@ -67,7 +67,7 @@ Non-Distributed MD Arrays|✔ ndarray prototype|
 Progress Guarantees|✔|✔ More rigorous 
 Atomics|Experimental|✔
 
-### What Will Be Removed from UPC++?
+### What has been removed from UPC++?
 
 In developing UPC++ v1.0 we also strove for simplicity and we have removed some obsolete features present in v0.1:
 
