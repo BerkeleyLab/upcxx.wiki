@@ -17,6 +17,8 @@
 * [UPC++ Specification, v1.0 Draft 4](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf) (PDF) ([citation](../wiki/Publications))
      * Formal specification of the UPC++ library interface.
 
+### [Publications](../wiki/Publications)
+
 ### Transition from v0.1 to v1.0
 
 In November, 2016, we froze the old UPC++ repository as part of a transition phase. The transition phase is over with the current v1.0 release, and the v0.1 UPC++ repository  will remain frozen in maintenance-only mode. 
