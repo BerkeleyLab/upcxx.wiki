@@ -1,6 +1,8 @@
 # UPC++ v1.0 Publications #
 Please use the following information for citations:
 
+* John Bachan, Dan Bonachea, Paul H. Hargrove, Steve Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden. 2017. "**The UPC++ PGAS library for Exascale Computing: Extended Abstract**". In *PAW17: Second Annual PGAS Applications Workshop*, November 12–17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages. [https://doi.org/10.1145/3144779.3169108](https://doi.org/10.1145/3144779.3169108)
+
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, Lelbach B, van Straalen B.
 "**UPC++ Specification v1.0, Draft 4**", Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍066). 27 Sep 2017. 104 pages. http://escholarship.org/uc/item/2nm9n3jm
 
