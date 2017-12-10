@@ -14,6 +14,8 @@ Please use the following information for citations:
 ## UPC++ v1.0 Posters and Presentations
 * [UPC++: a PGAS C++ Library](https://drive.google.com/open?id=1WQBxEXroOGMzz3z5KpDTx_l_60wxE2Rp), Poster at SuperComputing (SC), November 2017.
 
+* [UPC and UPC++: Partitioned Global Address Space Languages](pubs/ATPESC_2017_Yelick-Kamil.pdf), Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](https://extremecomputingtraining.anl.gov/sessions/presentation-upc-and-upc-partitioned-global-address-space-languages/), August 2017. [Video presentation](https://www.youtube.com/watch?v=e-p6eQeqyN8&list=PLGj2a3KTwhRZ27MGmWkskykQGsSPmrMi_&index=5)
+
 * [UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes](http://gasnet.lbl.gov/upcxx-ecp17-poster.pdf), Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017. 
 
 ## [UPC++ v0.1 Publications](https://bitbucket.org/upcxx/upcxx/wiki/Publications) ##
