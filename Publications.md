@@ -17,7 +17,7 @@ Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍065). 29 Sep 2017
 http://escholarship.org/uc/item/0nq2k8sx
 
 * Bonachea D, Hargrove P. 
-"[**GASNet Specification, v1.8.1**](GASNet-1.8.1.pdf)", 
+"[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages. 
 http://escholarship.org/uc/item/03b5g0q4
 
