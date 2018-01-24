@@ -1,5 +1,9 @@
 * [UPCXX nightly test results](http://upc-bugs.lbl.gov/upc_tests/index.php?date=newest&opt_dbg=both&branch=ALL&failtype_inc=Exclude&keyword_cnt=5&keyword%5B%5D=upcxx)
 
+1. Update UPCXX_VERSION version number in src/upcxx.hpp 
+    1. should be of the form: `YYYYMMPP` 
+    1. Y and M represent numeric year and month of the release
+    1. PP = patch number, starting at 0 for a "normal" (ie not hotfix) release
 1. Update ChangeLog + version info in README
 1. Update nobs default URL to point at EX release tarball
 1. Commit final guide PDF to docs/guide.pdf
