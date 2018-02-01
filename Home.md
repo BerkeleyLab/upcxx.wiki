@@ -32,13 +32,15 @@
 
 In November, 2016, we froze the old UPC++ repository as part of a transition phase. The transition phase is over with the current v1.0 release, and the v0.1 UPC++ repository  will remain frozen in maintenance-only mode. 
  
-The current release of UPC++ v1.0 implements a majority of the [Specification](docs/spec.pdf) (see ChangeLog section of the [README](../wiki/README) for status).  UPC++ leverages GASNet-EX to deliver lower overhead fine grained communication. It is a high-productivity communication library designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs.
+The current release of UPC++ v1.0 implements a majority of the [Specification](docs/spec.pdf) (see ChangeLog section of the [README](../wiki/README) for status).  UPC++ leverages GASNet-EX to deliver lower-overhead, fine-grained communication. It is a high-productivity communication library designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs.
  
 UPC++ is also a sounding board for new ideas that may be incorporated in C++20 and beyond, or influence the direction of the efforts. UPC++ v1.0 deploys new capabilities, some of which were experimental in v0.1, removes some and modifies others. The table at the end of this document lists the UPC++ features for v0.1 (left) and planned additions, deletions and changes in v1.0.
 
 ### Design Philosophy
 
-UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RPC). However, there are two major changes. These changes reflect a design philosophy that encourages the UPC++ programmer to directly express what can be implemented efficiently (ie without a need for parallel compiler analysis).
+UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RPC).
+However, there are departures from the approaches taken by some predecessors such as UPC.
+These changes reflect a design philosophy that encourages the UPC++ programmer to directly express what can be implemented efficiently (ie without a need for parallel compiler analysis).
 
 1. Most operations are non-blocking, and the powerful synchronization mechanisms encourage applications to design for aggressive asynchrony.
 
