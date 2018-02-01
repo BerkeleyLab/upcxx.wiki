@@ -17,6 +17,7 @@
     `git archive --remote=origin develop --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`
     Upload this release candidate to (private) berkeleylab/upcxx downloads area
 1. Email local group to review the release-candidate  
+1. Ask an ADMIN to grant you WRITE access to the 'master' branch
 1. Merge to master (updating version below)  
     `git remote update`  
     `git checkout master`   
@@ -24,6 +25,7 @@
     `git merge --no-ff -m 'Merge develop for 2017.9.0 release' origin/develop`    
     (push to a private fork on BitBucket or inspect locally with git log)    
     `git push origin master`  
+1. Ask an ADMIN to revoke WRITE access to the 'master' branch
 1. TAG master (updating version below)  
     `git tag -a -m 'UPC++ 2017.9.0 release' upcxx-2017.9.0 master`  
     `git push origin upcxx-2017.9.0`  
@@ -35,7 +37,7 @@
 1. Advance patch version number on develop branch in src/upcxx.hpp  
 1. Change nobs URL back to collaborator-snapshot on develop   
 1. Review and revise the release announcement  
-1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone it to your local system
+1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone [it](git@bitbucket.org:berkeleylab/upcxx/wiki) to your local system
 1. Add any new publications (eg updated spec or guide) to wiki/Publications.md and wiki/pubs/*.pdf
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
 1. Update Download section of wiki/Home.md with info on the new release download including links  
