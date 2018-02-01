@@ -9,16 +9,14 @@ https://doi.org/10.1145/3144779.3169108
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, Lelbach B, van Straalen B.
 "[**UPC++ Specification v1.0, Draft 4**](pubs/upcxx-spec-V1.0-Draft4.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍066). 27 Sep 2017. 104 pages. 
-http://escholarship.org/uc/item/2nm9n3jm
-    * Please use the citation above in publications. 
-    * For reference purposes, consult the latest version of the [UPC++ 1.0 Specification](docs/spec.pdf)
+http://escholarship.org/uc/item/2nm9n3jm    
+Please use this citation in publications. For reference purposes, consult the latest version of the [UPC++ 1.0 Specification](docs/spec.pdf)
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, van Straalen B.
 "[**UPC++ Programmer's Guide, v1.0-2017.9**](pubs/upcxx-guide-2017.9.0.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍065). 29 Sep 2017. 18 pages. 
-http://escholarship.org/uc/item/0nq2k8sx
-    * Please use the citation above in publications. 
-    * For reference purposes, consult the latest version of the [UPC++ Programmer's Guide](docs/guide.pdf)
+http://escholarship.org/uc/item/0nq2k8sx    
+Please use this citation in publications.  For reference purposes, consult the latest version of the [UPC++ Programmer's Guide](docs/guide.pdf)
 
 * Bonachea D, Hargrove P. 
 "[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
