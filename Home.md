@@ -22,7 +22,7 @@
 * **v2017.9.0**:
 [[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2017.9.0.tar.gz)
 [[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf)
-[[Specification[](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf)
+[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf)
 
 ### [Publications](../wiki/Publications)
 
