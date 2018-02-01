@@ -10,13 +10,13 @@ https://doi.org/10.1145/3144779.3169108
 "[**UPC++ Specification v1.0, Draft 4**](pubs/upcxx-spec-V1.0-Draft4.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍066). 27 Sep 2017. 104 pages. 
 http://escholarship.org/uc/item/2nm9n3jm    
-Please use this citation in publications. For reference purposes, consult the latest version of the [UPC++ 1.0 Specification](docs/spec.pdf)
+Please use this citation in publications. For reference purposes, consult the latest version of the [UPC++ 1.0 Specification](docs/spec.pdf).
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, van Straalen B.
 "[**UPC++ Programmer's Guide, v1.0-2017.9**](pubs/upcxx-guide-2017.9.0.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍065). 29 Sep 2017. 18 pages. 
 http://escholarship.org/uc/item/0nq2k8sx    
-Please use this citation in publications.  For reference purposes, consult the latest version of the [UPC++ Programmer's Guide](docs/guide.pdf)
+Please use this citation in publications.  For reference purposes, consult the latest version of the [UPC++ Programmer's Guide](docs/guide.pdf).
 
 * Bonachea D, Hargrove P. 
 "[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
@@ -24,6 +24,10 @@ Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017
 http://escholarship.org/uc/item/03b5g0q4
 
 ## UPC++ v1.0 Posters and Presentations
+
+* [UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes](pubs/ECPPoster-AHM-2018.pdf), 
+Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
+
 * [UPC++: a PGAS C++ Library](https://drive.google.com/open?id=1WQBxEXroOGMzz3z5KpDTx_l_60wxE2Rp), 
 Poster at SuperComputing (SC), November 2017.
 
