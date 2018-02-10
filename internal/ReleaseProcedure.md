@@ -36,6 +36,7 @@
     `git archive --remote=origin master --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`  
     Upload this final release to (public) upcxx/upcxx downloads area  
 1. Advance patch version number on develop branch in src/upcxx.hpp  
+1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Change nobs URL back to collaborator-snapshot on develop   
 1. Review and revise the release announcement  
 1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone [it](git@bitbucket.org:berkeleylab/upcxx/wiki) to your local system
