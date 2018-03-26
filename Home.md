@@ -2,23 +2,27 @@
 
 ### NEWS:
 
-**Jan 31, 2018**: We are proud to announce the a new beta release of the UPC++ implementation (v2018.1.0), with accompanying updates to the Specification and Programmer's Guide.
+**March 28, 2018**: We are proud to announce the a new beta release of the UPC++ implementation (v2018.3.0), with accompanying updates to the Specification and Programmer's Guide.
 
 ### Current Downloads:
 
-* [UPC++ Implementation, v2018.1.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.1.0.tar.gz) (tar.gz)
+* [UPC++ Implementation, v2018.3.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.3.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms (currently x86_64 Linux, Mac OS and Cray XC)
      * Installation automatically downloads the GASNet-EX communication library (internet connection required)
      * Note this initial release has not yet been tuned for performance and some specified features remain unimplemented
      * Includes all of the documents below
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
-* [UPC++ Programmer's Guide v2018.1.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.1.0.pdf) (PDF)
+* [UPC++ Programmer's Guide v2018.3.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.3.0.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
-* [UPC++ Specification, v1.0 Draft 5](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft5.pdf) (PDF)
+* [UPC++ Specification, v1.0 Draft 6](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 
 ### Previous Releases:
 
+* **v2018.1.0**:
+[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.1.0.tar.gz)
+[[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.1.0.pdf)
+[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft5.pdf)
 * **v2017.9.0**:
 [[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2017.9.0.tar.gz)
 [[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf)
