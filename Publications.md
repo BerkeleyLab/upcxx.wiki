@@ -7,15 +7,15 @@ In *[PAW17: Second Annual PGAS Applications Workshop](http://sourceryinstitute.g
 https://doi.org/10.1145/3144779.3169108
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, Lelbach B, van Straalen B.
-"[**UPC++ Specification v1.0, Draft 4**](pubs/upcxx-spec-V1.0-Draft4.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍066). 27 Sep 2017. 104 pages. 
-http://escholarship.org/uc/item/2nm9n3jm    
+"[**UPC++ Specification v1.0, Draft 6**](pubs/upcxx-spec-V1.0-Draft6.pdf)", 
+Lawrence Berkeley National Laboratory Tech Report (LBNL-XXXX‍XXX). 26 Mar 2018. 126 pages. 
+http://escholarship.org/uc/item/82094433    
 Please use this citation in publications. For reference purposes, consult the latest version of the [UPC++ 1.0 Specification](docs/spec.pdf).
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, van Straalen B.
-"[**UPC++ Programmer's Guide, v1.0-2017.9**](pubs/upcxx-guide-2017.9.0.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍065). 29 Sep 2017. 18 pages. 
-http://escholarship.org/uc/item/0nq2k8sx    
+"[**UPC++ Programmer's Guide, v1.0-2018.3.0**](pubs/upcxx-guide-2018.3.0pdf)", 
+Lawrence Berkeley National Laboratory Tech Report (LBNL-XXXX‍XXX). 26 Mar 2018. 29 pages. 
+http://escholarship.org/uc/item/10g5t8jr    
 Please use this citation in publications.  For reference purposes, consult the latest version of the [UPC++ Programmer's Guide](docs/guide.pdf).
 
 * Bonachea D, Hargrove P. 
