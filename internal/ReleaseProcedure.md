@@ -50,4 +50,30 @@
     1. INSTALL.md:  example/prog-guide/Makefile
     1. Update this list after each audit
 1. Push your wiki changes and audit everything on the live page, especially checking for broken links.
+1. Add md5sum of each download (code, guide, spec) to announcement
 1. Send the announcement
+
+Post-release management goop  
+
+1. Add URL of Google Groups announcement to the Milestone Memo
+    1. Visit the [upcxx googlegroup page](https://groups.google.com/forum/#!forum/upcxx)
+    1. Click on the announcement to view it
+    1. Click the :arrow_down_small: to the right of the message date (says "More message actions" when you roll over)
+    1. Select ":link: Link"
+    1. Copy to your clipboard (Ctrl-C or command-C, as appropriate) 
+    1. Paste into the .docx for the memo
+1. Upload PDF (not .docx) of Milestone Memo as an attachment to [Milestone Reports](https://confluence.exascaleproject.org/display/STPM17/Milestone+Reports) page in Confluence
+1. Add URL for the new Confluence Memo attachment to the footer of Milestone Highlight Slide
+1. Attach PDF (not .pptx) of Milestone Highlight Slide as an attachment to [Milestone Reports](https://confluence.exascaleproject.org/display/STPM17/Milestone+Reports) page in Confluence
+1. Update/add section to [Milestone Reports](https://confluence.exascaleproject.org/display/STPM17/Milestone+Reports) page with links to
+    1. JIRA entry in the heading
+    1. Memo attachment (uploaded a few steps earlier)
+    1. Slide attachment (uploaded a few steps earlier)
+    1. Code tarball
+    1. Spec PDF
+    1. Guide PDF
+    1. Google Groups announcement
+1. Perform a _second_ upload of the following two to JIRA Epic as attachments
+    1. Milestone Completion Memo PDF
+    1. Milestone Highlight Slide PDF
+1. Finish the JIRA Epic by hitting `Workflow > Done`
