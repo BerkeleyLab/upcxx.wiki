@@ -18,19 +18,6 @@ Please use this citation in publications.  For reference purposes, consult the l
 In *[PAW17: Second Annual PGAS Applications Workshop](http://sourceryinstitute.github.io/PAW/)*, November 12-17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages. 
 https://doi.org/10.1145/3144779.3169108
 
-# GASNet / GASNet-EX Publications #
-[GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++
-
-* Hargrove P, Bonachea D.
-"[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"
-Lawrence Berkeley National Laboratory Tech Report (LBNL-XXXX‍XXX). 26 Mar 2018. 20 pages. 
-https://escholarship.org/uc/item/6bn019rq
-
-* Bonachea D, Hargrove P. 
-"[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages. 
-http://escholarship.org/uc/item/03b5g0q4
-
 ## UPC++ v1.0 Posters and Presentations
 
 * [UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes](pubs/ECPPoster-AHM-2018.pdf), 
@@ -47,3 +34,17 @@ Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](h
 Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017. 
 
 ## [UPC++ v0.1 Publications](https://bitbucket.org/upcxx/upcxx/wiki/Publications) ##
+
+# GASNet / GASNet-EX Publications #
+[GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++
+
+* Hargrove P, Bonachea D.
+"[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"
+Lawrence Berkeley National Laboratory Tech Report (LBNL-XXXX‍XXX). 26 Mar 2018. 20 pages. 
+https://escholarship.org/uc/item/6bn019rq
+
+* Bonachea D, Hargrove P. 
+"[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages. 
+http://escholarship.org/uc/item/03b5g0q4
+
