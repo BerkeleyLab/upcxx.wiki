@@ -8,7 +8,7 @@ http://escholarship.org/uc/item/82094433
 Please use this citation in publications. For reference purposes, consult the latest version of the [UPC++ 1.0 Specification](docs/spec.pdf).
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, van Straalen B.
-"[**UPC++ Programmer's Guide, v1.0-2018.3.0**](pubs/upcxx-guide-2018.3.0pdf)", 
+"[**UPC++ Programmer's Guide, v1.0-2018.3.0**](pubs/upcxx-guide-2018.3.0.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-XXXX‍XXX). 26 Mar 2018. 29 pages. 
 http://escholarship.org/uc/item/10g5t8jr    
 Please use this citation in publications.  For reference purposes, consult the latest version of the [UPC++ Programmer's Guide](docs/guide.pdf).
