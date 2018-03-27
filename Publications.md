@@ -22,7 +22,7 @@ https://doi.org/10.1145/3144779.3169108
 [GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++
 
 * Hargrove P, Bonachea D.
-"[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](GASNet-Aries-2018.3.pdf)
+"[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](GASNet-Aries-2018.3.pdf)"
 Lawrence Berkeley National Laboratory Tech Report (LBNL-XXXX‍XXX). 26 Mar 2018. 20 pages. 
 https://escholarship.org/uc/item/6bn019rq
 
