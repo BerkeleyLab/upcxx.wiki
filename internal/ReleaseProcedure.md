@@ -39,7 +39,7 @@
 1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Change nobs URL back to collaborator-snapshot on develop   
 1. Review and revise the release announcement  
-1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone [it](git@bitbucket.org:berkeleylab/upcxx/wiki) to your local system
+1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone it to your local system
 1. Add any new publications (eg updated spec or guide) to wiki/Publications.md and wiki/pubs/*.pdf
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
 1. Update Download section of wiki/Home.md with info on the new release download including links  
