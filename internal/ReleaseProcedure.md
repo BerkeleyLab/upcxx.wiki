@@ -52,7 +52,7 @@
 1. Push your wiki changes and audit everything on the live page, especially checking for broken links.
 1. Add md5sum of each download (code, guide, spec) to announcement
 1. Send the announcement
-1. Add link to the archived annoucement (see below for how to get it) to the NEWS entry in the wiki and push it again
+1. Add link to the archived announcement (see 1st step in mgmt goop below for how to get it) to the NEWS entry in the wiki and push it again
 
 Post-release management goop  
 
