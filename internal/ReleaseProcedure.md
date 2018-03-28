@@ -77,3 +77,4 @@ Post-release management goop
     1. Milestone Completion Memo PDF
     1. Milestone Highlight Slide PDF
 1. Finish the JIRA Epic by hitting `Workflow > Done`
+1. Add links to the Confluence-attached Memo to Confluence Quarterly Report page below "Accomplishments / Milestones Delivered During This Period".  Past quarters show example.
