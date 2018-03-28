@@ -58,9 +58,13 @@ These changes reflect a design philosophy that encourages the UPC++ programmer t
 
 1. *Remote atomics* were experimental in v0.1 and did not necessarily utilize available hardware support. Available hardware support can now be leveraged, and the user sees significant performance benefits in certain combinations of hardware and applications. Remote atomics use the C++11 memory model and an abstraction that enables efficient offload support.
 
-1. *Distributed objects*. UPC++ v1.0 enables a C++ object of any type to be made into a distributed object, with one instance on every rank of a team. RPC can be used to scalably access remote instances within a team.
+1. *Distributed objects*. UPC++ v1.0 enables construction of a scalable distributed object from any C++ object type, with one instance on each rank of a team. RPC can be used to access remote instances.
 
-1. *Teams* are a mechanism for grouping ranks, and are similar to MPI_Group. Teams play a role in collective communication and also in storage allocation. Initially, we plan to support barriers and reductions for specialized types supported in hardware. Others (such as the vector ‘v’ variants of alltoall) will be added over time. [Currently under development]
+1. *View-based Serialization*. UPC++ v1.0 introduces a mechanism for efficiently passing large and/or complicated data arguments to RPCs.
+
+1. *Non-contiguous RMA*. UPC++ v1.0 provides functions for non-contiguous data transfers directly on shared memory, for example to efficiently copy or transpose sections of N-dimension dense arrays. UPC++ v1.0 expands and generalizes the support for non-contiguous RMA.
+
+1. *Teams* are a mechanism for grouping ranks, and are similar to MPI_Group. Teams play a role in collective communication. Initially, we plan to support barriers and reductions for specialized types supported in hardware. Others (such as the vector ‘v’ variants of alltoall) will be added over time. [Currently under development]
 
 1. *Memory kinds*. UPC++ will support global operations on memory with different kinds of access methods or performance properties, such as GPUs, HBM, NUMA and NVRAM, while providing a uniform interface for transfers between such memories. [Not yet implemented]
 
@@ -86,7 +90,7 @@ Events|✔|Subsumed by futures, continuations, promises
 Put and Get|✔|✔
 Non-contiguous transfers|Experimental|✔
 Distributed 1D Arrays|✔|Subsumed by distributed objects
-RPC|✔|✔
+RPC|✔|✔ Serialization improvements
 Distributed Objects||✔
 Collectives|Experimental|✔
 Teams|Experimental|✔
