@@ -2,7 +2,7 @@
 
 ### NEWS:
 
-**March 28, 2018**: We are proud to announce the a new beta release of the UPC++ implementation (v2018.3.0), with accompanying updates to the Specification and Programmer's Guide.
+**March 28, 2018**: We are proud to [announce](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ) the a new beta release of the UPC++ implementation (v2018.3.0), with accompanying updates to the Specification and Programmer's Guide.
 
 ### Current Downloads:
 
@@ -23,10 +23,13 @@
 [[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.1.0.tar.gz)
 [[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.1.0.pdf)
 [[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft5.pdf)
+[[Announcement]](https://groups.google.com/d/msg/upcxx/TSrsU5y0HBc/T67IeSJXAgAJ)
 * **v2017.9.0**:
 [[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2017.9.0.tar.gz)
 [[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf)
 [[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf)
+[[Announcement]](https://groups.google.com/d/msg/upcxx/51ruVG-1eG8/Q9oPmMXCBAAJ)
+
 
 ### [Publications](../wiki/Publications)
 
