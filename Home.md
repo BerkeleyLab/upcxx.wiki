@@ -2,12 +2,12 @@
 
 ### NEWS:
 
-**March 28, 2018**: We are proud to [announce](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ) the a new beta release of the UPC++ implementation (v2018.3.0), with accompanying updates to the Specification and Programmer's Guide.
+**March 28, 2018**: We are proud to [announce](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ) a new release of the UPC++ implementation (v2018.3.0), with accompanying updates to the Specification and Programmer's Guide.
 
 ### Current Downloads:
 
 * [UPC++ Implementation, v2018.3.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.3.0.tar.gz) (tar.gz)
-     * Contains everything you need to start using UPC++ on supported platforms (currently x86_64 Linux, Mac OS and Cray XC)
+     * Contains everything you need to start using UPC++ on supported platforms (currently x86_64 Linux, macOS and Cray XC)
      * Installation automatically downloads the GASNet-EX communication library (internet connection required)
      * Note this initial release has not yet been tuned for performance and some specified features remain unimplemented
      * Includes all of the documents below
