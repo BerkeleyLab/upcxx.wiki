@@ -2,6 +2,7 @@
 
 ### NEWS:
 
+**May 10, 2018**: A new v2018.3.2 tarball is now available, to correct a packaging error in v2018.3.0.    
 **March 28, 2018**: We are proud to [announce](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ) a new release of the UPC++ implementation (v2018.3.0), with accompanying updates to the Specification and Programmer's Guide.
 
 ### Current Downloads:
