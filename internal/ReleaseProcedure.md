@@ -15,7 +15,7 @@
     1. TAG the [spec repo](https://bitbucket.org/berkeleylab/upcxx-spec)
 1. Generate source release-candidate tarball (from git working dir)  
     Be sure to change version in the following:  
-    `git archive --remote=origin develop --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`
+    `git archive --remote=origin develop --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`    
     Upload this release candidate to (private) berkeleylab/upcxx downloads area
 1. Email local group to review the release-candidate  
 1. Ask an ADMIN to grant you WRITE access to the 'master' branch
@@ -30,11 +30,18 @@
 1. TAG master (updating version below)  
     `git tag -a -m 'UPC++ 2017.9.0 release' upcxx-2017.9.0 master`  
     `git push origin upcxx-2017.9.0`  
-1. Generate final tarball  
-    Same command as release candidate except "master" replaces "develop"  
+1. Generate final tarball - must come AFTER the previous step has pushed to remote  
+    1. Same command as release candidate except "master" replaces "develop"  
     Be sure to change version in the following:  
     `git archive --remote=origin master --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`  
-    Upload this final release to (public) upcxx/upcxx downloads area  
+    1. Collect the md5sum for the generated tarball: `md5sum upcxx-2017.9.0.tar.gz`     
+    1. Upload this final release to (public) upcxx/upcxx downloads area  
+1. Download the tarball just uploaded into a different directory.    
+    1. Run `md5sum` on the download and verify it matches the checksum from the previous step.    
+    1. Extract the packaged git hash:    
+    `gzip -cd upcxx-2017.9.0.tar.gz | git get-tar-commit-id`
+    1. Validate the git hash matches the tip of master holding the release tag.
+    1. Unpack the tarball and inspect the contents of README.md and src/upcxx.hpp for correct versioning.
 1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Advance patch number in upcxx-prog-guide/Makefile   
 1. Advance patch version number on develop branch in src/upcxx.hpp  
