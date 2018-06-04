@@ -23,8 +23,8 @@ https://doi.org/10.1145/3144779.3169108
 * [UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes](pubs/ECPPoster-AHM-2018.pdf), 
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
 
-* [UPC++: a PGAS C++ Library](https://drive.google.com/open?id=1WQBxEXroOGMzz3z5KpDTx_l_60wxE2Rp), 
-Poster at SuperComputing (SC), November 2017.
+* [UPC++: a PGAS C++ Library](pubs/SC17_UPCXX.pdf), 
+Poster at SuperComputing (SC17), November 2017.
 
 * [UPC and UPC++: Partitioned Global Address Space Languages](pubs/ATPESC_2017_Yelick-Kamil.pdf), 
 Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](https://extremecomputingtraining.anl.gov/sessions/presentation-upc-and-upc-partitioned-global-address-space-languages/), August 2017. 
