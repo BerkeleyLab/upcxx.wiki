@@ -3,13 +3,15 @@ Please use the following information for citations:
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, Lelbach B, van Straalen B.
 "[**UPC++ Specification v1.0, Draft 6**](pubs/upcxx-spec-V1.0-Draft6.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍135). 26 Mar 2018. 126 pages. 
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍135). 26 Mar 2018. 126 pages.
+http://doi.org/10.2172/1430689
 http://escholarship.org/uc/item/82094433    
 Please use this citation in publications. For reference purposes, consult the latest version of the [UPC++ 1.0 Specification](docs/spec.pdf).
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, van Straalen B.
 "[**UPC++ Programmer's Guide, v1.0-2018.3.0**](pubs/upcxx-guide-2018.3.0.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍136). 31 Mar 2018. 29 pages. 
+http://doi.org/10.2172/1430693 
 http://escholarship.org/uc/item/10g5t8jr    
 Please use this citation in publications.  For reference purposes, consult the latest version of the [UPC++ Programmer's Guide](docs/guide.pdf).
 
@@ -41,10 +43,11 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017.
 * Hargrove P, Bonachea D.
 "[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍134). 27 Mar 2018. 20 pages. 
+http://doi.org/10.2172/1430690
 https://escholarship.org/uc/item/6bn019rq
 
 * Bonachea D, Hargrove P. 
 "[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages. 
+http://doi.org/10.2172/1398512
 http://escholarship.org/uc/item/03b5g0q4
-
