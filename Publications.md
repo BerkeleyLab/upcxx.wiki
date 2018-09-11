@@ -37,14 +37,18 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017.
 
 ## [UPC++ v0.1 Publications](https://bitbucket.org/upcxx/upcxx/wiki/Publications) ##
 
-# GASNet / GASNet-EX Publications #
-[GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++
+# GASNet / GASNet-EX : Selected Publications and Presentations #
+[GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++.     
+Also see the [complete GASNet publication list](http://gasnet.lbl.gov/#publications)
 
 * Hargrove P, Bonachea D.
 "[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍134). 27 Mar 2018. 20 pages. 
 http://doi.org/10.2172/1430690
 https://escholarship.org/uc/item/6bn019rq
+
+* [UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes](pubs/gasnetex-ecp18-poster.pdf), 
+Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
 
 * Bonachea D, Hargrove P. 
 "[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
