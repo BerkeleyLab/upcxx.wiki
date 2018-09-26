@@ -49,6 +49,17 @@ updates to the Specification and Programmer's Guide.
 
 * Includes archival versions of the Programmer's Guide and Specification suitable for citation.
 
+### Overview
+
+UPC++ is a high-productivity Partitioned Global Address Space (PGAS)
+communication library designed to interoperate smoothly and efficiently with
+MPI, OpenMP, CUDA and AMTs.
+It leverages GASNet-EX to deliver lower-overhead, fine-grained communication,
+including Remote Memory Access (RMA) and Remote Procedure Call (RPC).
+ 
+UPC++ is also a sounding board for new ideas that may be incorporated in C++20
+and beyond, or influence the direction of the efforts.
+
 ### Design Philosophy
 
 UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RPC).
@@ -58,6 +69,9 @@ These changes reflect a design philosophy that encourages the UPC++ programmer t
 1. Most operations are non-blocking, and the powerful synchronization mechanisms encourage applications to design for aggressive asynchrony.
 
 1. All communication is explicit - there is no implicit data motion.
+
+1. UPC++ encourages the use of scalable data-structures and avoids non-scalable
+library features. 
 
 ### What Features Comprise UPC++?
 
@@ -101,6 +115,12 @@ NVRAM, while providing a uniform interface for transfers between such memories.
 [Not yet implemented]
 
 A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
+
+### Implementation Status
+
+The current release of UPC++ v1.0 implements a majority of the
+[Specification](docs/spec.pdf) (see ChangeLog section of the
+[README](../wiki/README) for more detailed status).
 
 ### Contact Info
 * [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
