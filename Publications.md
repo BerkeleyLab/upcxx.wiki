@@ -1,18 +1,16 @@
 # UPC++ v1.0 Publications #
 Please use the following information for citations:
 
-* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, Lelbach B, van Straalen B.
-"[**UPC++ Specification v1.0, Draft 6**](pubs/upcxx-spec-V1.0-Draft6.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍135). 26 Mar 2018. 126 pages.
-http://doi.org/10.2172/1430689
-http://escholarship.org/uc/item/82094433    
+* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.
+"[**UPC++ Specification v1.0, Draft 8**](pubs/upcxx-spec-V1.0-Draft8.pdf)", 
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍179). 26 Sep 2018. 128 pages.
+https://escholarship.org/uc/item/55f9x4wg    
 Please use this citation in publications. For reference purposes, consult the latest version of the [UPC++ 1.0 Specification](docs/spec.pdf).
 
-* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Ibrahim K, Jacquelin M, Kamil A, van Straalen B.
-"[**UPC++ Programmer's Guide, v1.0-2018.3.0**](pubs/upcxx-guide-2018.3.0.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍136). 31 Mar 2018. 29 pages. 
-http://doi.org/10.2172/1430693 
-http://escholarship.org/uc/item/10g5t8jr    
+* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.
+"[**UPC++ Programmer's Guide, v1.0-2018.9.0**](pubs/upcxx-guide-2018.9.0.pdf)", 
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍180). 26 Sep 2018. 34 pages. 
+https://escholarship.org/uc/item/02r988n6    
 Please use this citation in publications.  For reference purposes, consult the latest version of the [UPC++ Programmer's Guide](docs/guide.pdf).
 
 * John Bachan, Dan Bonachea, Paul H. Hargrove, Steve Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.
