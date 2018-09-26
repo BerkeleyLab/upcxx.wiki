@@ -28,8 +28,8 @@ updates to the Specification and Programmer's Guide.
 
 ### Previous Releases:
 
-* **v2018.3.0**:
-[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.3.0.tar.gz)
+* **v2018.3.2**:
+[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.3.2.tar.gz)
 [[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.3.0.pdf)
 [[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf)
 [[Announcement]](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ)
