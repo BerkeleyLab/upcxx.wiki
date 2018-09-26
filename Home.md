@@ -2,23 +2,37 @@
 
 ### NEWS:
 
-**May 10, 2018**: A new v2018.3.2 tarball is now available, to correct a packaging error in v2018.3.0.    
-**March 28, 2018**: We are proud to [announce](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ) a new release of the UPC++ implementation (v2018.3.0), with accompanying updates to the Specification and Programmer's Guide.
+**September 26, 2018**: We are proud to
+[announce](https://groups.google.com/d/msg/upcxx/TBD)
+a new release of the UPC++ implementation (v2018.9.0), with accompanying
+updates to the Specification and Programmer's Guide.
 
 ### Current Downloads:
 
-* [UPC++ Implementation, v2018.3.2](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.3.2.tar.gz) (tar.gz)
-     * Contains everything you need to start using UPC++ on supported platforms (currently x86_64 Linux, macOS and Cray XC)
-     * Installation automatically downloads the GASNet-EX communication library (internet connection required)
-     * Note this initial release has not yet been tuned for performance and some specified features remain unimplemented
+* [**UPC++ Implementation, v2018.9.0**](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.9.0.tar.gz)
+  (tar.gz)
+     * Contains everything you need to start using UPC++ on supported platforms
+       (currently x86_64 Linux, ppc64le Linux, macOS and Cray XC)
+     * Installation automatically downloads the GASNet-EX communication library
+       (internet connection required)
+     * Note this initial release has not yet been tuned for performance and
+       some specified features remain unimplemented
      * Includes all of the documents below
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
-* [UPC++ Programmer's Guide v2018.3.0](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.3.0.pdf) (PDF)
+* [**UPC++ Programmer's Guide v2018.9.0**](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.9.0.pdf)
+  (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
-* [UPC++ Specification, v1.0 Draft 6](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf) (PDF)
+* [**UPC++ Specification, v1.0 Draft 8**](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft8.pdf)
+  (PDF)
      * Formal specification of the UPC++ library interface.
 
 ### Previous Releases:
+
+* **v2018.3.0**:
+[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.3.0.tar.gz)
+[[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.3.0.pdf)
+[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf)
+[[Announcement]](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ)
 
 * **v2018.1.0**:
 [[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.1.0.tar.gz)
@@ -68,7 +82,7 @@ These changes reflect a design philosophy that encourages the UPC++ programmer t
 
 1. *Non-contiguous RMA*. UPC++ v1.0 provides functions for non-contiguous data transfers directly on shared memory, for example to efficiently copy or transpose sections of N-dimension dense arrays. UPC++ v1.0 expands and generalizes the support for non-contiguous RMA.
 
-1. *Teams* are a mechanism for grouping ranks, and are similar to MPI_Group. Teams play a role in collective communication. Initially, we plan to support barriers and reductions for specialized types supported in hardware. Others (such as the vector ‘v’ variants of alltoall) will be added over time. [Currently under development]
+1. *Teams* are a mechanism for grouping ranks, and are similar to MPI_Group. Teams play a role in collective communication. Initially we support barrier, broadcast and reductions, including offload of reductions supported in hardware. Other collective operations will be added over time.
 
 1. *Memory kinds*. UPC++ will support global operations on memory with different kinds of access methods or performance properties, such as GPUs, HBM, NUMA and NVRAM, while providing a uniform interface for transfers between such memories. [Not yet implemented]
 
