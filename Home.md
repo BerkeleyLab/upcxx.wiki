@@ -100,6 +100,8 @@ kinds of access methods or performance properties, such as GPUs, HBM, NUMA and
 NVRAM, while providing a uniform interface for transfers between such memories.
 [Not yet implemented]
 
+A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
+
 ### Contact Info
 * [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
 * [UPC++ Issue Tracker](https://bitbucket.org/berkeleylab/upcxx/issues?status=new&status=open) - Bug reporting, feature requests, etc
