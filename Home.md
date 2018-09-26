@@ -15,7 +15,7 @@ updates to the Specification and Programmer's Guide.
        (currently x86_64 Linux, ppc64le Linux, macOS and Cray XC)
      * Installation automatically downloads the GASNet-EX communication library
        (internet connection required)
-     * Note this initial release has not yet been tuned for performance and
+     * Note this release has not yet been tuned for performance and
        some specified features remain unimplemented
      * Includes all of the documents below
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
@@ -51,8 +51,8 @@ updates to the Specification and Programmer's Guide.
 
 ### Overview
 
-UPC++ is a high-productivity Partitioned Global Address Space (PGAS)
-communication library designed to interoperate smoothly and efficiently with
+UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming,
+and is designed to interoperate smoothly and efficiently with
 MPI, OpenMP, CUDA and AMTs.
 It leverages GASNet-EX to deliver lower-overhead, fine-grained communication,
 including Remote Memory Access (RMA) and Remote Procedure Call (RPC).
