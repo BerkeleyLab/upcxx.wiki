@@ -4,7 +4,7 @@
 
 **September 26, 2018**:
 We are proud to
-[announce](https://groups.google.com/d/msg/upcxx/TBD)
+announce
 a new v2018.9.0 release of UPC++.
 
 ### Current Downloads:
