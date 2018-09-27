@@ -1,4 +1,5 @@
 # UPC++ v1.0 Publications #
+Please use the following information for citations:
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.
 "[**UPC++ Specification v1.0, Draft 8**](pubs/upcxx-spec-V1.0-Draft8.pdf)", 
