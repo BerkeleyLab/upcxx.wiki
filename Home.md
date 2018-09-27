@@ -3,10 +3,18 @@
 ### NEWS:
 
 **September 26, 2018**:
-The Pagoda project at Lawrence Berkeley National Laboratory is proud to
+We are proud to
 [announce](https://groups.google.com/d/msg/upcxx/TBD)
-a new release of the UPC++ implementation (v2018.9.0), with accompanying
-updates to the specification and programmer's guide.
+a new v2018.9.0 release of UPC++.
+
+### Table of Contents
+1. [Current Downloads](#current-downloads)
+1. [Publications](#publications)
+1. [Overview](#overview)
+1. [Design Philosophy](#design-philosophy)
+1. [What Features Comprise UPC++?](#what-features-comprise-upc)
+1. [Contact Info](#contact-info)
+1. [Previous Releases](#previous-releases)
 
 ### Current Downloads:
 
@@ -34,11 +42,8 @@ updates to the specification and programmer's guide.
 UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming,
 and is designed to interoperate smoothly and efficiently with
 MPI, OpenMP, CUDA and AMTs.
-It leverages GASNet-EX to deliver lower-overhead, fine-grained communication,
+It leverages GASNet-EX to deliver low-overhead, fine-grained communication,
 including Remote Memory Access (RMA) and Remote Procedure Call (RPC).
- 
-UPC++ is also a sounding board for new ideas that may be incorporated in C++20
-and beyond, or influence the direction of the efforts.
 
 ### Design Philosophy
 
@@ -55,52 +60,45 @@ library features.
 
 ### What Features Comprise UPC++?
 
-1. *RMA*. UPC++ provides asynchronous one-sided communication (Remote Memory
+* **RMA**. UPC++ provides asynchronous one-sided communication (Remote Memory
 Access, a.k.a. Put and Get) for movement of data among processes.
 
-1. *RPC*. UPC++ provides asynchronous Remote Procedure Call for running code
+* **RPC**. UPC++ provides asynchronous Remote Procedure Call for running code
 (including C++ lambdas) on other processes.
 
-1. *Futures, promises and continuations*. Futures are central to handling
-asynchronous operation of RMA and RPC. Futures are free-standing in that they do
-not depend on other parts of the library. UPC++ uses a continuation-based model
+* **Futures, promises and continuations**. Futures are central to handling
+asynchronous operation of RMA and RPC.
+UPC++ uses a continuation-based model
 to express task dependencies. 
 
-1. *Progress guarantees*. Because UPC++ has no internal service threads, the
+* **Progress guarantees**. Because UPC++ has no internal service threads, the
 library makes progress only when a core enters an active UPC++ call.  However,
 the "persona" concept makes writing progress threads simple.
 
-1. *Remote atomics* use the C++11 memory model and an abstraction that enables
+* **Remote atomics** use an abstraction that enables
 efficient offload where hardware support is available.
 
-1. *Distributed objects*. UPC++ enables construction of a scalable distributed
+* **Distributed objects**. UPC++ enables construction of a scalable distributed
 object from any C++ object type, with one instance on each rank of a team. RPC
 can be used to access remote instances.
 
-1. *View-based Serialization*. UPC++ introduces a mechanism for efficiently
+* **View-based Serialization**. UPC++ introduces a mechanism for efficiently
 passing large and/or complicated data arguments to RPCs.
 
-1. *Non-contiguous RMA*. UPC++ provides functions for non-contiguous data
+* **Non-contiguous RMA**. UPC++ provides functions for non-contiguous data
 transfers directly on shared memory, for example to efficiently copy or
 transpose sections of N-dimension dense arrays.
 
-1. *Teams* represent ordered sets of processes, and are similar to MPI_Group.
-Teams play a role in collective communication. Initially we support barrier,
+* **Teams** represent ordered sets of processes and
+play a role in collective communication. Initially we support barrier,
 broadcast and reductions, including abstractions to enable offload of reductions
-supported in hardware.  Other collective operations will be added over time.
+supported in hardware.
 
-1. *Memory kinds*. UPC++ will support global operations on memory with different
-kinds of access methods or performance properties, such as GPUs, HBM, NUMA and
-NVRAM, while providing a uniform interface for transfers between such memories.
+* **Memory kinds**. UPC++ will provide uniform interfaces for transfers between
+memory with different properties, such as GPUs, HBM, NUMA and NVRAM.
 [Not yet implemented]
 
 A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
-
-### Implementation Status
-
-The current release of UPC++ v1.0 implements a majority of the
-[Specification](docs/spec.pdf) (see ChangeLog section of the
-[README](../wiki/README) for more detailed status).
 
 ### Contact Info
 * [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
