@@ -2,22 +2,21 @@
 
 ### NEWS:
 
-**September 26, 2018**: We are proud to
+**September 26, 2018**:
+The Pagoda project at Lawrence Berkeley National Laboratory is proud to
 [announce](https://groups.google.com/d/msg/upcxx/TBD)
 a new release of the UPC++ implementation (v2018.9.0), with accompanying
-updates to the Specification and Programmer's Guide.
+updates to the specification and programmer's guide.
 
 ### Current Downloads:
 
 * [**UPC++ Implementation, v2018.9.0**](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.9.0.tar.gz)
   (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
-       (currently x86_64 Linux, ppc64le Linux, macOS and Cray XC)
      * Installation automatically downloads the GASNet-EX communication library
        (internet connection required)
-     * Note this release has not yet been tuned for performance and
-       some specified features remain unimplemented
-     * Includes all of the documents below
+     * Note this release has not yet been tuned for performance
+     * Includes all of the documentation
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
 * [**UPC++ Programmer's Guide v2018.9.0**](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.9.0.pdf)
   (PDF)
@@ -26,28 +25,9 @@ updates to the Specification and Programmer's Guide.
   (PDF)
      * Formal specification of the UPC++ library interface.
 
-### Previous Releases:
-
-* **v2018.3.2**:
-[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.3.2.tar.gz)
-[[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.3.0.pdf)
-[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf)
-[[Announcement]](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ)
-* **v2018.1.0**:
-[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.1.0.tar.gz)
-[[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.1.0.pdf)
-[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft5.pdf)
-[[Announcement]](https://groups.google.com/d/msg/upcxx/TSrsU5y0HBc/T67IeSJXAgAJ)
-* **v2017.9.0**:
-[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2017.9.0.tar.gz)
-[[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf)
-[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf)
-[[Announcement]](https://groups.google.com/d/msg/upcxx/51ruVG-1eG8/Q9oPmMXCBAAJ)
-
-
 ### [Publications](../wiki/Publications)
 
-* Includes archival versions of the Programmer's Guide and Specification suitable for citation.
+* Includes Pagoda group publications and citation information for the documentation.
 
 ### Overview
 
@@ -125,3 +105,22 @@ The current release of UPC++ v1.0 implements a majority of the
 ### Contact Info
 * [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
 * [UPC++ Issue Tracker](https://bitbucket.org/berkeleylab/upcxx/issues?status=new&status=open) - Bug reporting, feature requests, etc
+
+### Previous Releases:
+
+* **v2018.3.2**:
+[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.3.2.tar.gz)
+[[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.3.0.pdf)
+[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf)
+[[Announcement]](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ)
+* **v2018.1.0**:
+[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.1.0.tar.gz)
+[[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2018.1.0.pdf)
+[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft5.pdf)
+[[Announcement]](https://groups.google.com/d/msg/upcxx/TSrsU5y0HBc/T67IeSJXAgAJ)
+* **v2017.9.0**:
+[[Implementation]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2017.9.0.tar.gz)
+[[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf)
+[[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf)
+[[Announcement]](https://groups.google.com/d/msg/upcxx/51ruVG-1eG8/Q9oPmMXCBAAJ)
+
