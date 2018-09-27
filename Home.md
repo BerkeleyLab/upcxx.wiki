@@ -7,15 +7,6 @@ We are proud to
 [announce](https://groups.google.com/d/msg/upcxx/TBD)
 a new v2018.9.0 release of UPC++.
 
-### Table of Contents
-1. [Current Downloads](#current-downloads)
-1. [Publications](#publications)
-1. [Overview](#overview)
-1. [Design Philosophy](#design-philosophy)
-1. [What Features Comprise UPC++?](#what-features-comprise-upc)
-1. [Contact Info](#contact-info)
-1. [Previous Releases](#previous-releases)
-
 ### Current Downloads:
 
 * [**UPC++ Implementation, v2018.9.0**](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-2018.9.0.tar.gz)
