@@ -4,12 +4,12 @@ Please use the following information for citations:
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.
 "[**UPC++ Specification v1.0, Draft 8**](pubs/upcxx-spec-V1.0-Draft8.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍179). 26 Sep 2018. 134 pages.
-https://escholarship.org/uc/item/55f9x4wg    
+https://doi.org/10.25344/S45P4X    
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.
 "[**UPC++ Programmer's Guide, v1.0-2018.9.0**](pubs/upcxx-guide-2018.9.0.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍180). 26 Sep 2018. 33 pages. 
-https://escholarship.org/uc/item/02r988n6    
+https://doi.org/10.25344/S49G6V    
 
 * John Bachan, Dan Bonachea, Paul H. Hargrove, Steve Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.
 "[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)". 
