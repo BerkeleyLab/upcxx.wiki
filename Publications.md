@@ -41,16 +41,16 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017.
 Also see the [complete GASNet publication list](http://gasnet.lbl.gov/#publications)
 
 * Bonachea D, Hargrove P.
-"[**GASNet-EX: A High- Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)", 
+"[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)", 
 Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018. 
 Languages and Compilers for Parallel Computing (LCPC'18). 
-https://doi.org/10.25344/S4QP4W  
+https://doi.org/10.25344/S4QP4W
 [Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
 
 * Hargrove P, Bonachea D.
 "[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍134). 27 Mar 2018. 20 pages. 
-http://doi.org/10.2172/1430690
+https://doi.org/10.2172/1430690
 https://escholarship.org/uc/item/6bn019rq
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/gasnetex-ecp18-poster.pdf)", 
@@ -59,7 +59,5 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 * Bonachea D, Hargrove P. 
 "[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages. 
-http://doi.org/10.2172/1398512
-http://escholarship.org/uc/item/03b5g0q4
-
-
+https://doi.org/10.2172/1398512
+https://escholarship.org/uc/item/03b5g0q4
