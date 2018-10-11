@@ -41,7 +41,11 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017.
 Also see the [complete GASNet publication list](http://gasnet.lbl.gov/#publications)
 
 * Bonachea D, Hargrove P.
-"**GASNet-EX: A High- Performance, Portable Communication Library for Exascale**", Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018. To appear in: Languages and Compilers for Parallel Computing (LCPC'18). https://doi.org/10.25344/S4QP4W
+"[**GASNet-EX: A High- Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)", 
+Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018. 
+Languages and Compilers for Parallel Computing (LCPC'18). 
+https://doi.org/10.25344/S4QP4W  
+[Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
 
 * Hargrove P, Bonachea D.
 "[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"
@@ -57,3 +61,5 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages. 
 http://doi.org/10.2172/1398512
 http://escholarship.org/uc/item/03b5g0q4
+
+
