@@ -112,4 +112,3 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 [[Guide]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-guide-2017.9.0.pdf)
 [[Specification]](https://bitbucket.org/upcxx/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf)
 [[Announcement]](https://groups.google.com/d/msg/upcxx/51ruVG-1eG8/Q9oPmMXCBAAJ)
-
