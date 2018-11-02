@@ -8,10 +8,10 @@
 1. Update ChangeLog + version info in README
 1. Update nobs default URL to point at EX release tarball
 1. Commit final guide PDF to docs/guide.pdf
-    1. upload to upcxx/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
+    1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
     1. TAG the [guide repo](https://bitbucket.org/berkeleylab/upcxx-prog-guide)
 1. Commit final spec PDF to docs/spec.pdf
-    1. upload to upcxx/upcxx downloads area with name like `upcxx-spec-V1.0-Draft4.pdf`
+    1. upload to berkeleylab/upcxx downloads area with name like `upcxx-spec-V1.0-Draft4.pdf`
     1. TAG the [spec repo](https://bitbucket.org/berkeleylab/upcxx-spec)
 1. Generate source release-candidate tarball (from git working dir)  
     Be sure to change version in the following:  
@@ -35,7 +35,7 @@
     Be sure to change version in the following:  
     `git archive --remote=origin master --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`  
     1. Collect the md5sum for the generated tarball: `md5sum upcxx-2017.9.0.tar.gz`     
-    1. Upload this final release to (public) upcxx/upcxx downloads area  
+    1. Upload this final release to (public) berkeleylab/upcxx downloads area  
 1. Download the tarball just uploaded into a different directory.    
     1. Run `md5sum` on the download and verify it matches the checksum from the previous step.    
     1. Extract the packaged git hash:    
