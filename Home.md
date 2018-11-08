@@ -14,6 +14,8 @@ a new v2018.9.0 release of UPC++.
      * Contains everything you need to start using UPC++ on supported platforms
      * Installation automatically downloads the GASNet-EX communication library
        (internet connection required)
+          * For systems lacking an internet connection, 
+            an [offline-installer](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.9.0-offline.tar.gz) is also available
      * Note this release has not yet been tuned for performance
      * Includes all of the documentation
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
