@@ -18,8 +18,9 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ v1.0 Posters and Presentations
 
-* "**UPC++ and GASNet-EX: PGAS Support for Exascale Applications and Runtimes**", 
-Poster at SuperComputing (SC18), November 2018. To appear.
+* "[**UPC++ and GASNet-EX: PGAS Support for Exascale Applications and Runtimes**](pubs/sc18-pagoda-poster.pdf)", 
+Poster at SuperComputing (SC18), November 2018. 
+[Extended Abstract](pubs/sc18-pagoda-poster-abstract.pdf)
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/ECPPoster-AHM-2018.pdf)", 
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
@@ -52,6 +53,7 @@ https://doi.org/10.25344/S4QP4W
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍134). 27 Mar 2018. 20 pages. 
 https://doi.org/10.2172/1430690
 https://escholarship.org/uc/item/6bn019rq
+To appear in: Parallel Applications Workshop, Alternatives To MPI (PAW-ATM'18).
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/gasnetex-ecp18-poster.pdf)", 
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
