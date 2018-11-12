@@ -54,6 +54,7 @@ Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍134). 27 Mar 2018
 https://doi.org/10.2172/1430690
 https://escholarship.org/uc/item/6bn019rq
 To appear in: Parallel Applications Workshop, Alternatives To MPI (PAW-ATM'18).
+[Talk Slides](pubs/PAW-ATM18_GASNet-EX_Slides.pdf)
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/gasnetex-ecp18-poster.pdf)", 
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
