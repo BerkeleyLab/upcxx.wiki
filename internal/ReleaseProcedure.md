@@ -5,6 +5,7 @@
     1. Y and M represent numeric year and month of the release
     1. PP = patch number, starting at 0 for a "normal" (ie not hotfix) release
 1. Update version info in utils/upcxx-run:load_args()
+1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog + version info in README
 1. Update nobs default URL to point at EX release tarball
 1. Commit final guide PDF to docs/guide.pdf
