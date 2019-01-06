@@ -18,6 +18,9 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ v1.0 Posters and Presentations
 
+* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - UPC++**](pubs/AHM19-Poster-UPCXX.pdf)", 
+Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019. 
+
 * "[**UPC++ and GASNet-EX: PGAS Support for Exascale Applications and Runtimes**](pubs/sc18-pagoda-poster.pdf)", 
 Poster at SuperComputing (SC18), November 2018. 
 [Extended Abstract](pubs/sc18-pagoda-poster-abstract.pdf)
@@ -40,6 +43,9 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017.
 # GASNet / GASNet-EX : Selected Publications and Presentations #
 [GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++.     
 Also see the [complete GASNet publication list](http://gasnet.lbl.gov/#publications)
+
+* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - GASNet-EX**](pubs/AHM19-Poster-GEX.pdf)", 
+Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019. 
 
 * Bonachea D, Hargrove P.
 "[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)", 
