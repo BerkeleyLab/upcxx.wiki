@@ -1,41 +1,41 @@
 # UPC++ v1.0 Publications #
 Please use the following information for citations:
 
-* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.
-"[**UPC++ Specification v1.0, Draft 8**](pubs/upcxx-spec-V1.0-Draft8.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍179). 26 Sep 2018. 134 pages.
+* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
+"[**UPC++ Specification v1.0, Draft 8**](pubs/upcxx-spec-V1.0-Draft8.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍179). 26 Sep 2018. 134 pages.  
 https://doi.org/10.25344/S45P4X    
 
-* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.
-"[**UPC++ Programmer's Guide, v1.0-2018.9.0**](pubs/upcxx-guide-2018.9.0.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍180). 26 Sep 2018. 33 pages. 
+* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
+"[**UPC++ Programmer's Guide, v1.0-2018.9.0**](pubs/upcxx-guide-2018.9.0.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍180). 26 Sep 2018. 33 pages.  
 https://doi.org/10.25344/S49G6V    
 
-* John Bachan, Dan Bonachea, Paul H. Hargrove, Steve Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.
-"[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)". 
-In *[PAW17: Second Annual PGAS Applications Workshop](http://sourceryinstitute.github.io/PAW/)*, November 12-17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages. 
+* John Bachan, Dan Bonachea, Paul H. Hargrove, Steve Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
+"[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)".  
+In *[PAW17: Second Annual PGAS Applications Workshop](http://sourceryinstitute.github.io/PAW/)*, November 12-17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages.  
 https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ v1.0 Posters and Presentations
 
-* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - UPC++**](pubs/AHM19-Poster-UPCXX.pdf)", 
-Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019. 
+* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - UPC++**](pubs/AHM19-Poster-UPCXX.pdf)",  
+Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019.
 
 * "[**UPC++ and GASNet-EX: PGAS Support for Exascale Applications and Runtimes**](pubs/sc18-pagoda-poster.pdf)", 
-Poster at SuperComputing (SC18), November 2018. 
+Poster at SuperComputing (SC18), November 2018.  
 [Extended Abstract](pubs/sc18-pagoda-poster-abstract.pdf)
 
-* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/ECPPoster-AHM-2018.pdf)", 
+* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/ECPPoster-AHM-2018.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
 
-* "[**UPC++: a PGAS C++ Library**](pubs/SC17_UPCXX.pdf)", 
+* "[**UPC++: a PGAS C++ Library**](pubs/SC17_UPCXX.pdf)",  
 Poster at SuperComputing (SC17), November 2017.
 
-* "[**UPC and UPC++: Partitioned Global Address Space Languages**](pubs/ATPESC_2017_Yelick-Kamil.pdf)", 
-Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](https://extremecomputingtraining.anl.gov/sessions/presentation-upc-and-upc-partitioned-global-address-space-languages/), August 2017. 
+* "[**UPC and UPC++: Partitioned Global Address Space Languages**](pubs/ATPESC_2017_Yelick-Kamil.pdf)",  
+Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](https://extremecomputingtraining.anl.gov/sessions/presentation-upc-and-upc-partitioned-global-address-space-languages/), August 2017.  
 [Video presentation](https://www.youtube.com/watch?v=e-p6eQeqyN8&list=PLGj2a3KTwhRZ27MGmWkskykQGsSPmrMi_#t=30m50s)
 
-* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](http://gasnet.lbl.gov/upcxx-ecp17-poster.pdf)", 
+* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](http://gasnet.lbl.gov/upcxx-ecp17-poster.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017. 
 
 ## [UPC++ v0.1 Publications](https://bitbucket.org/pagoda-archive/legacy-upcpp/wiki/Publications) ##
@@ -44,29 +44,27 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017.
 [GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++.     
 Also see the [complete GASNet publication list](http://gasnet.lbl.gov/#publications)
 
-* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - GASNet-EX**](pubs/AHM19-Poster-GEX.pdf)", 
+* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - GASNet-EX**](pubs/AHM19-Poster-GEX.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019. 
 
-* Bonachea D, Hargrove P.
-"[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)", 
-Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018. 
-Languages and Compilers for Parallel Computing (LCPC'18). 
-https://doi.org/10.25344/S4QP4W
+* Bonachea D, Hargrove P.  
+"[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)",  
+Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018.
+To appear in: Languages and Compilers for Parallel Computing (LCPC'18).  
+https://doi.org/10.25344/S4QP4W  
 [Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
 
-* Hargrove P, Bonachea D.
-"[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍134). 27 Mar 2018. 20 pages. 
-https://doi.org/10.2172/1430690
-https://escholarship.org/uc/item/6bn019rq
-To appear in: Parallel Applications Workshop, Alternatives To MPI (PAW-ATM'18).
+* Hargrove P, Bonachea D.  
+"[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍134). 27 Mar 2018. 20 pages.  
+https://doi.org/10.2172/1430690 https://escholarship.org/uc/item/6bn019rq  
+To appear in: Parallel Applications Workshop, Alternatives To MPI (PAW-ATM'18).  
 [Talk Slides](pubs/PAW-ATM18_GASNet-EX_Slides.pdf)
 
-* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/gasnetex-ecp18-poster.pdf)", 
+* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/gasnetex-ecp18-poster.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
 
-* Bonachea D, Hargrove P. 
-"[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)", 
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages. 
-https://doi.org/10.2172/1398512
-https://escholarship.org/uc/item/03b5g0q4
+* Bonachea D, Hargrove P.  
+"[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages.  
+https://doi.org/10.2172/1398512 https://escholarship.org/uc/item/03b5g0q4
