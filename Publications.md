@@ -44,9 +44,6 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017.
 [GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++.     
 Also see the [complete GASNet publication list](http://gasnet.lbl.gov/#publications)
 
-* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - GASNet-EX**](pubs/AHM19-Poster-GEX.pdf)",  
-Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019. 
-
 * Bonachea D, Hargrove P.  
 "[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)",  
 Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018.
@@ -61,10 +58,15 @@ https://doi.org/10.2172/1430690 https://escholarship.org/uc/item/6bn019rq
 To appear in: Parallel Applications Workshop, Alternatives To MPI (PAW-ATM'18).  
 [Talk Slides](pubs/PAW-ATM18_GASNet-EX_Slides.pdf)
 
-* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/gasnetex-ecp18-poster.pdf)",  
-Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
-
 * Bonachea D, Hargrove P.  
 "[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)",  
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages.  
 https://doi.org/10.2172/1398512 https://escholarship.org/uc/item/03b5g0q4
+
+## GASNet-EX Posters and Presentations
+
+* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - GASNet-EX**](pubs/AHM19-Poster-GEX.pdf)",  
+Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019. 
+
+* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/gasnetex-ecp18-poster.pdf)",  
+Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
