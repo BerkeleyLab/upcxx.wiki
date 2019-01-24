@@ -11,7 +11,7 @@ https://doi.org/10.25344/S45P4X
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍180). 26 Sep 2018. 33 pages.  
 https://doi.org/10.25344/S49G6V    
 
-* John Bachan, Dan Bonachea, Paul H. Hargrove, Steve Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
+* John Bachan, Dan Bonachea, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
 "[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)".  
 In *[PAW17: Second Annual PGAS Applications Workshop](http://sourceryinstitute.github.io/PAW/)*, November 12-17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages.  
 https://doi.org/10.1145/3144779.3169108
