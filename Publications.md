@@ -57,10 +57,9 @@ https://doi.org/10.25344/S4QP4W
 [Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
 
 * Hargrove P, Bonachea D.  
-"[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/GASNet-Aries-2018.3.pdf)"  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍134). 27 Mar 2018. 20 pages.  
-https://doi.org/10.2172/1430690 https://escholarship.org/uc/item/6bn019rq  
-To appear in: Parallel Applications Workshop, Alternatives To MPI (PAW-ATM'18).  
+"[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/PAW-ATM18_GASNet-EX.pdf)"  
+In *[2018 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2018.  
+https://doi.org/10.1109/PAW-ATM.2018.00008  
 [Talk Slides](pubs/PAW-ATM18_GASNet-EX_Slides.pdf)
 
 * Bonachea D, Hargrove P.  
