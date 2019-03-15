@@ -10,7 +10,6 @@
      * Contains everything you need to start using UPC++ on supported platforms
      * Installation automatically downloads the GASNet-EX communication library (internet connection required)
           * For systems lacking an internet connection, an [offline-installer](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.0-offline.tar.gz) is also available
-     * Note this release has not yet been tuned for performance
      * Includes all of the documentation
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
 * [**UPC++ Programmer's Guide v2019.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf) (PDF)
@@ -56,7 +55,8 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 
 * **Teams** represent ordered sets of processes and play a role in collective communication. Initially we support barrier, broadcast and reductions, including abstractions to enable offload of reductions supported in hardware.
 
-* **Memory kinds**. UPC++ will provide uniform interfaces for transfers between memory with different properties, such as GPUs, HBM, NUMA and NVRAM. [Not yet implemented]
+* **Memory kinds**. UPC++ provides uniform interfaces for transfers between memory with different properties. 
+ Beginning in the 2019.3.0 release, UPC++ provides a prototype implementation for CUDA GPUs.  Future releases will refine this capability, and may expand this to include other forms of non-host memory.
 
 A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
