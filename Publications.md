@@ -7,14 +7,12 @@ In *[33rd IEEE International Parallel & Distributed Processing Symposium (IPDPS'
 https://doi.org/10.25344/S4V88H  
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
-"[**UPC++ Specification v1.0, Draft 8**](pubs/upcxx-spec-V1.0-Draft8.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍179). 26 Sep 2018. 134 pages.  
-https://doi.org/10.25344/S45P4X    
+"[**UPC++ Specification v1.0, Draft 10**](pubs/upcxx-spec-V1.0-Draft10.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍192). 15 Mar 2019. 145 pages.      
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
-"[**UPC++ Programmer's Guide, v1.0-2018.9.0**](pubs/upcxx-guide-2018.9.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍180). 26 Sep 2018. 33 pages.  
-https://doi.org/10.25344/S49G6V    
+"[**UPC++ Programmer's Guide, v1.0-2019.3.0**](pubs/upcxx-guide-2018.9.0.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍191). 15 Mar 2019. 37 pages.      
 
 * John Bachan, Dan Bonachea, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
 "[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)".  
