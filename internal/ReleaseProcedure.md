@@ -52,7 +52,7 @@
 1. Add any new publications (eg updated spec or guide) to wiki/Publications.md and wiki/pubs/*.pdf
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
 1. Update NEWS and Download sections of wiki/Home.md with info on the new release download including links, moving old links to a new line in the Previous Releases section
-1. Update wiki/{README.md,INSTALL.md,docs/*} with files from the release, overwriting the version there. 
+1. Update wiki/{README.md,INSTALL.md,LICENSE.txt,docs/*} with files from the release, overwriting the version there. 
     Be sure to audit these changes before committing to look for information loss.
 1. Audit {README,INSTALL}.md for links within the source tree (which will be broken on wiki) and de-link them
     1. Currently known:
