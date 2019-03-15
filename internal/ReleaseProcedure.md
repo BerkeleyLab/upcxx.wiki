@@ -58,7 +58,11 @@
 1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Advance patch number in upcxx-prog-guide/Makefile   
 1. Advance patch version number on develop branch in src/upcxx.hpp  
-1. Change nobs URL back to collaborator-snapshot on develop   
+1. Change nobs URL back to collaborator-snapshot on develop 
+1. Tag the develop branch to match the new content of src/upcxx.hpp  
+    `git tag -a -m 'tagging YYYY.M.P for development' upcxx-YYYY.M.P develop`  
+1. Push the previous several steps (substituting the correct version).  
+    `git push origin develop upcxx-YYYY.M.P`
 1. Review and revise the release announcement  
 1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone it to your local system
 1. Add any new publications (eg updated spec or guide) to wiki/Publications.md and wiki/pubs/*.pdf
