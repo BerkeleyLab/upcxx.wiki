@@ -194,7 +194,7 @@ The `<c++ compiler>` used to build the application must be the same as the one
 used for the UPC\+\+ installation.
 
 For an example of a Makefile which builds UPC++ applications, look at
-[example/prog-guide/Makefile](example/prog-guide/Makefile). This directory also
+`example/prog-guide/Makefile`. This directory also
 has code for running all the examples given in the programmer's guide. To use
 that `Makefile`, first set the `UPCXX_INSTALL` shell variable to the
 `<upcxx-install-path>`.
