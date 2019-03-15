@@ -14,6 +14,7 @@
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
 * [**UPC++ Programmer's Guide v2019.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
+     * Also available online as a [single HTML page](https://upcxx.lbl.gov/docs/html/guide.html)
 * [**UPC++ Specification, v1.0 Draft 10**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft10.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 
