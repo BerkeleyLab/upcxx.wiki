@@ -62,7 +62,7 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
 ### Contact Info
 * [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
-* [UPC++ Issue Tracker](http://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
+* [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
 
 ### Previous Releases:
 
