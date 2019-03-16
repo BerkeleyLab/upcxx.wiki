@@ -49,7 +49,7 @@
     1. Compress:  
     `gzip -9 upcxx-2019.3.0-offline.tar`
     1. Upload this final release to (public) berkeleylab/upcxx downloads area  
-1. Download the tarball just uploaded into a different directory.    
+1. Download the main (not "offline") tarball just uploaded into a different directory.    
     1. Run `md5sum` on the download and verify it matches the checksum from the previous step.    
     1. Extract the packaged git hash:    
     `gzip -cd upcxx-2017.9.0.tar.gz | git get-tar-commit-id`
@@ -65,7 +65,10 @@
     `git push origin develop upcxx-YYYY.M.P`
 1. Review and revise the release announcement  
 1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone it to your local system
-1. Add any new publications (eg updated spec or guide) to wiki/Publications.md and wiki/pubs/*.pdf
+1. Add any new publications (eg updated spec or guide) to  
+    wiki/Publications.md  
+    wiki/pagoda.bib  
+    wiki/pubs/*.pdf  
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
 1. Update NEWS and Download sections of wiki/Home.md with info on the new release download including links, moving old links to a new line in the Previous Releases section
 1. Update wiki/{README.md,INSTALL.md,LICENSE.txt,docs/*} with files from the release, overwriting the version there. 
