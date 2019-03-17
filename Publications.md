@@ -21,6 +21,8 @@ https://doi.org/10.25344/S4F301
 In *[PAW17: Second Annual PGAS Applications Workshop](http://sourceryinstitute.github.io/PAW/)*, November 12-17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages.  
 https://doi.org/10.1145/3144779.3169108
 
+* [Older revisions of the UPC++ v1.0 Specification and Programmer's Guide](https://bitbucket.org/berkeleylab/upcxx/downloads/)
+
 ## UPC++ v1.0 Posters and Presentations
 
 * "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - UPC++**](pubs/AHM19-Poster-UPCXX.pdf)",  
