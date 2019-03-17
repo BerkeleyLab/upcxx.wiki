@@ -31,24 +31,12 @@
 1. TAG master (updating version below)  
     `git tag -a -m 'UPC++ 2017.9.0 release' upcxx-2017.9.0 master`  
     `git push origin upcxx-2017.9.0`  
-1. Generate final tarball - must come AFTER the previous step has pushed to remote  
-    1. Same command as release candidate except "master" replaces "develop"  
-    Be sure to change version in the following:  
-    `git archive --remote=origin master --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`  
-    1. Collect the md5sum for the generated tarball: `md5sum upcxx-2017.9.0.tar.gz`     
-    1. Upload this final release to (public) berkeleylab/upcxx downloads area  
-1. Generate an *offline* installer to match (again taking care to change the version):
-    1. An archive command with a different prefix:  
-    `git archive --remote=origin master --prefix=upcxx-2019.3.0-offline/ --format=tar --output=upcxx-2019.3.0-offline.tar`  
-    1. Create the directory to contain the GASNet-EX tarball (MUST match the above `--prefix` exactly):  
-    `mkdir -p upcxx-2019.3.0-offline/src/`
-    1. Copy GASNet-EX tarball into directory you just created:  
-    `cp GASNet-2019.3.0.tar.gz upcxx-2019.3.0-offline/src/`
-    1. Add that to the offline installer tarball:  
-    `tar -r -f upcxx-2019.3.0-offline.tar --owner=root --group=root upcxx-2019.3.0-offline/src/GASNet-2019.3.0.tar.gz`
-    1. Compress:  
-    `gzip -9 upcxx-2019.3.0-offline.tar`
-    1. Upload this final release to (public) berkeleylab/upcxx downloads area  
+1. Generate final tarballs - must come AFTER the previous step has pushed to remote  
+    1. Run the follow command in the git working directory  
+    `./utils/release.sh`  
+    1. Validate the git hash matches the tip of master holding the release tag.  
+    1. Collect the md5sum for the generated tarball (at end of the output).  
+    1. Upload these final tarbals to (public) berkeleylab/upcxx downloads area.  
 1. Download the main (not "offline") tarball just uploaded into a different directory.    
     1. Run `md5sum` on the download and verify it matches the checksum from the previous step.    
     1. Extract the packaged git hash:    
