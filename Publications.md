@@ -7,12 +7,12 @@ In *[33rd IEEE International Parallel & Distributed Processing Symposium (IPDPS'
 https://doi.org/10.25344/S4V88H  
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
-"[**UPC++ Specification v1.0, Draft 10**](pubs/upcxx-spec-V1.0-Draft10.pdf)",  
+"[**UPC++ Specification v1.0, Draft 10**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft10.pdf)",  
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍192). 15 Mar 2019. 145 pages.      
 https://doi.org/10.25344/S4JS30
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
-"[**UPC++ Programmer's Guide, v1.0-2019.3.0**](pubs/upcxx-guide-2019.3.0.pdf)",  
+"[**UPC++ Programmer's Guide, v1.0-2019.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf)",  
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍191). 15 Mar 2019. 37 pages.      
 https://doi.org/10.25344/S4F301
 
