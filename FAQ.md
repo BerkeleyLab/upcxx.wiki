@@ -88,7 +88,7 @@ Then to launch just use the upcxx-run script. Let me know if you run into proble
  
     * This requires UPC++/GASNet was configured, built and installed with MPI support (usually by setting `CXX=mpicxx`)
     * Also requires that (non-GASNet) MPI programs spawn correctly via *mpirun* (and any MPI-implementation-specific tweaking required to make that work)
-    * It's also best to use TCP-based MPI if possible for this purpose, to prevent the MPI library from consuming IBV resources that won't be used by the app. There is more info on that topic in this document: [http://gasnet.lbl.gov/dist/other/mpi-spawner/README](http://gasnet.lbl.gov/dist/other/mpi-spawner/README)
+    * It's also best to use TCP-based MPI if possible for this purpose, to prevent the MPI library from consuming IBV resources that won't be used by the app. There is more info on that topic in this document: [https://gasnet.lbl.gov/dist/other/mpi-spawner/README](https://gasnet.lbl.gov/dist/other/mpi-spawner/README)
     * *mpirun* often has the -v option to provide spawn status for troubleshooting
 
  c. PMI spawning.

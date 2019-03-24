@@ -42,14 +42,14 @@ Poster at SuperComputing (SC17), November 2017.
 Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](https://extremecomputingtraining.anl.gov/sessions/presentation-upc-and-upc-partitioned-global-address-space-languages/), August 2017.  
 [Video presentation](https://www.youtube.com/watch?v=e-p6eQeqyN8&list=PLGj2a3KTwhRZ27MGmWkskykQGsSPmrMi_#t=30m50s)
 
-* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](http://gasnet.lbl.gov/upcxx-ecp17-poster.pdf)",  
+* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](https://gasnet.lbl.gov/upcxx-ecp17-poster.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017. 
 
 ## [UPC++ v0.1 Publications](https://bitbucket.org/pagoda-archive/legacy-upcpp/wiki/Publications) ##
 
 # GASNet / GASNet-EX : Selected Publications and Presentations #
-[GASNet-EX](http://gasnet.lbl.gov) is the communications runtime used by UPC++.     
-Also see the [complete GASNet publication list](http://gasnet.lbl.gov/#publications)
+[GASNet-EX](https://gasnet.lbl.gov) is the communications runtime used by UPC++.     
+Also see the [complete GASNet publication list](https://gasnet.lbl.gov/#publications)
 
 * Bonachea D, Hargrove P.  
 "[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)",  

@@ -1,4 +1,4 @@
-* [UPCXX nightly test results](http://upc-bugs.lbl.gov/upc_tests/index.php?date=newest&opt_dbg=both&branch=ALL&failtype_inc=Exclude&keyword_cnt=5&keyword%5B%5D=upcxx)
+* [UPCXX nightly test results](https://upc-bugs.lbl.gov/upc_tests/index.php?date=newest&opt_dbg=both&branch=ALL&failtype_inc=Exclude&keyword_cnt=5&keyword%5B%5D=upcxx)
 
 1. Update UPCXX_VERSION version number in src/upcxx.hpp 
     1. should be of the form: `YYYYMMPP` 
