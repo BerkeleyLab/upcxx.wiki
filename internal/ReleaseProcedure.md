@@ -51,6 +51,9 @@
     `git tag -a -m 'tagging YYYY.M.P for development' upcxx-YYYY.M.P develop`  
 1. Push the previous several steps (substituting the correct version).  
     `git push origin develop upcxx-YYYY.M.P`
+1. Tag the **upcxx-extras** repo to record the release point:
+    `git tag -a -m 'tagging YYYY.M.0 for development' upcxx-YYYY.M.0 develop` 
+    `git push origin upcxx-YYYY.M.0`
 1. Review and revise the release announcement  
 1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone it to your local system
 1. Add any new publications (eg updated spec or guide) to  
