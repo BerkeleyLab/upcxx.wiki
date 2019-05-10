@@ -61,9 +61,20 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 
 A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
-### Contact Info
-* [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
-* [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
+### Related Links:
+
+Notable applications using UPC++:
+
+* [HipMer](https://sourceforge.net/p/hipmer/wiki/Home/): An Extreme-Scale De Novo Genome Assembler
+* [symPACK](http://www.sympack.org/): A sparse symmetric matrix direct linear solver
+* [SWE-UPC++](https://mediatum.ub.tum.de/doc/1475727/1475727.pdf): Shallow Water Equations for tsunami simulation
+
+Other related software:
+
+* [upcxx-extras](https://bitbucket.org/berkeleylab/upcxx-extras): UPC++ extra examples and optional extensions (available soon!)
+* [Berkeley UPC](https://upc.lbl.gov): Now supports hybrid UPC/UPC++ applications!
+* [GASNet-EX](https://gasnet.lbl.gov): The portable, high-performance communication runtime used by UPC++
+* [MRG8](https://github.com/kenmiura/mrg8): An efficient, high-period PRNG with skip-ahead, designed for exascale HPC
 
 ### Previous Releases:
 
@@ -71,3 +82,7 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 * **v2018.3.2**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.3.2.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2018.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ)
 * **v2018.1.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.1.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2018.1.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft5.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/TSrsU5y0HBc/T67IeSJXAgAJ)
 * **v2017.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2017.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2017.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/51ruVG-1eG8/Q9oPmMXCBAAJ)
+
+### Contact Info
+* [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
+* [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
