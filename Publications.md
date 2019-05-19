@@ -2,7 +2,7 @@
 Please use the following information for citations: ([BibTeX file](pagoda.bib))
 
 * John Bachan, Scott B. Baden, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Dan Bonachea, Paul H. Hargrove, Hadia Ahmed.  
-"**UPC++: A High-Performance Communication Framework for Asynchronous Computation**" (to appear).  
+"[**UPC++: A High-Performance Communication Framework for Asynchronous Computation**](pubs/ipdps19-upcxx.pdf)",  
 In *[33rd IEEE International Parallel & Distributed Processing Symposium (IPDPS'19)](http://www.ipdps.org/ipdps2019/2019-call-for-papers.html)*, May 20-24, 2019, Rio de Janeiro, Brazil. IEEE. 11 pages.  
 https://doi.org/10.25344/S4V88H  
 
