@@ -53,7 +53,7 @@ Also see the [complete GASNet publication list](https://gasnet.lbl.gov/#publicat
 
 * Bonachea D, Hargrove P.  
 "[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)",  
-Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018.
+Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018.  
 Languages and Compilers for Parallel Computing (LCPC'18).  
 https://doi.org/10.25344/S4QP4W  
 [Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
