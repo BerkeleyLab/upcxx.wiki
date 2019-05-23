@@ -5,6 +5,7 @@ Please use the following information for citations: ([BibTeX file](pagoda.bib))
 "[**UPC++: A High-Performance Communication Framework for Asynchronous Computation**](pubs/ipdps19-upcxx.pdf)",  
 In *[33rd IEEE International Parallel & Distributed Processing Symposium (IPDPS'19)](http://www.ipdps.org/ipdps2019/2019-call-for-papers.html)*, May 20-24, 2019, Rio de Janeiro, Brazil. IEEE. 11 pages.  
 https://doi.org/10.25344/S4V88H  
+[Talk slides](pubs/ipdps19-upcxx-slides.pdf)
 
 * Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
 "[**UPC++ Specification v1.0, Draft 10**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft10.pdf)",  
