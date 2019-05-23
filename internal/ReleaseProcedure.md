@@ -17,7 +17,7 @@
 1. Generate source release-candidate tarball (from git working dir)  
     Be sure to change version in the following:  
     `git archive --remote=origin develop --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`    
-    Upload this release candidate to (private) berkeleylab/upcxx downloads area
+    Upload this release candidate to a private download area (e.g. private fork with group access)
 1. Email local group to review the release-candidate  
 1. Ask an ADMIN to grant you WRITE access to the 'master' branch
 1. Merge to master (updating version below)  
