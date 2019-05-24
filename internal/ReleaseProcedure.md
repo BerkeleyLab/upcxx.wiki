@@ -7,7 +7,9 @@
 1. Update version info in utils/upcxx-run:load_args()
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog + version info in README
-1. Update nobs default URL to point at EX release tarball
+1. Update nobs default URL to point at EX release tarball. This should look like: 
+     `https://upcxx.lbl.gov/third-party/GASNet-YYYY.MM.tar.gz`    
+   Note the https, URI and lack of patch number.
 1. Login to upcxx.lbl.gov webserver and update `/var/www/upcxx/third-party/.htaccess` with the new GEX release
 1. Commit final guide PDF to docs/guide.pdf
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
@@ -49,7 +51,7 @@
 1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Advance patch number in upcxx-prog-guide/Makefile   
 1. Advance patch version number on develop branch in src/upcxx.hpp  
-1. Change nobs URL back to collaborator-snapshot on develop 
+1. Change nobs URL back to `https://gasnet-bugs.lbl.gov/nightly/unlisted/GASNet-stable.tar.gz` on develop 
 1. Tag the develop branch to match the new content of src/upcxx.hpp  
     `git tag -a -m 'tagging YYYY.M.P for development' upcxx-YYYY.M.P develop`  
 1. Push the previous several steps (substituting the correct version).  
