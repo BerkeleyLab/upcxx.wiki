@@ -8,6 +8,7 @@
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog + version info in README
 1. Update nobs default URL to point at EX release tarball
+1. Login to upcxx.lbl.gov webserver and update `/var/www/upcxx/third-party/.htaccess` with the new GEX release
 1. Commit final guide PDF to docs/guide.pdf
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
     1. TAG the [guide repo](https://bitbucket.org/berkeleylab/upcxx-prog-guide)
@@ -15,9 +16,10 @@
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-spec-V1.0-Draft4.pdf`
     1. TAG the [spec repo](https://bitbucket.org/berkeleylab/upcxx-spec)
 1. Generate source release-candidate tarball (from git working dir)  
-    Be sure to change version in the following:  
-    `git archive --remote=origin develop --prefix=upcxx-2017.9.0/ --format=tar.gz --output=upcxx-2017.9.0.tar.gz`    
-    Upload this release candidate to a private download area (e.g. private fork with group access)
+    1. Run the follow command in the git working directory:    
+    `env REPO=origin BRANCH=develop utils/release.sh`   
+    1. Confirm the final output matches the expected version numbers.    
+    1. Upload this release candidate to a private download area (e.g. private fork with group access)
 1. Email local group to review the release-candidate  
 1. Ask an ADMIN to grant you WRITE access to the 'master' branch
 1. Merge to master (updating version below)  
@@ -33,7 +35,8 @@
     `git push origin upcxx-2017.9.0`  
 1. Generate final tarballs - must come AFTER the previous step has pushed to remote  
     1. Run the follow command in the git working directory  
-    `./utils/release.sh`  
+        `env REPO=origin BRANCH=master utils/release.sh`   
+        Confirm the final output matches the expected version numbers. 
     1. Validate the git hash matches the tip of master holding the release tag.  
     1. Collect the md5sum for the generated tarball (at end of the output).  
     1. Upload these final tarbals to (public) berkeleylab/upcxx downloads area.  
