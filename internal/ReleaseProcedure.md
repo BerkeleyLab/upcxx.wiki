@@ -75,7 +75,7 @@
     1. Update this list after each audit
 1. Push your wiki changes and audit everything on the live page, especially checking for broken links.
 1. Add md5sum of each download (code, guide, spec) to announcement
-1. Send the announcement
+1. Send the announcement to upcxx@googlegroups.com, upcxx-announce@lbl.gov
 1. Add link to the archived announcement (see 1st step in mgmt goop below for how to get it) to the NEWS entry in the wiki and push it again
 1. Ask Dan or Paul to update the [SourceForge download mirror](https://sourceforge.net/projects/gasnet/files/UPC%2B%2B/)
 1. Bug Paul to install on NERSC, Dirac, Kotten, etc. ...
@@ -83,7 +83,7 @@
 Post-release management goop  
 
 1. Add URL of Google Groups announcement to the Milestone Memo
-    1. Visit the [upcxx googlegroup page](https://groups.google.com/forum/#!forum/upcxx)
+    1. Visit the [upcxx-announce googlegroup page](https://groups.google.com/a/lbl.gov/forum/#!forum/upcxx-announce)
     1. Click on the announcement to view it
     1. Click the :arrow_down_small: to the right of the message date (says "More message actions" when you roll over)
     1. Select ":link: Link"
