@@ -2,14 +2,14 @@
 
 ### NEWS:
 
-**March 15, 2019**: We are proud to announce a new v2019.3.0 release of UPC++.
+**May 27, 2019**: A new v2019.3.2 release of UPC++ is now available.
 
 ### Current Downloads:
 
-* [**UPC++ Implementation, v2019.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.0.tar.gz) (tar.gz)
+* [**UPC++ Implementation, v2019.3.2**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * Installation automatically downloads the GASNet-EX communication library (internet connection required)
-          * For systems lacking an internet connection, an [offline-installer](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.0-offline.tar.gz) is also available
+          * For systems lacking an internet connection, an [offline-installer](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2-offline.tar.gz) is also available
      * Includes all of the documentation
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
 * [**UPC++ Programmer's Guide v2019.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf) (PDF)
