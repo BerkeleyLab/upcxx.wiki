@@ -44,13 +44,14 @@ one needs to load `upcxx-gpu` modules (the `upcxx` ones won't work on the GPU
 nodes).  Also note that the choice between Intel or GNU is explicit, not automatic
 based on a PrgEnv, or similar.
 
-Example:
+Example: 1-node interactive job for building s/w (no GPUs allocated):
 ```
 {hargrove@cori12 ~}$ module load esslurm
-{hargrove@cori12 ~}$ salloc -C gpu -N2  -n4 --mem 2G -A m1759
+{hargrove@cori12 ~}$ salloc -C gpu -n1 --mem 2G -t 60:00 -A m1759
 salloc: Granted job allocation 157722
 salloc: Waiting for resource configuration
-salloc: Nodes cgpu[17-18] are ready for job
+salloc: Nodes cgpu17 are ready for job
+{hargrove@cgpu17 ~}$ module load gcc cuda
 {hargrove@cgpu17 ~}$ module load upcxx-gpu/2019.3.2-gcc-7.3.0
 {hargrove@cgpu17 ~}$ upcxx -V
 UPC++ version 20190302  / gex-2019.3.2
