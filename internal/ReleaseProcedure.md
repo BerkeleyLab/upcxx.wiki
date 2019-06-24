@@ -59,6 +59,7 @@
 1. Tag the **upcxx-extras** repo to record the release point:
     `git tag -a -m 'tagging YYYY.M.P for development' upcxx-YYYY.M.P develop`    
     `git push origin upcxx-YYYY.M.P`
+    1. Consider also merging upcxx-extras develop branch to master, and tagging as `upcxx-extras-YYYY.MM.DD`
 1. Review and revise the release announcement  
 1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone it to your local system
 1. Add any new publications (eg updated spec or guide) to  
