@@ -1,0 +1,12 @@
+The following table documents the version of GASNet-EX that is default-embedded in each production version of UPC++ v1.0 and Berkeley UPC Runtime (UPCR). This is relevant because UPC/UPC++ hybrid applications must use installs of each runtime that use the same underlying GASNet-EX version. 
+
+| Runtime version | GASNet-EX version |
+|--------|---------|
+| [UPC++ 2017.9.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2017.9.0.tar.gz) | 2017.9.0 |
+| [UPC++ 2018.1.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.1.0.tar.gz) | 2017.12.0 |
+| [UPC++ 2018.3.2](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.3.2.tar.gz) | 2018.3.0 |
+| [UPC++ 2018.9.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.9.0-offline.tar.gz) | 2018.9.0 |
+| [UPC++ 2019.3.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.0-offline.tar.gz) | 2019.3.0 |
+| [UPCR 2019.4.0](https://upc.lbl.gov/download/release/berkeley_upc-2019.4.0.tar.gz) | 2019.3.0 |
+| [UPC++ 2019.3.2](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2-offline.tar.gz) | 2019.3.2 |
+| [UPCR 2019.4.2](https://upc.lbl.gov/download/release/berkeley_upc-2019.4.2.tar.gz) | 2019.3.2 |
