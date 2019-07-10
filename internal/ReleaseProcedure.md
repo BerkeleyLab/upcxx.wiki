@@ -48,6 +48,7 @@
     `gzip -cd upcxx-2017.9.0.tar.gz | git get-tar-commit-id`
     1. Validate the git hash matches the tip of master holding the release tag.
     1. Unpack the tarball and inspect the contents of README.md and src/upcxx.hpp for correct versioning.
+1. Update the [GASNet-EX version table](http://upcxx.lbl.gov/wiki/GASNet-EX%20Version%20Table)
 1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Advance patch number in upcxx-prog-guide/Makefile   
 1. Advance patch version number on develop branch in src/upcxx.hpp  
