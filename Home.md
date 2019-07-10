@@ -71,7 +71,7 @@ Notable applications using UPC++:
 
 Other related software:
 
-* [upcxx-extras](https://bitbucket.org/berkeleylab/upcxx-extras): UPC++ extra examples and optional extensions (available soon!)
+* [upcxx-extras](https://bitbucket.org/berkeleylab/upcxx-extras): UPC++ extra examples and optional extensions 
 * [Berkeley UPC](https://upc.lbl.gov): Now supports hybrid UPC/UPC++ applications!
 * [GASNet-EX](https://gasnet.lbl.gov): The portable, high-performance communication runtime used by UPC++
 * [MRG8](https://github.com/kenmiura/mrg8): An efficient, high-period PRNG with skip-ahead, designed for exascale HPC
