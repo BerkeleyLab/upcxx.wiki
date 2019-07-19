@@ -10,8 +10,8 @@ This makes it possible to run hybrid applications that use both UPC and UPC++
 
 The UPC and UPC++ layers can be initialized in either order - `upcxx::init()` 
 will detect if UPC has been linked in and initialize UPC if necessary.
-[test/interop/main_upc.upc](../test/interop/main_upc.upc) and 
-[test/interop/main_upcxx.cpp](../test/interop/main_upcxx.cpp) provide simple
+[test/interop/main_upc.upc](https://bitbucket.org/berkeleylab/upcxx/src/master/test/interop/main_upc.upc) and 
+[test/interop/main_upcxx.cpp](https://bitbucket.org/berkeleylab/upcxx/src/master/test/interop/main_upcxx.cpp) provide simple
 interoperability examples, where `main()` is in UPC or UPC++, respectively.
 
 Both layers may be active simultaneously, and shared objects from either layer are also 
@@ -25,8 +25,8 @@ appropriate function (i.e. `upcxx::try_global_ptr()` or `bupc_inverse_cast()`).
 See the documentation for each model for details on up-casting/down-casting.
 Finally, note that shared objects dynamically allocated by one layer may only be 
 freed using the appropriate routine in that same layer.
-[test/interop/arrval_upc.upc](../test/interop/arrval_upc.upc) and 
-[test/interop/arrval_upcxx.cpp](../test/interop/arrval_upcxx.cpp) provide examples of 
+[test/interop/arrval_upc.upc](https://bitbucket.org/berkeleylab/upcxx/src/master/test/interop/arrval_upc.upc) and 
+[test/interop/arrval_upcxx.cpp](https://bitbucket.org/berkeleylab/upcxx/src/master/test/interop/arrval_upcxx.cpp) provide examples of 
 passing shared objects across layers.
 
 Note that UPC communication operations will NOT advance the user-level UPC++ progress engine,
@@ -57,7 +57,7 @@ as there is currently no way to express a single atomic domain shared by both la
 * The link command should use the UPCR link wrapper, and specify `upcc -link-with='upcxx <args>'`.
 * If the `main()` function appears outside UPC code, the link command should include `upcc -extern-main`.
 
-[test/interop/Makefile](../test/interop/Makefile) provides examples of this process in action.
+[test/interop/Makefile](https://bitbucket.org/berkeleylab/upcxx/src/master/test/interop/Makefile) provides examples of this process in action.
 
 ## Running UPC++ / Berkeley UPC Runtime Hybrid programs
 
