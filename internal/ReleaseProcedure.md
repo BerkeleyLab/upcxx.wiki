@@ -69,12 +69,8 @@
 1. Update the [GASNet-EX version table](http://upcxx.lbl.gov/wiki/GASNet-EX%20Version%20Table) in the wiki
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
 1. Update NEWS and Download sections of wiki/Home.md with info on the new release download including links, moving old links to a new line in the Previous Releases section
-1. Update wiki/{README.md,INSTALL.md,LICENSE.txt,docs/*} with files from the release, overwriting the version there. 
-    Be sure to audit these changes before committing to look for information loss.
-1. Audit {README,INSTALL}.md for links within the source tree (which will be broken on wiki) and de-link them
-    1. Currently known:
-    1. INSTALL.md:  example/prog-guide/Makefile
-    1. Update this list after each audit
+1. Run the script `wiki/internal/import-release.sh` to import the documentation from the release, overwriting the corresponding files in the working copy.
+    Be sure to audit the changes before committing to look for information loss.
 1. Push your wiki changes and audit everything on the live page, especially checking for broken links.
 1. Add md5sum of each download (code, guide, spec) to announcement
 1. Send the announcement to upcxx@googlegroups.com, upcxx-announce@lbl.gov
