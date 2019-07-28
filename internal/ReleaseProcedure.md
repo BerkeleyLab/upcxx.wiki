@@ -1,9 +1,10 @@
 * [UPCXX nightly test results](https://upc-bugs.lbl.gov/upc_tests/index.php?date=newest&opt_dbg=both&branch=ALL&failtype_inc=Exclude&keyword_cnt=5&keyword%5B%5D=upcxx)
 
-1. Update UPCXX_VERSION version number in src/upcxx.hpp 
+1. Update UPCXX_VERSION and UPCXX_SPEC_VERSION definitions in src/upcxx.hpp 
     1. should be of the form: `YYYYMMPP` 
     1. Y and M represent numeric year and month of the release
     1. PP = patch number, starting at 0 for a "normal" (ie not hotfix) release
+    1. PP should be zero for UPCXX_SPEC_VERSION 
 1. Update version info in utils/upcxx-run:load_args()
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog + version info in README
@@ -12,9 +13,12 @@
    Note the https, URI and lack of patch number.
 1. Login to upcxx.lbl.gov webserver and update `/var/www/upcxx/third-party/.htaccess` with the new GEX release
 1. Commit final guide PDF to docs/guide.pdf
+    1. validate tech report number and version number on the cover and PDF metadata are correct
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
     1. TAG the [guide repo](https://bitbucket.org/berkeleylab/upcxx-prog-guide)
 1. Commit final spec PDF to docs/spec.pdf
+    1. validate tech report version number on the cover is correct
+    1. validate UPCXX_SPEC_VERSION and the matching version on the cover and PDF metadata 
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-spec-V1.0-Draft4.pdf`
     1. TAG the [spec repo](https://bitbucket.org/berkeleylab/upcxx-spec)
 1. Generate source release-candidate tarball (from git working dir)  
