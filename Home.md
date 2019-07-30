@@ -67,7 +67,7 @@ Notable applications using UPC++:
 
 * [HipMer](https://sourceforge.net/p/hipmer/wiki/Home/): An Extreme-Scale De Novo Genome Assembler
 * [symPACK](http://www.sympack.org/): A sparse symmetric matrix direct linear solver
-* [SWE-UPC++](https://mediatum.ub.tum.de/doc/1475727/1475727.pdf): Shallow Water Equations for tsunami simulation
+* [SWE-UPC++](https://mediatum.ub.tum.de/doc/1475727/1475727.pdf): Shallow Water Equations for tsunami simulation, using the [UPC++ Actor Library](https://bitbucket.org/apoeppl/actor-upcxx/src/master/)
 
 Other related software:
 
