@@ -39,14 +39,14 @@
 1. TAG master (updating version below)  
     `git tag -a -m 'UPC++ 2017.9.0 release' upcxx-2017.9.0 master`  
     `git push origin upcxx-2017.9.0`  
-1. Generate final tarballs - must come AFTER the previous step has pushed to remote  
+1. Generate final tarball - must come AFTER the previous step has pushed to remote  
     1. Run the follow command in the git working directory  
         `env REPO=origin BRANCH=master utils/release.sh`   
         Confirm the final output matches the expected version numbers. 
     1. Validate the git hash matches the tip of master holding the release tag.  
     1. Collect the md5sum for the generated tarball (at end of the output).  
-    1. Upload these final tarbals to (public) berkeleylab/upcxx downloads area.  
-1. Download the main (not "offline") tarball just uploaded into a different directory.    
+    1. Upload the final tarball to (public) berkeleylab/upcxx downloads area.  
+1. Download the tarball just uploaded into a different directory.    
     1. Run `md5sum` on the download and verify it matches the checksum from the previous step.    
     1. Extract the packaged git hash:    
     `gzip -cd upcxx-2017.9.0.tar.gz | git get-tar-commit-id`
@@ -81,6 +81,7 @@
 1. Add link to the archived announcement (see 1st step in mgmt goop below for how to get it) to the NEWS entry in the wiki and push it again
 1. Ask Dan or Paul to update the [SourceForge download mirror](https://sourceforge.net/projects/gasnet/files/UPC%2B%2B/)
 1. Bug Paul to install on NERSC, Dirac, Kotten, etc. ...
+1. Update this list
 
 Post-release management goop  
 
