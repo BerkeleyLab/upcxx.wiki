@@ -21,6 +21,7 @@ PERL=${PERL:-perl}
 FILES="
   INSTALL.md
   README.md
+  ChangeLog.md
   LICENSE.txt
   docs
 "
