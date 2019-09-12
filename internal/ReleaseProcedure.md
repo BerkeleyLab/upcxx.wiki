@@ -19,7 +19,7 @@
 1. Commit final spec PDF to docs/spec.pdf
     1. validate tech report version number on the cover is correct
     1. validate UPCXX_SPEC_VERSION and the matching version on the cover and PDF metadata 
-    1. upload to berkeleylab/upcxx downloads area with name like `upcxx-spec-V1.0-Draft4.pdf`
+    1. upload to berkeleylab/upcxx downloads area with name like `upcxx-spec-2017.9.0.pdf`
     1. TAG the [spec repo](https://bitbucket.org/berkeleylab/upcxx-spec)
 1. Generate source release-candidate tarball (from git working dir)  
     1. Run the follow command in the git working directory:    
