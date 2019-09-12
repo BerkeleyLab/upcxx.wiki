@@ -7,7 +7,7 @@
     1. PP should be zero for UPCXX_SPEC_VERSION 
 1. Update version info in utils/upcxx-run:load_args()
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
-1. Update ChangeLog + version info in README
+1. Update ChangeLog 
 1. Update nobs default URL to point at EX release tarball. This should look like: 
      `https://upcxx.lbl.gov/third-party/GASNet-YYYY.MM.tar.gz`    
    Note the https, URI and lack of patch number.
