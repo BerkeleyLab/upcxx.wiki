@@ -1,3 +1,5 @@
+# This is a work-in-progress and not maintained.  Answers may be out-of-date.
+
 # UPC\+\+ FAQs #
 
 1Q. How should I handle serialization of user-defined classes, since the upcxx interface for user-defined serialization has not yet been implemented (or even fully specified)?
