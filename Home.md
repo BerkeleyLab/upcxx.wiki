@@ -12,10 +12,10 @@
           * For systems lacking an internet connection, an [offline-installer](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2-offline.tar.gz) is also available
      * Includes all of the documentation
      * See [README.md (includes ChangeLog)](../wiki/README) and [INSTALL.md](../wiki/INSTALL) 
-* [**UPC++ Programmer's Guide v2019.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf) (PDF)
+* [**UPC++ Programmer's Guide, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.9.0.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
      * Also available online as a [single HTML page](https://upcxx.lbl.gov/docs/html/guide.html)
-* [**UPC++ Specification, v1.0 Draft 10**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft10.pdf) (PDF)
+* [**UPC++ Specification, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2019.9.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 
 ### [Publications](../wiki/Publications)
@@ -78,6 +78,7 @@ Other related software:
 
 ### Previous Releases:
 
+* **v2019.3.2**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft10.pdf) [[Announcement 1]](https://groups.google.com/d/msg/upcxx/rcCQm3rzZwQ/YB56LDtaAwAJ) [[Announcement 2]](https://groups.google.com/d/msg/upcxx/_pUovlSUZlI/_9sodSSeAwAJ)
 * **v2018.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2018.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft8.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/se7-WbUZR-s/gO3iF933GwAJ)
 * **v2018.3.2**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.3.2.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2018.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ)
 * **v2018.1.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.1.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2018.1.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft5.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/TSrsU5y0HBc/T67IeSJXAgAJ)
