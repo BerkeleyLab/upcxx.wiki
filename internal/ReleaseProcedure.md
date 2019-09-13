@@ -9,9 +9,8 @@
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog 
 1. Update nobs default URL to point at EX release tarball. This should look like: 
-     `https://upcxx.lbl.gov/third-party/GASNet-YYYY.MM.tar.gz`    
-   Note the https, URI and lack of patch number.
-1. Login to upcxx.lbl.gov webserver and update `/var/www/upcxx/third-party/.htaccess` with the new GEX release
+     `https://gasnet.lbl.gov/EX/GASNet-YYYY.MM.PP.tar.gz`    
+   Note the https and host
 1. Commit final guide PDF to docs/guide.pdf
     1. validate tech report number and version number on the cover and PDF metadata are correct
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
@@ -78,7 +77,6 @@
 1. Push your wiki changes and audit everything on the live page, especially checking for broken links.
 1. Add md5sum of each download (code, guide, spec) to announcement
 1. Send the announcement to upcxx@googlegroups.com, upcxx-announce@lbl.gov
-1. Add link to the archived announcement (see 1st step in mgmt goop below for how to get it) to the NEWS entry in the wiki and push it again
 1. Ask Dan or Paul to update the [SourceForge download mirror](https://sourceforge.net/projects/gasnet/files/UPC%2B%2B/)
 1. Bug Paul to install on NERSC, Dirac, Kotten, etc. ...
 1. Update this list
