@@ -63,7 +63,7 @@ https://doi.org/10.25344/S4QP4W
 "**Efficient Active Message RMA in GASNet Using a Target-Side Reassembly Protocol (Extended Abstract)**"    
 Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍238).  
 To appear in *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
-http://doi.org/10.25344/S4PC7M
+https://doi.org/10.25344/S4PC7M
 
 * Hargrove P, Bonachea D.  
 "[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/PAW-ATM18_GASNet-EX.pdf)"  
