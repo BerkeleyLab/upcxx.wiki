@@ -62,7 +62,7 @@ https://doi.org/10.25344/S4QP4W
 * Hargrove P, Bonachea D.  
 "**Efficient Active Message RMA in GASNet Using a Target-Side Reassembly Protocol (Extended Abstract)**"    
 Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍238).  
-To appear in *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
+To appear in *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
 https://doi.org/10.25344/S4PC7M
 
 * Hargrove P, Bonachea D.  
@@ -83,3 +83,12 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019.
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/gasnetex-ecp18-poster.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
+
+# UPC++ Application partners: Publications and Presentations #
+
+* A. Pöppl, M. Bader and S. Baden    
+"[**A UPC++ Actor Library and Its Evaluation on a Shallow Water Proxy Application**](https://mediatum.ub.tum.de/doc/1520197/1520197.pdf)",  
+To appear in *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
+
+
+To have your publication added here, please [email us](mailto:pagoda@lbl.gov)!
