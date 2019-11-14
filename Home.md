@@ -2,7 +2,7 @@
 
 ### NEWS:
 
-**November 1, 2019**: ECP/NERSC UPC++ Tutorial online - [Information](https://www.exascaleproject.org/event/upc/)
+**December 16, 2019**: ECP/NERSC UPC++ Tutorial, a free online event - [Info/Registration](https://www.exascaleproject.org/event/upcpp/)
 
 **September 14, 2019**: A new UPC++ 2019.9.0 release is now available!
 
