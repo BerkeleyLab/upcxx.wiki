@@ -88,7 +88,7 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 * A. Pöppl, M. Bader and S. Baden    
 "[**A UPC++ Actor Library and Its Evaluation on a Shallow Water Proxy Application**](https://mediatum.ub.tum.de/doc/1520197/1520197.pdf)",  
-To appear in *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
-
+In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
+https://doi.org/10.25344/S43G60
 
 To have your publication added here, please [email us](mailto:pagoda@lbl.gov)!
