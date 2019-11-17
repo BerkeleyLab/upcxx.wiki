@@ -60,10 +60,11 @@ https://doi.org/10.25344/S4QP4W
 [Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
 
 * Hargrove P, Bonachea D.  
-"**Efficient Active Message RMA in GASNet Using a Target-Side Reassembly Protocol (Extended Abstract)**"    
+"[**Efficient Active Message RMA in GASNet Using a Target-Side Reassembly Protocol (Extended Abstract)**](pubs/GASNet_PAW-ATM19.pdf)"    
 Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍238).  
-To appear in *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
-https://doi.org/10.25344/S4PC7M
+In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
+https://doi.org/10.25344/S4PC7M    
+[Talk Slides](pubs/GASNet_PAW-ATM19_Slides.pdf)
 
 * Hargrove P, Bonachea D.  
 "[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/PAW-ATM18_GASNet-EX.pdf)"  
