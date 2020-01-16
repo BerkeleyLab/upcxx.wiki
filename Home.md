@@ -2,8 +2,6 @@
 
 ### NEWS:
 
-**December 16, 2019**: [ECP/NERSC UPC++ Tutorial](https://upcxx.lbl.gov/tutorial-2019-12), a free online event 
-
 **September 14, 2019**: A new UPC++ 2019.9.0 release is now available!
 
 ### Current Downloads:
