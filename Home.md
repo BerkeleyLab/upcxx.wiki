@@ -16,6 +16,10 @@
 * [**UPC++ Specification, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2019.9.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 
+### [Training Materials](../wiki/Training)
+
+* Learning to use the library
+
 ### [Publications](../wiki/Publications)
 
 * Includes Pagoda group publications and citation information for the documentation.
