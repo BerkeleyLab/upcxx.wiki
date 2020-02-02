@@ -8,7 +8,7 @@
         * [**Talk slides**](pubs/ipdps19-upcxx-slides.pdf)
 
 * ECP Annual Meeting tutorial, Feb 2020:
-    - **Tutorial slides** (coming soon!)
+    - [**Tutorial slides**](pubs/AHM20-UPCXX-tutorial-slides.pdf)
 
 * Self-paced Programmer's Guide:
 
