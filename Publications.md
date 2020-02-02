@@ -26,6 +26,9 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ v1.0 Posters and Presentations
 
+* "[**UPC++: Asynchronous RMA and RPC Communication for Exascale Applications**](pubs/AHM20-Poster-UPCXX.pdf)",  
+Poster at Exascale Computing Project (ECP) Annual Meeting, February 2020.
+
 * "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - UPC++**](pubs/AHM19-Poster-UPCXX.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019.
 
@@ -78,6 +81,9 @@ Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017
 https://doi.org/10.2172/1398512 https://escholarship.org/uc/item/03b5g0q4
 
 ## GASNet-EX Posters and Presentations
+
+* "[**GASNet-EX: RMA and Active Message Communication for Exascale Programming Models**](pubs/AHM20-Poster-GASNet-EX.pdf)",  
+Poster at Exascale Computing Project (ECP) Annual Meeting, February 2020.
 
 * "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - GASNet-EX**](pubs/AHM19-Poster-GEX.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019. 
