@@ -2,6 +2,11 @@
 
 ### NEWS:
 
+**Friday, 7 Feb 2020**: SCHEDULED OUTAGE 10am - 2pm Pacific Time    
+The UPC++ redirector at upcxx.lbl.gov will be unavailable during the period indicated above due to server maintenance.    
+The outage will notably also impact gasnet.lbl.gov, upc.lbl.gov and upc-lang.org.    
+The BitBucket home page (this page) will remain available during the outage.
+
 **September 14, 2019**: A new UPC++ 2019.9.0 release is now available!
 
 ### Current Downloads:
