@@ -2,6 +2,8 @@
 
 ### NEWS:
 
+**February 1, 2020**: A new [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
+
 **September 14, 2019**: A new UPC++ 2019.9.0 release is now available!
 
 ### Current Downloads:
