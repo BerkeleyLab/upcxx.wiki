@@ -1,4 +1,4 @@
-# UPC++ v1.0 Training Materials
+# [UPC++ v1.0](Home) Training Materials
 
 ## Training Documents
 
@@ -31,4 +31,3 @@ For citation info and other publications, please see [**Publications**](Publicat
 
    [![UPC++ Applications: MetaHipMer](img/tutorial-metahipmer.png)](http://www.youtube.com/watch?v=_4Q3qJtXu20 "Play UPC++ Applications: HipMer")
    [![UPC++ Applications: Sparse Solvers](img/tutorial-sparsesolver.png)](http://www.youtube.com/watch?v=7sMQzKS93bE "Play UPC++ Applications: Sparse Solvers")
-
