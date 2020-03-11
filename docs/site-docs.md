@@ -1,22 +1,47 @@
-# Site-specific Documentation for UPC\+\+ #
+# Site-specific Documentation for Public UPC\+\+ Installs
 
-This document provides usage instructions for installations of UPC++ at various
-computing centers.
+This document provides usage instructions for installations of UPC++ at
+various computing centers.
+
+This document is a continuous work-in-progress, the purpose of which is to
+provide up-to-date information on public installs maintained by (or in
+collaboration with) the UPC\+\+ team.  However, systems are constantly
+changing.  So, please report of any errors or omissions in the
+[issue tracker](https://upcxx-bugs.lbl.gov).
+
+Typically installs of UPC\+\+ are maintained only for the current default
+versions of the system-provided environment modules such as compilers and CUDA.
+If you find one of the installs described in this document to be out-of-date
+with respect to the current defaults, please report using the issue tracker link
+above.
+
+This document is not a replacement for the documentation provided by the
+centers, and assumes general familiarity with the use of the systems.
+
+This document is intended to describe *use* of existing UPC\+\+ installations
+and is not a guide to configuring or installing UPC\+\+.
+
+## Table of contents
+
++ [NERSC Cori](#markdown-header-nersc-cori-haswell-and-knl-nodes)
++ [OLCF Summit](#markdown-header-olcf-summit)
 
 ## NERSC Cori (Haswell and KNL nodes)
 
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate to
-the current `PrgEnv-{intel,gnu}` and `craype-{haswell,mic-knl}` environment
-modules.
+the currently loaded `PrgEnv-{intel,gnu,cray}`, `craype-{haswell,mic-knl}` and
+compiler (`intel`, `gcc`, or `cce`) environment modules.
 
-Example:  
-```
+### Example:  
+```bash
 cori$ module load upcxx
 
+cori$ module switch craype-haswell craype-mic-knl # both work
+
 cori$ upcxx --version
-UPC++ version 20190900L  / gex-2019.9.0
-Copyright (c) 2019, The Regents of the University of California,
+UPC++ version 2020.3.0
+Copyright (c) 2020, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
@@ -25,41 +50,53 @@ Copyright (C) 1985-2019 Intel Corporation.  All rights reserved.
 
 cori$ upcxx -O hello-world.cpp -o hello-world.x
 
-cori$ salloc -C haswell -q interactive --nodes 2
-salloc: Granted job allocation 25463201
+cori$ salloc -C knl -q interactive --nodes 2
+salloc: Granted job allocation 28703076
 salloc: Waiting for resource configuration
-salloc: Nodes nid000[98-99] are ready for job
+salloc: Nodes nid0[2350-2351] are ready for job
 
-nid00098$ upcxx-run -n 4 -N 2 ./hello-world.x
+nid02350$ upcxx-run -n 4 -N 2 ./hello-world.x
 Hello world from process 0 out of 4 processes
 Hello world from process 2 out of 4 processes
 Hello world from process 1 out of 4 processes
 Hello world from process 3 out of 4 processes
 ```
 
+### CMake
+
+A `UPCXX` CMake package is provided in the UPC\+\+ install on Cori, as
+described in [README.md](../README.md).  Thus with the `upcxx` environment
+module loaded, CMake should "just work" on Cori.  However, `/usr/bin/cmake` on
+Cori is fairly old and users may want to use a newer version via `module load
+cmake`.
+
 ## OLCF Summit
 
 Stable installs are available through environment modules, though not (yet) as
-well integrated as on Cori.  One must `module use ...` to add a non-default
-directory to the `MODULEPATH`, and the `module load ...` must be explicit about
-a version (`2019.9.0`) and compiler (`gcc-6.4.0` or `pgi-19.4`).  These issues
-will be automated-away in the future.
+well-integrated as on Cori.  One must `module use ...` to add a non-default
+directory to the `MODULEPATH` before the `upcxx` environment modules will be
+accessible.  A wrapper is used to transparently dispatch commands such as
+`upcxx` to an install appropriate to the currently loaded `pgi` or `gcc`
+environment module.
 
-Note the compiler must match the currently loaded compiler module, and that
-UPC++ does not yet work with the IBM XL compilers (the default compiler family
-on Summit).
+There are two distinct environment modules available for UPC\+\+: `upcxx` and
+`upcxx-cuda`.  The latter includes initial support for "CUDA Memory Kinds",
+which will be improved in a future release.
 
-Example:  
-```
+Please note that UPC++ does not yet work with the IBM XL compilers (the default
+compiler family on Summit).
+
+### Example:
+```bash
 summit$ module use /gpfs/alpine/world-shared/csc296/summit/modulefiles
 
-summit$ module load gcc
+summit$ module load gcc   # since default `xl` is not supported
 
-summit$ module load upcxx/2019.9.0/gcc-6.4.0
+summit$ module load upcxx-cuda
 
 summit$ upcxx -V
-UPC++ version 20190900L  / gex-2019.9.0
-Copyright (c) 2019, The Regents of the University of California,
+UPC++ version 2020.3.0
+Copyright (c) 2020, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
@@ -80,4 +117,177 @@ Hello world from process 0 out of 4 processes
 Hello world from process 2 out of 4 processes
 Hello world from process 3 out of 4 processes
 Hello world from process 1 out of 4 processes
+```
+
+### Using PGI compilers on Summit
+
+By default, the installation of PGI compilers on Summit uses the `libstdc++`
+from the (extremely old) `/usr/bin/g++`.   This has been seen to lead to
+errors compiling and linking modern C\+\+ code.  We strongly recommend only
+using PGI compilers with the additional `pgi-cxx14` environment module loaded:
+
+```bash
+summit$ module load pgi pgi-cxx14
+```
+
+### CMake
+
+A `UPCXX` CMake package is provided in the UPC\+\+ install on Summit, as
+described in [README.md](../README.md).  CMake is available on Summit via
+`module load cmake`.  With the `upcxx` and `cmake` environment modules both
+loaded, CMake will additionally require either `CXX=mpicxx` in the environment
+or `-DCMAKE_CXX_COMPILER=mpicxx` on the command line.
+
+
+### Job launch on Summit
+
+The `upcxx-run` utility provided with UPC\+\+ is a relatively simple wrapper
+around the `jsrun` job launcher on Summit.  Since the majority of the resource
+allocation/placement capabilities of `jsrun` have no equivalent in `upcxx-run`,
+and due to the complexity of a Summit compute node, we *strongly* recommended
+to use `jsrun` directly, for all but the simplest cases.
+
+For instructions on launch of UPC\+\+ applications using a system-provided
+"native" spawner, such as IBM's `jsrun` on Summit, see the section
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+in the UPC++ Programmer's Guide.
+
+To become familiar with use of `jsrun` on Summit, you should read the
+[Summit User Guide](https://docs.olcf.ornl.gov/systems/summit_user_guide.html).
+
+### Network ports on Summit
+
+Each Summit compute node has two POWER9 CPUs, each with its own I/O bus.  Each
+I/O bus has a connection to the single InfiniBand Host Channel Adapter (HCA).
+The HCA is connected to two "rails" (network ports).  This combination of two
+I/O buses and two network rails results in four distinct paths between memory
+and network.  The software stack exposes these paths as four (logical) HCAs
+named `mlx5_0` through `mlx5_3`.
+
+|  HCA   | I/O bus | rail |
+|--------|---------|------|
+| mlx5_0 |  CPU 0  |  A   |
+| mlx5_1 |  CPU 0  |  B   |
+| mlx5_2 |  CPU 1  |  A   |
+| mlx5_3 |  CPU 1  |  B   |
+
+Which HCAs are used in a UPC\+\+ application is determined at run time by the
+`GASNET_IBV_PORTS` environment variable.  Which ports are used can have a
+measurable impact on network performance, but unfortunately there is no "one
+size fits all" optimal setting.  For instance, the lowest latency is obtained
+by having each process use only the two HCAs on the I/O bus of the CPU where
+it is executing.  Meanwhile, obtaining the maximum bandwidth of a given network
+rail from a single CPU requires use of both I/O buses.
+
+By default, the `upcxx` and `upcxx-cuda` environment modules will set
+`GASNET_IBV_PORTS=mlx5_0+mlx5_1`.  This utilizes both network rails, using
+only the I/O bus of CPU0.  This penalizes transfers instantiated by CPU1, and
+cannot reach peak bandwidth due to using only a single I/O bus.  However, for
+latency-sensitive applications running on only CPU0, this is a good default.
+Additionally, this setting is believed to be free of a corner-case problem
+described at the end of this section.
+
+The following are some scenarios and their recommended settings, based on
+[slides](https://www.olcf.ornl.gov/wp-content/uploads/2018/12/summit_workshop_zimmer_network.pdf)
+which describe the analogous situation for MPI applications on Summit.
+However, the manner in which MPI and UPC\+\+ use multiple HCAs differs,
+which accounts for small differences in the recommendations made below.
+
++ Processes each bound to a single CPU -- latency-sensitive.  
+  To get the best latency from both CPU sockets requires different settings for
+  processes running on each, in order to use both network rails and the I/O bus
+  nearest to the CPU.
+
+    * CPU0: `GASNET_IBV_PORTS=mlx5_0+mlx5_1`
+    * CPU1: `GASNET_IBV_PORTS=mlx5_2+mlx5_3`
+
++ Processes each bound to a single CPU --  bandwidth-sensitive.  
+  How to get the full bandwidth from both CPU sockets depends on the
+  communication behaviors of the application.  If both CPUs are communicating
+  at the same time, then the latency-optimized settings immediately above are
+  typically sufficient to achieve peak *aggregate* bandwidth.  However, if a
+  single communicating CPU (at a given time) is to achieve the peak bandwidth
+  a different pair of process-specific settings is required (which comes at
+  the cost of slightly increased mean latency).
+
+    *  CPU0: `GASNET_IBV_PORTS=mlx5_0+mlx5_3`
+    *  CPU1: `GASNET_IBV_PORTS=mlx5_1+mlx5_2`
+
++ Processes each bound to a single CPU --  mixed or unknown behavior.  
+  In relative terms, the bandwidth penalty is greater when using only a single
+  I/O bus than is the latency penalty for use of the farther I/O bus.  For
+  this reason the bandwidth-optimizing settings (immediately above) are the
+  nearest thing to a "generic" application recommendation.
+
++ Processes unbound or individually spanning both CPUs.  
+  In this case the best average performance comes from using only half of the
+  available paths (and using all four incurs a measurable penalty).
+  This setting also provides a reasonable balance when one is unable to
+  establish per-CPU settings (see below).
+
+    * `GASNET_IBV_PORTS=mlx5_0+mlx5_3`
+
+#### Multi-process port selection
+
+The recommendations above include cases in which one should provide distinct
+environment variables to different processes.  In the future we hope this can
+be automated.  However, until that happens one can use a simple bash shell
+script such as the following:
+
+```bash
+#!/bin/bash
+socket=$(hwloc-calc -I Node $(hwloc-bind --get))
+case $socket in
+ 1) export GASNET_IBV_PORTS=mlx5_2+mlx5_3 ;;
+ *) export GASNET_IBV_PORTS=mlx5_0+mlx5_1 ;;
+esac
+exec "$@"
+```
+
+This example script implements the latency-optimizing settings (see below for
+an analogous bandwidth-optimizing version) with the additional behavior of
+assigning the CPU 0 setting to processes which span CPUs.  To demonstrate use
+of this example script, let us assume it has been saved as `wrapper.sh` in the
+current directory and made executable (as with `chmod +x wrapper.sh`).  You
+can then use it to prefix the executable (`./my_app` in the following) when
+running with `jsrun` (see also section "Job launch on Summit", above):
+
+```bash
+$ jsrun [jsrun options] ./wrapper.sh ./my_app [application args]
+```
+
+#### Correctness with multiple I/O buses
+
+As mentioned briefly above, the default was chosen in part to avoid a
+corner-case correctness problem.  The latency-optimizing settings are believed
+to be highly resistant (but not entirely immune) to this problem.  However,
+the other settings described above (ones involving `mlx5_0+mlx5_3` or
+`mlx5_1+mlx5_2`) use both I/O buses in a single process, which can lead to
+data corruption in some cases.
+
+The issue is that, by default, the use of multiple I/O buses may permit an
+`rput` which has signaled operation completion to be overtaken by a subsequent
+`rput`, `rget` or `rpc`.  When an `rput` is overtaken by another `rput` to the
+same location, the earlier value may be stored rather than the latter.  When
+an `rget` overtakes an `rput` targeting the same location, it may fail to
+observe the value stored by the `rput`.  When an `rpc` overtakes an `rput`,
+CPU accesses to the location targeted by the `rput` is subject to both of the
+preceding problems.
+
+If you suspect your application is seeing such data corruption (or just want to
+be certain that it *cannot*), we recommend setting `GASNET_USE_FENCED_PUTS=1`
+in your environment at run time.  This introduces a penalty in both latency and
+bandwidth, but the bandwidth penalty is tiny when compared to the increase due
+to using both I/O buses.  With this in mind, the following is the example
+wrapper script for bandwidth-optimized runs.
+
+```bash
+#!/bin/bash
+socket=$(hwloc-calc -I Node $(hwloc-bind --get))
+case $socket in
+ 1) export GASNET_IBV_PORTS=mlx5_1+mlx5_2 ;;
+ *) export GASNET_IBV_PORTS=mlx5_0+mlx5_3 ;;
+esac
+export GASNET_USE_FENCED_PUTS=1
+exec "$@"
 ```
