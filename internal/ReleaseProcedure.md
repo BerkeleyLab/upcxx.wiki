@@ -9,7 +9,7 @@
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog 
 1. Update configure default URL to point at EX release tarball. This should look like: 
-     `https://gasnet.lbl.gov/EX/GASNet-YYYY.MM.PP.tar.gz`    
+     `https://gasnet.lbl.gov/EX/GASNet-YYYY.M.P.tar.gz`    
    Note the https and host
 1. Commit final guide PDF to docs/guide.pdf
     1. validate tech report number and version number on the cover and PDF metadata are correct
