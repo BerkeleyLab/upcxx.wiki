@@ -2,21 +2,24 @@
 
 ### NEWS:
 
-**February 1, 2020**: A new [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
+**March 12, 2020**: A new UPC++ 2020.3.0 release is now available!
 
-**September 14, 2019**: A new UPC++ 2019.9.0 release is now available!
+**February 1, 2020**: A new [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
 
 ### Current Downloads:
 
-* [**UPC++ Implementation 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.9.0.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * Includes all of the documentation
      * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
-* [**UPC++ Programmer's Guide, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.9.0.pdf) (PDF)
+* [**UPC++ Programmer's Guide, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
      * Also available online as a [single HTML page](https://upcxx.lbl.gov/docs/html/guide.html)
-* [**UPC++ Specification, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2019.9.0.pdf) (PDF)
+* [**UPC++ Specification, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
+* [**UPC++ Extras**](https://bitbucket.org/berkeleylab/upcxx-extras) (Repo)
+     * Optional extensions, including a new `dist_array` class template for scalable distributed arrays
+     * Extended example codes and tutorial materials
 
 ### [Training Materials](../wiki/Training)
 
@@ -54,7 +57,7 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 
 * **Distributed objects**. UPC++ enables construction of a scalable distributed object from any C++ object type, with one instance on each rank of a team. RPC can be used to access remote instances.
 
-* **View-based Serialization**. UPC++ introduces a mechanism for efficiently passing large and/or complicated data arguments to RPCs.
+* **Serialization**. UPC++ introduces several complementary mechanisms for efficiently passing large and/or complicated data arguments to RPCs.
 
 * **Non-contiguous RMA**. UPC++ provides functions for non-contiguous data transfers directly on shared memory, for example to efficiently copy or transpose sections of N-dimension dense arrays.
 
@@ -82,6 +85,7 @@ Other related software:
 
 ### Previous Releases:
 
+* **2019.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2019.9.0.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/5zFcxJiWSZM/qfBNBuwOAgAJ)
 * **2019.3.2**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft10.pdf) [[Announcement 1]](https://groups.google.com/d/msg/upcxx/rcCQm3rzZwQ/YB56LDtaAwAJ) [[Announcement 2]](https://groups.google.com/d/msg/upcxx/_pUovlSUZlI/_9sodSSeAwAJ)
 * **2018.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2018.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft8.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/se7-WbUZR-s/gO3iF933GwAJ)
 * **2018.3.2**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.3.2.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2018.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft6.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/vsFEH88o5TI/2yElfQSeBAAJ)

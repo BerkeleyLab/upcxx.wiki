@@ -7,15 +7,15 @@ In *[33rd IEEE International Parallel & Distributed Processing Symposium](https:
 https://doi.org/10.25344/S4V88H  
 [Talk slides](pubs/ipdps19-upcxx-slides.pdf)
 
-* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
-"[**UPC++ v1.0 Specification, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2019.9.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍237). 14 Sep 2019. 149 pages.      
-https://doi.org/10.25344/S4ZW2C
+* John Bachan, Dan Bonachea, Amir Kamil.  
+"[**UPC++ v1.0 Specification, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍268). 12 Mar 2020. 167 pages.      
+https://doi.org/10.25344/S4T01S
 
-* Bachan J, Baden S, Bonachea D, Hargrove P, Hofmeyr S, Jacquelin M, Kamil A, van Straalen B.  
-"[**UPC++ Programmer's Guide, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.9.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍236). 14 Sep 2019. 37 pages.      
-https://doi.org/10.25344/S4V30R
+* John Bachan, Scott B. Baden, Dan Bonachea, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen.    
+"[**UPC++ Programmer's Guide, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍269). 12 Mar 2020. 45 pages.      
+https://doi.org/10.25344/S4P88Z
 
 * John Bachan, Dan Bonachea, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
 "[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)".  

@@ -12,11 +12,11 @@
 
 * Self-paced Programmer's Guide:
 
-    - [**UPC++ Programmer's Guide, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.9.0.pdf)
+    - [**UPC++ Programmer's Guide, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf)
 
 * Formal Library Specification:
 
-    - [**UPC++ v1.0 Specification, Revision 2019.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2019.9.0.pdf)
+    - [**UPC++ v1.0 Specification, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf)
 
 For citation info and other publications, please see [**Publications**](Publications)
 
