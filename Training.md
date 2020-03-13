@@ -2,12 +2,7 @@
 
 ## Training Documents
 
-* Introductory Paper:
-
-    - [**UPC++: A High-Performance Communication Framework for Asynchronous Computation**](pubs/ipdps19-upcxx.pdf)
-        * [**Talk slides**](pubs/ipdps19-upcxx-slides.pdf)
-
-* ECP Annual Meeting tutorial, Feb 2020:
+* ECP Annual Meeting Tutorial, Feb 2020:
     - [**Tutorial slides**](pubs/AHM20-UPCXX-tutorial-slides.pdf)
 
 * Self-paced Programmer's Guide:
@@ -17,6 +12,22 @@
 * Formal Library Specification:
 
     - [**UPC++ v1.0 Specification, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf)
+
+* Other Useful Documentation:
+
+    - [**Basic compile and command-line instructions (README)**](README.md)
+    - [**Using UPC++ on NERSC cori and OLCF summit**](docs/site-docs)
+    - [**Debugging UPC++ programs**](docs/debugging.md)
+    - [**Mixing UPC++ with MPI**](docs/mpi-hybrid.md)
+    - [**Mixing UPC++ with UPC**](docs/upc-hybrid.md)
+    - [**Using UPC++ with oversubscribed cores**](docs/oversubscription.md)
+    - [**Software change history (ChangeLog)**](ChangeLog.md)
+    - [**Implementation-defined behavior**](docs/implementation-defined.md)
+
+* Introductory Research Paper:
+
+    - [**UPC++: A High-Performance Communication Framework for Asynchronous Computation**](pubs/ipdps19-upcxx.pdf)
+        * [**Talk slides**](pubs/ipdps19-upcxx-slides.pdf)
 
 For citation info and other publications, please see [**Publications**](Publications)
 
