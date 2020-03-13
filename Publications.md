@@ -14,7 +14,7 @@ https://doi.org/10.25344/S4T01S
 
 * John Bachan, Scott B. Baden, Dan Bonachea, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen.    
 "[**UPC++ Programmer's Guide, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍269). 12 Mar 2020. 45 pages.      
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍269). 12 Mar 2020. 46 pages.      
 https://doi.org/10.25344/S4P88Z
 
 * John Bachan, Dan Bonachea, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
