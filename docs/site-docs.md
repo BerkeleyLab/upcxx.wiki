@@ -25,6 +25,7 @@ and is not a guide to configuring or installing UPC\+\+.
 
 + [NERSC Cori](#markdown-header-nersc-cori-haswell-and-knl-nodes)
 + [OLCF Summit](#markdown-header-olcf-summit)
++ [ALCF Theta](#markdown-header-alcf-theta)
 
 ## NERSC Cori (Haswell and KNL nodes)
 
@@ -291,3 +292,53 @@ esac
 export GASNET_USE_FENCED_PUTS=1
 exec "$@"
 ```
+
+## ALCF Theta
+
+Stable installs are available through environment modules, though not (yet) as
+well-integrated as on Cori.  One must `module use ...` to add a non-default
+directory to the `MODULEPATH` before the `upcxx` environment modules will be
+accessible.  A wrapper is used to transparently dispatch commands such as
+`upcxx` to an install appropriate  to the currently loaded
+`PrgEnv-{intel,gnu,cray}` and compiler (`intel`, `gcc`, or `cce`) environment
+modules.
+
+### Example:  
+```bash
+theta$ module use /projects/CSC250STPM17/modulefiles
+
+theta$ module load upcxx
+
+theta$ upcxx --version
+UPC++ version 2020.3.0  / gex-2020.3.0
+Copyright (c) 2020, The Regents of the University of California,
+through Lawrence Berkeley National Laboratory.
+https://upcxx.lbl.gov
+
+icpc (ICC) 19.0.5.281 20190815
+Copyright (C) 1985-2019 Intel Corporation.  All rights reserved.
+
+theta$ upcxx -O hello-world.cpp -o hello-world.x
+
+theta$ qsub -q debug-cache-quad -t 10 -n 2 -A CSC250STPM17 -I
+Connecting to thetamom3 for interactive qsub...
+Job routed to queue "debug-cache-quad".
+Memory mode set to cache quad for queue debug-cache-quad
+Wait for job 418194 to start...
+Opening interactive session to 3833,3836
+thetamom3$ # Note that modules have reset to defaults
+thetamom3$ module use /projects/CSC250STPM17/modulefiles
+thetamom3$ module load upcxx
+thetamom3$ upcxx-run -n 4 -N 2 ./a.out
+Hello from 0 of 4
+Hello from 1 of 4
+Hello from 3 of 4
+Hello from 2 of 4
+```
+### CMake
+
+A `UPCXX` CMake package is provided in the UPC\+\+ install on Theta, as
+described in [README.md](../README.md).  While `/usr/bin/cmake` is too old,
+sufficiently new CMake versions are available on Theta via `module load cmake`.
+With the `upcxx` and `cmake` environment modules both loaded, CMake should
+"just work" on Theta.
