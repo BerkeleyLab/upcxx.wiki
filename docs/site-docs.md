@@ -40,7 +40,7 @@ cori$ module load upcxx
 cori$ module switch craype-haswell craype-mic-knl # both work
 
 cori$ upcxx --version
-UPC++ version 2020.3.0
+UPC++ version 2020.3.0  / gex-2020.3.0
 Copyright (c) 2020, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
@@ -95,7 +95,7 @@ summit$ module load gcc   # since default `xl` is not supported
 summit$ module load upcxx-cuda
 
 summit$ upcxx -V
-UPC++ version 2020.3.0
+UPC++ version 2020.3.0  / gex-2020.3.0
 Copyright (c) 2020, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
