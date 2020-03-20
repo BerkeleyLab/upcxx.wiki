@@ -34,7 +34,14 @@ to transparently dispatch commands such as `upcxx` to an install appropriate to
 the currently loaded `PrgEnv-{intel,gnu,cray}`, `craype-{haswell,mic-knl}` and
 compiler (`intel`, `gcc`, or `cce`) environment modules.
 
-### Example:  
+### Batch jobs
+
+By default, batch jobs on Cori inherit both `$PATH` and the `$MODULEPATH` from
+the environment at the time the job is submitted/requested using `sbatch` or
+`salloc`.  So, no additional steps are needed to use `upcxx-run` if a `upcxx`
+environment module was loaded when `sbatch` or `salloc` ran.
+
+### Interactive example:  
 ```bash
 cori$ module load upcxx
 
@@ -73,12 +80,9 @@ cmake`.
 
 ## OLCF Summit
 
-Stable installs are available through environment modules, though not (yet) as
-well-integrated as on Cori.  One must `module use ...` to add a non-default
-directory to the `MODULEPATH` before the `upcxx` environment modules will be
-accessible.  A wrapper is used to transparently dispatch commands such as
-`upcxx` to an install appropriate to the currently loaded `pgi` or `gcc`
-environment module.
+Stable installs are available through environment modules.  A wrapper is used
+to transparently dispatch commands such as `upcxx` to an install appropriate
+to the currently loaded `pgi` or `gcc` environment module.
 
 There are two distinct environment modules available for UPC\+\+: `upcxx` and
 `upcxx-cuda`.  The latter includes initial support for "CUDA Memory Kinds",
@@ -87,10 +91,33 @@ which will be improved in a future release.
 Please note that UPC++ does not yet work with the IBM XL compilers (the default
 compiler family on Summit).
 
-### Example:
-```bash
-summit$ module use /gpfs/alpine/world-shared/csc296/summit/modulefiles
+### Setting MODULEPATH
 
+Because the UPC\+\+ installation is not yet as well-integrated as on Cori,
+one must `module use ...` to add a non-default directory to the `MODULEPATH`
+before the UPC\+\+ environment modules will be accessible.  We recommend
+inclusion of the required command in ones `$HOME/.modulerc` to make it
+persistent.  This file must begin with a `#%Module` line to be accepted by
+the `module` command.
+
+A complete `.modulerc` suitable for Summit:
+```
+#%Module
+module use /gpfs/alpine/world-shared/csc296/summit/modulefiles
+```
+
+If not using `.modulerc`, the `module use ...` command will be required once
+per login shell in which you need a `upcxx` environment module.
+
+### Batch jobs
+
+By default, batch jobs on Summit inherit both `$PATH` and the `$MODULEPATH`
+from the environment at the time the job is submitted using `bsub`.  So, no
+additional steps are needed in batch jobs using `upcxx-run` if a `upcxx` or
+`upcxx-cuda` environment module was loaded when the job was submitted.
+
+### Interactive example (assuming use of .modulerc):
+```bash
 summit$ module load gcc   # since default `xl` is not supported
 
 summit$ module load upcxx-cuda
@@ -295,18 +322,38 @@ exec "$@"
 
 ## ALCF Theta
 
-Stable installs are available through environment modules, though not (yet) as
-well-integrated as on Cori.  One must `module use ...` to add a non-default
-directory to the `MODULEPATH` before the `upcxx` environment modules will be
-accessible.  A wrapper is used to transparently dispatch commands such as
-`upcxx` to an install appropriate  to the currently loaded
-`PrgEnv-{intel,gnu,cray}` and compiler (`intel`, `gcc`, or `cce`) environment
-modules.
+Stable installs are available through environment modules.  A wrapper is used
+to transparently dispatch commands such as `upcxx` to an install appropriate
+to the currently loaded `PrgEnv-{intel,gnu,cray}` and compiler (`intel`,
+`gcc`, or `cce`) environment modules.
 
-### Example:  
+### Setting MODULEPATH
+
+Because the UPC\+\+ installation is not yet as well-integrated as on Cori,
+one must `module use ...` to add a non-default directory to the `MODULEPATH`
+before the UPC\+\+ environment modules will be accessible.  We recommend
+inclusion of the required command in ones `$HOME/.modulerc` to make it
+persistent.  This file must begin with a `#%Module` line to be accepted by
+the `module` command.
+
+A complete `.modulerc` suitable for Theta:
+```
+#%Module
+module use /projects/CSC250STPM17/modulefiles
+```
+
+If not using `.modulerc`, the `module use ...` command will be required once
+per login shell in which you need a `upcxx` environment module.
+
+### Batch jobs 
+
+COBALT jobs (both batch and interactive) do *not* inherit the necessary
+settings from the submit-time environment, meaning both the `module use ...`
+and `module load upcxx` may be required in batch jobs which use `upcxx-run`.
+This is shown in the example below.
+
+### Interactive example (assuming use of .modulerc):
 ```bash
-theta$ module use /projects/CSC250STPM17/modulefiles
-
 theta$ module load upcxx
 
 theta$ upcxx --version
@@ -327,7 +374,6 @@ Memory mode set to cache quad for queue debug-cache-quad
 Wait for job 418194 to start...
 Opening interactive session to 3833,3836
 thetamom3$ # Note that modules have reset to defaults
-thetamom3$ module use /projects/CSC250STPM17/modulefiles
 thetamom3$ module load upcxx
 thetamom3$ upcxx-run -n 4 -N 2 ./a.out
 Hello from 0 of 4
