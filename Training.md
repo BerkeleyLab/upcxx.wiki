@@ -16,7 +16,7 @@
 * Other Useful Documentation:
 
     - [**Basic compile and command-line instructions (README)**](README.md)
-    - [**Using UPC++ on NERSC cori and OLCF summit**](docs/site-docs)
+    - [**Using UPC++ on NERSC cori, OLCF summit, and ALCF Theta**](docs/site-docs)
     - [**Debugging UPC++ programs**](docs/debugging.md)
     - [**Mixing UPC++ with MPI**](docs/mpi-hybrid.md)
     - [**Mixing UPC++ with UPC**](docs/upc-hybrid.md)
