@@ -93,21 +93,15 @@ compiler family on Summit).
 
 ### Setting MODULEPATH
 
-Because the UPC\+\+ installation is not yet as well-integrated as on Cori,
-one must `module use ...` to add a non-default directory to the `MODULEPATH`
-before the UPC\+\+ environment modules will be accessible.  We recommend
-inclusion of the required command in ones `$HOME/.modulerc` to make it
-persistent.  This file must begin with a `#%Module` line to be accepted by
-the `module` command.
+Because the UPC\+\+ installation is not yet as well-integrated as on Cori, one
+must run `module use /gpfs/alpine/world-shared/csc296/summit/modulefiles` to
+add a non-default directory to the `MODULEPATH` before the UPC\+\+ environment
+modules will be accessible.  We recommend inclusion of this command in ones
+shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
 
-A complete `.modulerc` suitable for Summit:
-```
-#%Module
-module use /gpfs/alpine/world-shared/csc296/summit/modulefiles
-```
-
-If not using `.modulerc`, the `module use ...` command will be required once
-per login shell in which you need a `upcxx` environment module.
+If not adding the command to ones shell startup files, the `module use ...`
+command will be required once per login shell in which you need a `upcxx`
+environment module.
 
 ### Batch jobs
 
@@ -116,7 +110,7 @@ from the environment at the time the job is submitted using `bsub`.  So, no
 additional steps are needed in batch jobs using `upcxx-run` if a `upcxx` or
 `upcxx-cuda` environment module was loaded when the job was submitted.
 
-### Interactive example (assuming use of .modulerc):
+### Interactive example (assuming module use in shell startup files)
 ```bash
 summit$ module load gcc   # since default `xl` is not supported
 
