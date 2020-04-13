@@ -92,7 +92,7 @@ Post-release management goop
     1. Click the :arrow_down_small: to the right of the message date (says "More message actions" when you roll over)
     1. Select ":link: Link"
     1. Copy to your clipboard (Ctrl-C or command-C, as appropriate) 
-    1. Ask Paul to generate a bit.ly/upcxx-YYYY_M_P short URL from this long hairy URL
+    1. Ask Paul to generate a `bit.ly/upcxx-YYYY_M_P` short URL from this long hairy URL
 1. Attach PDF (not .pptx) of Milestone Highlight Slide as an attachment to [Milestone Reports](https://confluence.exascaleproject.org/display/STPM17/Milestone+Reports) page in Confluence
 1. Update/add section to [Milestone Reports](https://confluence.exascaleproject.org/display/STPM17/Milestone+Reports) page with links to
     1. JIRA entry in the heading
