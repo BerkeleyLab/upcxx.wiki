@@ -52,7 +52,7 @@ done
 MDFILES=`for file in $FILES ; do find $file -name '*.md' -print ; done`
 for file in $MDFILES ; do 
   echo " Processing $file "
-  $PERL -i.bak -pe 's@\]\((?:\.\./)?((test|example)/.*)\)@]('"$BASE"'/\1)@g' $file \
+  $PERL -i.bak -pe 's@\]\((?:\.\./)?((test|example|bench|utils|src|bld)/.*)\)@]('"$BASE"'/\1)@g' $file \
     || fatal_error "Processing failure"
   rm -f $file.bak
 done

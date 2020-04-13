@@ -194,7 +194,7 @@ headers missing from an install, then it is appropriate to update
 Adding a configure probe only requires writing a bash script taking a set of
 pre-defined environment variables as input, and generating content on `stdout`
 to be included in the generated `upcxx_config.hpp` files.  More details are
-provided in [utils/config/README.md](../utils/config/README.md).
+provided in [utils/config/README.md](https://bitbucket.org/berkeleylab/upcxx/src/master/utils/config/README.md).
 
 #### To add tests to `make check` and `make tests`
 
