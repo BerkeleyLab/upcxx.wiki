@@ -1,5 +1,7 @@
 # [UPC++ v1.0](Home) Training Materials
 
+**UPCOMING EVENT: May 27, 2020**: A free webinar introducing UPC++, sponsored by ALCF and ECP. [Register now!](https://alcf-ecp-upcwebinar.eventbrite.com/)
+
 ## Training Documents
 
 * ECP Annual Meeting Tutorial, Feb 2020:
