@@ -74,7 +74,7 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
 Notable applications using UPC++:
 
-* [HipMer](https://sourceforge.net/projects/hipmer): An Extreme-Scale De Novo Genome Assembler
+* [HipMer](https://sourceforge.net/projects/hipmer): An Extreme-Scale De Novo Genome Assembler, developed by the ECP [ExaBiome Project](https://sites.google.com/lbl.gov/exabiome/)
 * [symPACK](https://github.com/symPACK/symPACK/wiki): A sparse symmetric matrix direct linear solver
 * [SWE-UPC++](https://mediatum.ub.tum.de/doc/1520197/1520197.pdf): Shallow Water Equations for tsunami simulation, using the [UPC++ Actor Library](https://bitbucket.org/apoeppl/actor-upcxx/src/master/)
 
