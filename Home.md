@@ -33,7 +33,7 @@
 
 ### Overview
 
-UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC).
+UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC). 
 
 ### Design Philosophy
 
@@ -84,6 +84,10 @@ Other related software:
 * [Berkeley UPC](https://upc.lbl.gov): Now supports hybrid UPC/UPC++ applications!
 * [GASNet-EX](https://gasnet.lbl.gov): The portable, high-performance communication runtime used by UPC++
 * [MRG8](https://github.com/kenmiura/mrg8): An efficient, high-period PRNG with skip-ahead, designed for exascale HPC
+
+### Acknowledgments:
+
+UPC++ is developed and maintained by the [Pagoda Project](https://crd.lbl.gov/pagoda) at Lawrence Berkeley National Laboratory (LBNL), and is funded primarily by the [Exascale Computing Project](https://www.exascaleproject.org/research-group/programming-models-runtimes/) (17-SC-20-SC), a collaborative effort of the U.S. Department of Energy Office of Science and the National Nuclear Security Administration.
 
 ### Previous Releases:
 
