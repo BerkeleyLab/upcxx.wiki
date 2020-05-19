@@ -21,11 +21,15 @@ centers, and assumes general familiarity with the use of the systems.
 This document is intended to describe *use* of existing UPC\+\+ installations
 and is not a guide to configuring or installing UPC\+\+.
 
+------------------------------
+
 ## Table of contents
 
 + [NERSC Cori](#markdown-header-nersc-cori-haswell-and-knl-nodes)
 + [OLCF Summit](#markdown-header-olcf-summit)
 + [ALCF Theta](#markdown-header-alcf-theta)
+
+------------------------------
 
 ## NERSC Cori (Haswell and KNL nodes)
 
@@ -77,6 +81,8 @@ described in [README.md](../README.md).  Thus with the `upcxx` environment
 module loaded, CMake should "just work" on Cori.  However, `/usr/bin/cmake` on
 Cori is fairly old and users may want to use a newer version via `module load
 cmake`.
+
+------------------------------
 
 ## OLCF Summit
 
@@ -313,6 +319,8 @@ esac
 export GASNET_USE_FENCED_PUTS=1
 exec "$@"
 ```
+
+------------------------------
 
 ## ALCF Theta
 
