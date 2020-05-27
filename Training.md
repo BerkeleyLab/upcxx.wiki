@@ -4,8 +4,8 @@
 
 ## Training Documents
 
-* ECP Annual Meeting Tutorial, Feb 2020:
-    - [**Tutorial slides**](pubs/AHM20-UPCXX-tutorial-slides.pdf)
+* ALCF/ECP UPC++ Webinar, May 2020:
+    - [**Tutorial slides**](pubs/ALCF20-UPCXX-tutorial-slides.pdf)
 
 * Self-paced Programmer's Guide:
 
