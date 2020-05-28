@@ -2,8 +2,6 @@
 
 ### NEWS:
 
-**UPCOMING EVENT: May 27, 2020**: A free webinar introducing UPC++, sponsored by ALCF and ECP. [Register now!](https://alcf-ecp-upcwebinar.eventbrite.com/)
-
 **March 12, 2020**: A new UPC++ 2020.3.0 release is now available!
 
 **February 1, 2020**: A new [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
