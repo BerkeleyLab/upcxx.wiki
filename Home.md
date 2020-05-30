@@ -2,6 +2,10 @@
 
 ### NEWS:
 
+**June 1st, 2020**: Berkeley Lab is hiring!     
+The Computer Languages and System Software Group (CLaSS) in the Computing Research Division (CRD) at Lawrence Berkeley National Laboratory (LBNL) is recruiting for a Group Lead.    
+More info: http://m.rfer.us/LBL7ND2mW
+
 **March 12, 2020**: A new UPC++ 2020.3.0 release is now available!
 
 **February 1, 2020**: A new [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
