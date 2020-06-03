@@ -1,6 +1,6 @@
 * [UPCXX nightly test results](https://upc-bugs.lbl.gov/upc_tests/index.php?date=newest&opt_dbg=both&branch=ALL&failtype_inc=Exclude&keyword_cnt=5&keyword%5B%5D=upcxx)
 
-1. Update UPCXX_VERSION and UPCXX_SPEC_VERSION definitions in src/upcxx.hpp 
+1. Update UPCXX_VERSION and UPCXX_SPEC_VERSION definitions in src/version.hpp 
     1. should be of the form: `YYYYMMPP` 
     1. Y and M represent numeric year and month of the release
     1. PP = patch number, starting at 0 for a "normal" (ie not hotfix) release
@@ -50,12 +50,12 @@
     1. Extract the packaged git hash:    
     `gzip -cd upcxx-2017.9.0.tar.gz | git get-tar-commit-id`
     1. Validate the git hash matches the tip of master holding the release tag.
-    1. Unpack the tarball and inspect the contents of README.md and src/upcxx.hpp for correct versioning.
+    1. Unpack the tarball and inspect the contents of README.md and src/version.hpp for correct versioning.
 1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Advance patch number in upcxx-prog-guide/Makefile   
-1. Advance patch version number on develop branch in src/upcxx.hpp  
+1. Advance patch version number on develop branch in src/version.hpp  
 1. Change configure URL back to `https://gasnet-bugs.lbl.gov/nightly/unlisted/GASNet-stable.tar.gz` on develop 
-1. Tag the develop branch to match the new content of src/upcxx.hpp  
+1. Tag the develop branch to match the new content of src/version.hpp  
     `git tag -a -m 'tagging YYYY.M.P for development' upcxx-YYYY.M.P develop`  
 1. Push the previous several steps (substituting the correct version).  
     `git push origin develop upcxx-YYYY.M.P`
