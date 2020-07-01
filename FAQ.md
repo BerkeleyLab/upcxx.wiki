@@ -99,4 +99,14 @@ Then to launch just use the upcxx-run script. Let me know if you run into proble
 
 13A. It is a requirement that `upcxx::progress()` be called for futures to flip to their ready state. No amount of chrono sleeping will flip a future *even if the transfer has actually completed*.
  
+14Q. How to I bind processes to cores and ensure the binding is correct to maximize NUMA hardware resources?
 
+14A. The best means of core-binding is system-specific. Parallel job spawners such as SLURM `srun` and IBM `jsrun` have options to control core binding as part of parallel process launch, and on systems with those spawners that's usually the best place to start. This might mean a trial run with `upcxx-run -show` to get the necessary "starting point" for envvars and spawner command, before manually adding some core-binding options. Failing those, tools like hwloc's `hwloc-bind` can be invoked as a wrapper around your application to achieve specific binding, although it might require some scripting trickery to bind different ranks to distinct resources.
+
+Either way on a system with the `hwloc` package installed, you can programmatically verify cores were bound as expected using code like the following, which prints the current core binding to stdout:
+```
+#!C++
+  std::string s("echo ");
+  s += std::to_string(upcxx::rank_me()) + ": `hwloc-bind --get`";
+  system(s.c_str());
+```
