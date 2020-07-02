@@ -93,6 +93,10 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 # UPC++ v1.0 Application Partners: Publications and Presentations #
 
+* S. Hofmeyr, R. Egan, E. Georganas, A. Copeland, R. Riley, A. Clum, E. Eloe-Fadrosh, S. Roux, E. Goltsman, A. Buluç, D. Rokhsar, L. Oliker and K. Yelick     
+"[**Terabase-scale metagenome coassembly with MetaHipMer**](https://www.nature.com/articles/s41598-020-67416-5.pdf)". Scientific Reports 10, 10689 (2020).
+https://doi.org/10.1038/s41598-020-67416-5
+
 * A. Pöppl, M. Bader and S. Baden    
 "[**A UPC++ Actor Library and Its Evaluation on a Shallow Water Proxy Application**](pubs/poppl-upcxx-actor-paw19.pdf)",  
 In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
