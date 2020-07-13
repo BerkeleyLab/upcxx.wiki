@@ -78,6 +78,7 @@ Notable applications using UPC++:
 
 * [HipMer](https://sourceforge.net/projects/hipmer): An Extreme-Scale De Novo Genome Assembler, developed by the ECP [ExaBiome Project](https://sites.google.com/lbl.gov/exabiome/)
 * [symPACK](https://github.com/symPACK/symPACK/wiki): A sparse symmetric matrix direct linear solver
+* [mel-upx](https://github.com/Exa-Graph/mel-upx): Implements half-approximate graph matching, developed by the ECP [ExaGraph Co-Design Center](https://sites.google.com/lbl.gov/exagraph/)
 * [SWE-UPC++](https://mediatum.ub.tum.de/doc/1520197/1520197.pdf): Shallow Water Equations for tsunami simulation, using the [UPC++ Actor Library](https://bitbucket.org/apoeppl/actor-upcxx/src/master/)
 
 Other related software:
