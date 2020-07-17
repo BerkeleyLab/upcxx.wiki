@@ -75,6 +75,7 @@
 1. Run the script `wiki/internal/import-release.sh` to import the documentation from the release, overwriting the corresponding files in the working copy.
     Be sure to audit the changes before committing to look for information loss.
 1. Push your wiki changes and audit everything on the live page, especially checking for broken links.
+    1. Ask Dan to run deadlinkchecker scan on the updated site
 1. Add md5sum of each download (code, guide, spec) to announcement
 1. Send the announcement
     To: upcxx@googlegroups.com, upcxx-announce@lbl.gov

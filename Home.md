@@ -2,17 +2,17 @@
 
 ### NEWS:
 
-**June 1st, 2020**: Berkeley Lab is hiring!     
+**Berkeley Lab is hiring!**     
 The Computer Languages and System Software Group (CLaSS) in the Computing Research Division (CRD) at Lawrence Berkeley National Laboratory (LBNL) is recruiting for a Group Lead.    
 More info: https://upcxx.lbl.gov/class-lead
 
-**March 12, 2020**: A new UPC++ 2020.3.0 release is now available!
+**July 17, 2020**: A new UPC++ 2020.3.2 release is now available!
 
 **February 1, 2020**: A new [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
 
 ### Current Downloads:
 
-* [**UPC++ Implementation 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.0.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2020.3.2**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.2.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * Includes all of the documentation
      * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
@@ -95,6 +95,7 @@ UPC++ is developed and maintained by the [Pagoda Project](https://crd.lbl.gov/pa
 
 ### Previous Releases:
 
+* **2020.3.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf) [[Announcement]](https://groups.google.com/a/lbl.gov/g/upcxx-announce/c/FcFYDUK0jeU/m/I4IKbtv7AAAJ)
 * **2019.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2019.9.0.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/5zFcxJiWSZM/qfBNBuwOAgAJ)
 * **2019.3.2**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft10.pdf) [[Announcement 1]](https://groups.google.com/d/msg/upcxx/rcCQm3rzZwQ/YB56LDtaAwAJ) [[Announcement 2]](https://groups.google.com/d/msg/upcxx/_pUovlSUZlI/_9sodSSeAwAJ)
 * **2018.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2018.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft8.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/se7-WbUZR-s/gO3iF933GwAJ)
