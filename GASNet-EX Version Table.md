@@ -2,16 +2,16 @@ The following table documents the version of GASNet-EX that is default-embedded 
 
 | Runtime version | GASNet-EX version |
 |--------|---------|
-| [UPCR 2020.4.0](https://upc.lbl.gov/download/release/berkeley_upc-2020.4.0.tar.gz) | 2020.3.0 |
+| [UPCR 2020.4.0](https://bitbucket.org/berkeleylab/upc-runtime/downloads/berkeley_upc-2020.4.0.tar.gz) | 2020.3.0 |
 | [UPC++ 2020.3.2](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.0.tar.gz) | 2020.3.0 |
 | [UPC++ 2020.3.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.0.tar.gz) | 2020.3.0 |
 | UPC++ 2019.9.4 | 2019.9.0 |
 | [UPC++ 2019.9.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.9.0.tar.gz) | 2019.9.0 |
-| [UPCR 2019.4.4](https://upc.lbl.gov/download/release/berkeley_upc-2019.4.4.tar.gz) | 2019.9.0 |
+| [UPCR 2019.4.4](https://bitbucket.org/berkeleylab/upc-runtime/downloads/berkeley_upc-2019.4.4.tar.gz) | 2019.9.0 |
 | [UPC++ 2019.3.2](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2-offline.tar.gz) | 2019.3.2 |
-| [UPCR 2019.4.2](https://upc.lbl.gov/download/release/berkeley_upc-2019.4.2.tar.gz) | 2019.3.2 |
+| [UPCR 2019.4.2](https://bitbucket.org/berkeleylab/upc-runtime/downloads/berkeley_upc-2019.4.2.tar.gz) | 2019.3.2 |
 | [UPC++ 2019.3.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.0-offline.tar.gz) | 2019.3.0 |
-| [UPCR 2019.4.0](https://upc.lbl.gov/download/release/berkeley_upc-2019.4.0.tar.gz) | 2019.3.0 |
+| [UPCR 2019.4.0](https://bitbucket.org/berkeleylab/upc-runtime/downloads/berkeley_upc-2019.4.0.tar.gz) | 2019.3.0 |
 | [UPC++ 2018.9.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.9.0-offline.tar.gz) | 2018.9.0 |
 | [UPC++ 2018.3.2](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.3.2.tar.gz) | 2018.3.0 |
 | [UPC++ 2018.1.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2018.1.0.tar.gz) | 2017.12.0 |
