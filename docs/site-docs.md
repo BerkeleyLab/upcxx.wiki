@@ -38,6 +38,10 @@ to transparently dispatch commands such as `upcxx` to an install appropriate to
 the currently loaded `PrgEnv-{intel,gnu,cray}`, `craype-{haswell,mic-knl}` and
 compiler (`intel`, `gcc`, or `cce`) environment modules.
 
+On Cori, the UPC\+\+ environment modules select a default network of `aries`.
+You can optionally specify this explicitly on the compile line with
+`upcxx -network=aries ...`.
+
 ### Batch jobs
 
 By default, batch jobs on Cori inherit both `$PATH` and the `$MODULEPATH` from
@@ -107,6 +111,10 @@ to the currently loaded `pgi` or `gcc` environment module.
 There are two distinct environment modules available for UPC\+\+: `upcxx` and
 `upcxx-cuda`.  The latter includes initial support for "CUDA Memory Kinds",
 which will be improved in a future release.
+
+On Summit, the UPC\+\+ environment modules select a default network of `ibv`.
+You can optionally specify this explicitly on the compile line with
+`upcxx -network=ibv ...`.
 
 Please note that UPC++ does not yet work with the IBM XL compilers (the default
 compiler family on Summit).
@@ -342,6 +350,10 @@ Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate
 to the currently loaded `PrgEnv-{intel,gnu,cray}` and compiler (`intel`,
 `gcc`, or `cce`) environment modules.
+
+On Theta, the UPC\+\+ environment modules select a default network of `aries`.
+You can optionally specify this explicitly on the compile line with
+`upcxx -network=aries ...`.
 
 ### Setting MODULEPATH
 
