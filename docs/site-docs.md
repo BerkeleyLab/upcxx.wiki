@@ -82,6 +82,20 @@ module loaded, CMake should "just work" on Cori.  However, `/usr/bin/cmake` on
 Cori is fairly old and users may want to use a newer version via `module load
 cmake`.
 
+### Running 64-PPN on Haswell Nodes
+
+Running 64 UPC\+\+ processes per node on Cori Haswell nodes (using both
+hardware threads of all 32 cores) requires a non-default value (`4M` or larger)
+for the default size of "hugepages".  This can be achieved by loading an
+appropriate `craype-hugepages[size]` environment module at run time or by
+setting the environment variable `$HUGETLB_DEFAULT_PAGE_SIZE` to a supported
+value of `4M` or larger.
+
+For more information on hugepages, run `man intro_hugepages` on a Cori login
+node.  However, one should disregard the text describing PGAS models (and
+`$XT_SYMMETRIC_HEAP_SIZE` in particular) as these apply to the Cray-provided
+PGAS implementations, and not to GASNet-based ones such as UPC\+\+.
+
 ------------------------------
 
 ## OLCF Summit
