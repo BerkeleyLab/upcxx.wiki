@@ -74,19 +74,20 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
 ### Related Links:
 
-Notable applications using UPC++:
+Notable applications/kernels/frameworks using UPC++:
 
 * [HipMer](https://sourceforge.net/projects/hipmer): An Extreme-Scale De Novo Genome Assembler, developed by the ECP [ExaBiome Project](https://sites.google.com/lbl.gov/exabiome/)
 * [symPACK](https://github.com/symPACK/symPACK/wiki): A sparse symmetric matrix direct linear solver
 * [mel-upx](https://github.com/Exa-Graph/mel-upx): Implements half-approximate graph matching, developed by the ECP [ExaGraph Co-Design Center](https://sites.google.com/lbl.gov/exagraph/)
 * [SWE-UPC++](https://mediatum.ub.tum.de/doc/1520197/1520197.pdf): Shallow Water Equations for tsunami simulation, using the [UPC++ Actor Library](https://bitbucket.org/apoeppl/actor-upcxx/src/master/)
+* [Berkeley Container Library (BCL)](https://github.com/berkeley-container-library/bcl): A cross-platform C++ library of distributed data structures, with backends for GASNet and UPC++
+* [ConvergentMatrix](https://github.com/swfrench/convergent-matrix): A dense matrix abstraction for distributed-memory HPC platforms, used to implement the SEMUCB-WM1 tomographic model.
 
 Other related software:
 
 * [upcxx-extras](https://bitbucket.org/berkeleylab/upcxx-extras): UPC++ extra examples and optional extensions 
 * [Berkeley UPC](https://upc.lbl.gov): Now supports hybrid UPC/UPC++ applications!
 * [GASNet-EX](https://gasnet.lbl.gov): The portable, high-performance communication runtime used by UPC++
-* [Berkeley Container Library (BCL)](https://github.com/berkeley-container-library/bcl): A cross-platform C++ library of distributed data structures, with backends for GASNet and UPC++
 * [MRG8](https://github.com/kenmiura/mrg8): An efficient, high-period PRNG with skip-ahead, designed for exascale HPC
 
 ### Acknowledgments:
