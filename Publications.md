@@ -26,20 +26,34 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ v1.0 Posters and Presentations
 
-* "[**UPC++: Asynchronous RMA and RPC Communication for Exascale Applications**](pubs/AHM20-Poster-UPCXX.pdf)",  
+* "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](pubs/ALCF20-UPCXX-tutorial-slides.pdf)",    
+Argonne Leadership Computing Facility (ALCF) Webinar Series, May 27, 2020.    
+[Video presentation](https://www.youtube.com/watch?v=z38vIFlkbcA)
+
+* "[**UPC++: A PGAS/RPC Library for Asynchronous Exascale Communication in C++**](pubs/AHM20-UPCXX-tutorial-slides.pdf)",    
+Tutorial at Exascale Computing Project (ECP) Annual Meeting 2020.
+
+* "[**UPC++: Asynchronous RMA and RPC Communication for Exascale Applications**](pubs/AHM20-Poster-UPCXX.pdf)",     
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2020.
 
-* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - UPC++**](pubs/AHM19-Poster-UPCXX.pdf)",  
+* "[**Pagoda: Lightweight Communications and Global Address Space Support for Exascale Applications - UPC++**](pubs/AHM19-Poster-UPCXX.pdf)",    
 Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019.
 
-* "[**UPC++ and GASNet-EX: PGAS Support for Exascale Applications and Runtimes**](pubs/sc18-pagoda-poster.pdf)", 
+* "[**UPC++ Tutorial**](https://upcxx.lbl.gov/tutorial-2019-12)",    
+Tutorial at National Energy Research Scientific Computing Center (NERSC), December 16, 2019.   
+[Video presentation](http://www.youtube.com/watch?v=_IwyJEL8FOk)
+
+* "[**UPC++ Tutorial**](https://upcxx.lbl.gov/tutorial-2019-11)",    
+Tutorial at National Energy Research Scientific Computing Center (NERSC), November 1, 2019. 
+
+* "[**UPC++ and GASNet-EX: PGAS Support for Exascale Applications and Runtimes**](pubs/sc18-pagoda-poster.pdf)",   
 Poster at SuperComputing (SC18), November 2018.  
 [Extended Abstract](pubs/sc18-pagoda-poster-abstract.pdf)
 
-* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/ECPPoster-AHM-2018.pdf)",  
+* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/ECPPoster-AHM-2018.pdf)",    
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018. 
 
-* "[**UPC++: a PGAS C++ Library**](pubs/SC17_UPCXX.pdf)",  
+* "[**UPC++: a PGAS C++ Library**](pubs/SC17_UPCXX.pdf)",    
 Poster at SuperComputing (SC17), November 2017.
 
 * "[**UPC and UPC++: Partitioned Global Address Space Languages**](pubs/ATPESC_2017_Yelick-Kamil.pdf)",  
