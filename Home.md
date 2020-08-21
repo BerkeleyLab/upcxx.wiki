@@ -2,6 +2,8 @@
 
 ### NEWS:
 
+**UPCOMING EVENT: Wed Aug 26, 10 am PDT (UTC-7)**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - join us online for this free event!
+
 **Berkeley Lab is hiring!**     
 The Computer Languages and System Software Group (CLaSS) in the Computing Research Division (CRD) at Lawrence Berkeley National Laboratory (LBNL) is recruiting for a Group Lead.    
 More info: https://upcxx.lbl.gov/class-lead
