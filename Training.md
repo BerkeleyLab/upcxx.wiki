@@ -1,7 +1,5 @@
 # [UPC++ v1.0](Home) Training Materials
 
-**UPCOMING EVENT: Wed Aug 26, 10 am PDT (UTC-7)**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - join us online for this free event!
-
 ## Training Documents
 
 * ALCF/ECP UPC++ Webinar, May 2020:

@@ -2,11 +2,12 @@
 
 ### NEWS:
 
-**UPCOMING EVENT: Wed Aug 26, 10 am PDT (UTC-7)**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - join us online for this free event!
 
 **Berkeley Lab is hiring!**     
 The Computer Languages and System Software Group (CLaSS) in the Computing Research Division (CRD) at Lawrence Berkeley National Laboratory (LBNL) is recruiting for a Group Lead.    
 More info: https://upcxx.lbl.gov/class-lead
+
+**Aug 26, 2020**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - [**Slides from the event**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
 
 **July 17, 2020**: A new UPC++ 2020.3.2 release is now available!
 
@@ -80,7 +81,7 @@ Notable applications/kernels/frameworks using UPC++:
 
 * [HipMer](https://sourceforge.net/projects/hipmer): An Extreme-Scale De Novo Genome Assembler, developed by the ECP [ExaBiome Project](https://sites.google.com/lbl.gov/exabiome/)
 * [symPACK](https://github.com/symPACK/symPACK/wiki): A sparse symmetric matrix direct linear solver
-* [mel-upx](https://github.com/Exa-Graph/mel-upx): Implements half-approximate graph matching, developed by the ECP [ExaGraph Co-Design Center](https://sites.google.com/lbl.gov/exagraph/)
+* [mel-upx](https://github.com/Exa-Graph/mel-upx): Implements half-approximate graph matching ([BoF slides](https://drive.google.com/file/d/19Qza3HKdh-svkrJBZOKUuiPh9lmfVEqT)), developed by the ECP [ExaGraph Co-Design Center](https://sites.google.com/lbl.gov/exagraph/). 
 * [SWE-UPC++](https://mediatum.ub.tum.de/doc/1520197/1520197.pdf): Shallow Water Equations for tsunami simulation, using the [UPC++ Actor Library](https://bitbucket.org/apoeppl/actor-upcxx/src/master/)
 * [Berkeley Container Library (BCL)](https://github.com/berkeley-container-library/bcl): A cross-platform C++ library of distributed data structures, with backends for GASNet and UPC++
 * [ConvergentMatrix](https://github.com/swfrench/convergent-matrix): A dense matrix abstraction for distributed-memory HPC platforms, used to implement the SEMUCB-WM1 tomographic model.
