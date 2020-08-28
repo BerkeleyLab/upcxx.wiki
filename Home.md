@@ -4,8 +4,10 @@
 
 
 **Berkeley Lab is hiring!**     
-The Computer Languages and System Software Group (CLaSS) in the Computing Research Division (CRD) at Lawrence Berkeley National Laboratory (LBNL) is recruiting for a Group Lead.    
-More info: https://upcxx.lbl.gov/class-lead
+The Computer Languages and System Software Group (CLaSS) in the Computing Research Division (CRD) at Lawrence Berkeley National Laboratory (LBNL) is recruiting for the following positions:
+
+* CLaSS Group Lead: https://upcxx.lbl.gov/class-lead
+* C++ Programmer/Software Engineer: https://upcxx.lbl.gov/2020-cxx-dev
 
 **Aug 26, 2020**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - [**Slides from the event**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
 
