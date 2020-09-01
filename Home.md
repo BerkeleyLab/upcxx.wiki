@@ -6,10 +6,11 @@
 **Lawrence Berkeley National Laboratory is hiring!**     
 The Computer Languages and System Software Group (CLaSS) in the Computing Research Division at LBNL is recruiting for the following positions:
 
-* CLaSS Group Lead: https://upcxx.lbl.gov/class-lead
-* C++ Programmer/Software Engineer: https://upcxx.lbl.gov/2020-cxx-dev
+* CLaSS Group Lead: [upcxx.lbl.gov/class-lead](https://upcxx.lbl.gov/class-lead)
+* C++ Programmer/Software Engineer: [upcxx.lbl.gov/2020-cxx-dev](https://upcxx.lbl.gov/2020-cxx-dev)
+* HPC Application Developer: [upcxx.lbl.gov/2020-hpc-dev](https://upcxx.lbl.gov/2020-hpc-dev)
 
-**Tue Nov 10, 2020 2:30 EST**: [UPC++ Tutorial at SC20](https://sc20.supercomputing.org/presentation/?id=tut107&sess=sess277) - [Registration](https://sc20.supercomputing.org/attend/register/)
+**Tue Nov 10, 2020 2:30p EST**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - [Registration](https://sc20.supercomputing.org/attend/register/)
 
 **Aug 26, 2020**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - [**Slides from the event**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
 
