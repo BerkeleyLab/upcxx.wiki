@@ -9,6 +9,8 @@ The Computer Languages and System Software Group (CLaSS) in the Computing Resear
 * CLaSS Group Lead: https://upcxx.lbl.gov/class-lead
 * C++ Programmer/Software Engineer: https://upcxx.lbl.gov/2020-cxx-dev
 
+**Tue Nov 10, 2020 2:30 EST**: [UPC++ Tutorial at SC20](https://sc20.supercomputing.org/presentation/?id=tut107&sess=sess277) - [Registration](https://sc20.supercomputing.org/attend/register/)
+
 **Aug 26, 2020**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - [**Slides from the event**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
 
 **July 17, 2020**: A new UPC++ 2020.3.2 release is now available!
