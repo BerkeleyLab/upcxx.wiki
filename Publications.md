@@ -26,6 +26,10 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ v1.0 Posters and Presentations
 
+* "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](https://sc20.supercomputing.org/presentation/?id=tut107&sess=sess277)",    
+Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC20), Nov 10, 2020.    
+[More information](events/SC20)
+
 * "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](pubs/ALCF20-UPCXX-tutorial-slides.pdf)",    
 Argonne Leadership Computing Facility (ALCF) Webinar Series, May 27, 2020.    
 [Video presentation](https://www.youtube.com/watch?v=z38vIFlkbcA)
