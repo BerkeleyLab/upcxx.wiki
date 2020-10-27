@@ -12,22 +12,22 @@ The Computer Languages and System Software Group (CLaSS) in the Computing Resear
 
 **Tue Nov 10, 2020 2:30p EST**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - [Registration](https://sc20.supercomputing.org/attend/register/)
 
-**Aug 26, 2020**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - [**Slides from the event**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
+**Oct 30, 2020**: A new UPC++ 2020.10.0 stable release is now available! We've also released a prototype using GPUDirect for native memory kinds support.
 
-**July 17, 2020**: A new UPC++ 2020.3.2 release is now available!
+**Aug 26, 2020**: [UPC++ Users Interactive Webinar](events/2020.8.BoF.md) - [**Slides from the event**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
 
 **February 1, 2020**: A new [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
 
 ### Current Downloads:
 
-* [**UPC++ Implementation 2020.3.2**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.2.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.10.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * Includes all of the documentation
      * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
-* [**UPC++ Programmer's Guide, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf) (PDF)
+* [**UPC++ Programmer's Guide, Revision 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.10.0.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
      * Also available online as a [single HTML page](https://upcxx.lbl.gov/docs/html/guide.html)
-* [**UPC++ Specification, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf) (PDF)
+* [**UPC++ Specification, Revision 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.10.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 * [**UPC++ Extras**](https://bitbucket.org/berkeleylab/upcxx-extras) (Repo)
      * Optional extensions, including a new `dist_array` class template for scalable distributed arrays
@@ -105,6 +105,7 @@ UPC++ is developed and maintained by the [Pagoda Project](https://crd.lbl.gov/pa
 
 ### Previous Releases:
 
+* **2020.3.2**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.2.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf) [[Announcement]](https://groups.google.com/g/upcxx/c/whXEVF_x_uU/m/6QQa1hYsBAAJ)
 * **2020.3.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.3.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf) [[Announcement]](https://groups.google.com/a/lbl.gov/g/upcxx-announce/c/FcFYDUK0jeU/m/I4IKbtv7AAAJ)
 * **2019.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2019.9.0.pdf) [[Announcement]](https://groups.google.com/d/msg/upcxx/5zFcxJiWSZM/qfBNBuwOAgAJ)
 * **2019.3.2**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2019.3.2.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2019.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft10.pdf) [[Announcement 1]](https://groups.google.com/d/msg/upcxx/rcCQm3rzZwQ/YB56LDtaAwAJ) [[Announcement 2]](https://groups.google.com/d/msg/upcxx/_pUovlSUZlI/_9sodSSeAwAJ)
