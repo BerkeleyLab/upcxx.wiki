@@ -18,10 +18,12 @@ The Computer Languages and System Software Group (CLaSS) in the Computing Resear
 
 **February 1, 2020**: A new [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
 
-### Current Downloads:
+### Latest Stable Downloads:
 
 * [**UPC++ Implementation 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.10.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
+     * **Note:** Usage information for public installs of UPC\+\+ at certain computing centers
+       is available [online](https://upcxx.lbl.gov/wiki/docs/site-docs.md).
      * Includes all of the documentation
      * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
 * [**UPC++ Programmer's Guide, Revision 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.10.0.pdf) (PDF)
@@ -32,6 +34,13 @@ The Computer Languages and System Software Group (CLaSS) in the Computing Resear
 * [**UPC++ Extras**](https://bitbucket.org/berkeleylab/upcxx-extras) (Repo)
      * Optional extensions, including a new `dist_array` class template for scalable distributed arrays
      * Extended example codes and tutorial materials
+
+### [Memory Kinds Prototype](../wiki/mk/Home) with native GDR support
+
+* In addition to the current stable release, this is a **prototype** release
+of UPC++ which contains a new GPUDirect RDMA (GDR) native implementation of
+memory kinds for NVIDIA-branded CUDA devices with Mellanox-branded InfiniBand
+network adapters.
 
 ### [Training Materials](../wiki/Training)
 
