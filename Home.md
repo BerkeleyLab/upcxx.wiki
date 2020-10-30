@@ -87,7 +87,11 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 * **Teams** represent ordered sets of processes and play a role in collective communication. Initially we support barrier, broadcast and reductions, including abstractions to enable offload of reductions supported in hardware.
 
 * **Memory kinds**. UPC++ provides uniform interfaces for transfers between memory with different properties. 
- Beginning in the 2019.3.0 release, UPC++ provides a prototype implementation for CUDA GPUs.  Future releases will refine this capability, and may expand this to include other forms of non-host memory.
+  Beginning in the 2019.3.0 release, UPC++ provides a reference implementation for CUDA GPUs.
+  Beginning in the [2020.11.0 prototype release](../wiki/mk/Home.md), UPC++ 
+  provides acceleration of CUDA GPU memory transfers via GPUDirect RDMA on compatible hardware.
+  Future releases will continue to refine this capability, such as by expanding acceleration to
+  additional hardware and including other forms of non-host memory.
 
 A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
