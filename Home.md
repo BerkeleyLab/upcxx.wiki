@@ -74,7 +74,11 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 
 * **Futures, promises and continuations**. Futures are central to handling asynchronous operation of RMA and RPC. UPC++ uses a continuation-based model to express task dependencies. 
 
-* **Progress guarantees**. Because UPC++ has no internal service threads, the library makes progress only when a core enters an active UPC++ call.  However, the "persona" concept makes writing progress threads simple.
+* **Global pointers and memory kinds**.
+  UPC++ provides uniform interfaces for RMA transfers among host and device memories,
+  including a reference implementation for CUDA GPUs.
+  The [2020.11.0 prototype](../wiki/mk/Home.md) implements accelerated GPU memory transfers on compatible hardware.
+  Future releases will continue to refine this capability.
 
 * **Remote atomics** use an abstraction that enables efficient offload where hardware support is available.
 
@@ -86,12 +90,7 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 
 * **Teams** represent ordered sets of processes and play a role in collective communication. Initially we support barrier, broadcast and reductions, including abstractions to enable offload of reductions supported in hardware.
 
-* **Memory kinds**. UPC++ provides uniform interfaces for transfers between memory with different properties. 
-  Beginning in the 2019.3.0 release, UPC++ provides a reference implementation for CUDA GPUs.
-  Beginning in the [2020.11.0 prototype release](../wiki/mk/Home.md), UPC++ 
-  provides acceleration of CUDA GPU memory transfers via GPUDirect RDMA on compatible hardware.
-  Future releases will continue to refine this capability, such as by expanding acceleration to
-  additional hardware and including other forms of non-host memory.
+* **Progress guarantees**. Because UPC++ has no internal service threads, the library makes progress only when a core enters an active UPC++ call.  However, the "persona" concept makes writing progress threads simple.
 
 A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
