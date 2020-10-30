@@ -14,7 +14,7 @@ and requirements associated with this prototype release is given in the
 
 ### Memory Kinds Prototype Downloads:
 
-* [**UPC++ Implementation 2020.11.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.11.0-memory_kinds_prototype.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2020.11.0 Memory Kinds Prototype**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.11.0-memory_kinds_prototype.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * **Note:** Usage information for public installs of UPC\+\+ at certain computing centers
        is available [online](https://upcxx.lbl.gov/wiki/docs/site-docs.md).
@@ -24,8 +24,9 @@ and requirements associated with this prototype release is given in the
      * This document is unchanged from the 2020.10.0 stable release
      * A gentle introduction to UPC++ with examples and descriptions.
      * Also available online as a [single HTML page](https://upcxx.lbl.gov/docs/html/guide.html)
-* [**UPC++ Specification, Revision 2020.11.0-draft**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.10.0.pdf) (PDF)
-     * Formal specification of the UPC++ library interface.
+* [**UPC++ Specification, Revision 2020.11.0-draft**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.11.0-draft.pdf) (PDF)
+     * Draft formal specification of the UPC++ library interface.
+     * Includes some minor changes to memory kinds, relative to the 2020.10.0 specification
 
 
 ### Contact Info
