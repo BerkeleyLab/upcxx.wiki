@@ -5,7 +5,69 @@ This is the ChangeLog for public releases of [UPC++](https://upcxx.lbl.gov).
 For information on using UPC++, see: [README.md](README.md)    
 For information on installing UPC++, see: [INSTALL.md](INSTALL.md)
 
-### 20XX.YY.ZZ: PENDING
+### PROTOTYPE BRANCH NOTICE
+
+This is the "memory\_kinds" feature branch of UPC++, intended only for use by
+developers with an interest in the memory kinds feature for CUDA GPU hardware.
+Other developers should consider use of the latest stable release.
+
+While it is intended that changes and capabilities introduced in this
+branch will make their way into a stable release of UPC++, this is
+only a prototype. All aspects of the APIs and capabilities first
+introduced on this branch are subject to non-trivial changes before
+the prototype stage ends.
+
+### 2020.10.30: Memory Kinds Prototype 2020.11.0
+
+This is a **prototype** release of UPC++ demonstrating the new GPUDirect RDMA (GDR)
+native implementation of memory kinds for NVIDIA-branded CUDA devices with
+Mellanox-branded InfiniBand network adapters.
+
+As a prototype, it has not been validated as widely as normal stable releases,
+and may include features and behaviors that are subject to change without notice.
+This prototype is recommended for any users who want to exercise the memory kinds
+feature with CUDA-enabled GPUs. All other UPC++ users are recommended to use the
+latest stable release.
+
+See [INSTALL.md](INSTALL.md) for instructions to enable UPC++ CUDA support
+and for a list of caveats and known issues with the current GDR-accelerated
+implementation.
+
+Recent changes to the memory kinds feature:
+
+* Relax the restriction that a given CUDA device ID may only be opened once per process
+  using `cuda_device`.
+* Add a `device_allocator::is_active()` query, and fix several subtle defects with
+  inactive devices/allocators.
+* Resource exhaustion failures that occur while allocating a device segment now throw
+  `upcxx::bad_segment_alloc`, a new subclass of `std::bad_alloc`.
+* Debug-mode `global_ptr` checking for device pointers has been strengthened when
+  using GDR-accelerated memory kinds.
+
+Requirements changes:
+
+* The PGI/NVIDIA C++ compiler is not supported in this prototype release, due to a
+  known problem with the optimizer. Users are advised to use a supported version
+  of the Intel, GNU or LLVM/Clang C++ compiler instead. See [INSTALL.md](INSTALL.md)
+  for details on supported compilers.
+
+Notable bug fixes:
+
+* issue #221: `upcxx::copy()` mishandling of private memory arguments
+* issue #421: Regression with `upcxx::copy(remote_cx::as_rpc)`
+
+This prototype library release conforms to the
+[UPC++ v1.0 Specification, Revision 2020.11.0-draft](docs/spec.pdf).
+All currently specified features are fully implemented.
+See the [UPC++ issue tracker](https://upcxx-bugs.lbl.gov) for status of known bugs.
+
+Breaking changes:
+
+* `device_allocator` construction is now a collective operation with user-level progress.
+* `device_allocator::device_id()` is now restricted to `global_ptr` arguments
+  with affinity to the calling process.
+
+### 2020.10.30: Release 2020.10.0
 
 General features/enhancements: (see specification and programmer's guide for full details)
 
@@ -63,21 +125,14 @@ Notable bug fixes:
   return the exact type `future<T>`. Sole remaining exception is `when_all`.
 * issue #313: implement `future::{result,wait}_reference`
 * issue #336: Add `static_assert` to prohibit massive types as top-level arguments to RPC
-* issue #343: Guarantee equality for default-constructed invalid `upcxx::team_id`
 * issue #344: poor handling for `make install prefix=relative-path`
 * issue #345: configure with single-dash arguments
 * issue #346: `configure --cross=cray*` ignores `--with-cc/--with-cxx`
-* issue #353: configure: automatically cross-compile on Cray XC
 * issue #355: `upcxx::view<T>` broken with asymmetric deserialization of `T`
-* issue #356: `SERIALIZED_{FIELDS|VALUES}` incorrectly require public constructors
 * issue #361: upcxx::rpc broken when mixing arguments of `T&&` and `dist_object&`
 * issue #364: Stray "-e" output on macOS and possibly elsewhere
-* issue #369: `completion_cx::as_future()` typically leaks
-* issue #371: `team_id`s are not "universal" as documented
-* issue #373: No `python` in `$PATH` in recent Linux distros
 * issue #375: Improve error message for C array types by-value arguments to RPC
 * issue #376: warnings from GCC 10.1 in reduce.hpp for boolean reductions
-* issue #380: Compile regression on bulk `upcxx::rput` with source+operation completions
 * issue #384: finalize can complete without invoking progress, leading to obscure leaks
 * issue #386: `upcxx_memberof_general` prohibits member designators that end with an array access
 * issue #388: `deserialized_value()` overflows buffer for massive static types
@@ -102,18 +157,14 @@ Notable bug fixes:
 * spec issue 170: Implement `upcxx::in_progress()` query
 
 This library release conforms to the
-[UPC++ v1.0 Specification, Revision 2020.8.1-draft](docs/spec.pdf).
+[UPC++ v1.0 Specification, Revision 2020.10.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.10.0.pdf).
 All currently specified features are fully implemented.
 See the [UPC++ issue tracker](https://upcxx-bugs.lbl.gov) for status of known bugs.
 
 Breaking changes:
 
-* Configure-time envvar `CROSS` has been renamed to `UPCXX_CROSS`.
-  For backwards compat, the former is still accepted when the latter is unset.
 * Build-time `UPCXX_CODEMODE`/`-codemode` value "O3" has been renamed to "opt".
   For backwards compat, the former is still accepted.
-* Implementation of `upcxx::team_id` is no longer Trivial (was never guaranteed to be).
-  It remains DefaultConstructible, TriviallyCopyable, StandardLayoutType, EqualityComparable
 * `upcxx_memberof(_general)(gp, mem)` now produce a `global_ptr<T>` when `mem` 
   names an array whose element type is `T`.
 * `atomic_domain` construction now has user-level progress
@@ -123,6 +174,30 @@ Breaking changes:
 * Initiating collective operations with a progress level of `internal` or `none` from within
   the restricted context (within a callback running inside progress) is now a deprecated
   behavior, and diagnosted with a runtime warning. For details, see spec issue 169.
+
+### 2020.07.17: Bug-fix release 2020.3.2
+
+New features/enhancements:
+
+* Shared heap exhaustion in `upcxx::new_(array)` now throws `upcxx::bad_shared_alloc` (a type
+  derived from `std::bad_alloc`) which provides additional diagnostics about the failure.
+
+Notable bug fixes:
+
+* issue #343: Guarantee equality for default-constructed invalid `upcxx::team_id`
+* issue #353: configure: automatically cross-compile on Cray XC
+* issue #356: `SERIALIZED_{FIELDS|VALUES}` incorrectly require public constructors
+* issue #369: `completion_cx::as_future()` typically leaks
+* issue #371: `team_id`s are not "universal" as documented
+* issue #373: No `python` in `$PATH` in recent Linux distros
+* issue #380: Compile regression on bulk `upcxx::rput` with source+operation completions
+
+Breaking changes:
+
+* Configure-time envvar `CROSS` has been renamed to `UPCXX_CROSS`.
+  For backwards compat, the former is still accepted when the latter is unset.
+* Implementation of `upcxx::team_id` is no longer Trivial (was never guaranteed to be).
+  It remains DefaultConstructible, TriviallyCopyable, StandardLayoutType, EqualityComparable
 
 ### 2020.03.12: Release 2020.3.0
 
