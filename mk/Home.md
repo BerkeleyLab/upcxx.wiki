@@ -29,6 +29,14 @@ and requirements associated with this prototype release is given in the
      * Includes some minor changes to memory kinds, relative to the 2020.10.0 specification
 
 
+----------------------------------
+
+### Performance comparison of GPU-to-GPU `upcxx::copy` between two nodes of [ORNL Summit](https://www.olcf.ornl.gov/olcf-resources/compute-systems/summit/) over single-rail EDR InfiniBand
+
+![mk-summit-flood-ggg.jpg](mk-summit-flood-ggg.jpg)
+
+----------------------------------
+
 ### Contact Info
 
 We encourage users of this prototype to provide feedback (both positive and negative)
