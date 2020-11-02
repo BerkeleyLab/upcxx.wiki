@@ -53,6 +53,10 @@ network adapters.
 
 * Includes Pagoda group publications and citation information for the documentation.
 
+### [User Testimonials](../wiki/Testimonials)
+
+* See what real users have to say about UPC++!
+
 ### Overview
 
 UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and AMTs. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC). 
