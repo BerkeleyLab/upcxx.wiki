@@ -38,3 +38,7 @@ Below are some testimonials from users of the [UPC++ library](https://upcxx.lbl.
 -------------------
 
 To provide a testimonial, please [email us](mailto:pagoda@lbl.gov)!
+
+
+
+Affiliations are for identification purposes only and are not intended to imply an endorsement by the named organization(s).
