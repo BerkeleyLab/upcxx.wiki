@@ -106,11 +106,22 @@ PGAS implementations, and not to GASNet-based ones such as UPC\+\+.
 
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate
-to the currently loaded `pgi` or `gcc` environment module.
+to the currently loaded compiler environment module.
 
-There are two distinct environment modules available for UPC\+\+: `upcxx` and
-`upcxx-cuda`.  The latter includes initial support for "CUDA Memory Kinds",
-which will be improved in a future release.
+There are two distinct environment modules available for UPC\+\+:
+
+  + `upcxx-cuda`  
+    This module supports "memory kinds", a UPC\+\+ feature that enables
+    transparent communication to/from CUDA memory on Summit's GPUs.  The
+    default version uses GPUDirect RDMA capabilities of the GPU and NIC on
+    Summit to perform GPU memory transfers at a speed comparable to host
+    memory.  The default version currently supports only the `gcc` compiler
+    family.  However, older versions are still available which support both
+    `gcc` and `pgi` at the expense of lacking acceleration for GPU memory
+    transfers.
+  + `upcxx`  
+    This module supports the `gcc` and `pgi` compiler families, but lacks
+    support for GPU memory kinds.
 
 On Summit, the UPC\+\+ environment modules select a default network of `ibv`.
 You can optionally specify this explicitly on the compile line with
@@ -173,8 +184,9 @@ Hello world from process 1 out of 4 processes
 
 By default, the installation of PGI compilers on Summit uses the `libstdc++`
 from the (extremely old) `/usr/bin/g++`.   This has been seen to lead to
-errors compiling and linking modern C\+\+ code.  We strongly recommend only
-using PGI compilers with the additional `pgi-cxx14` environment module loaded:
+errors compiling and linking modern C\+\+ code.  If you must use PGI compilers,
+we strongly recommend only doing so with the additional `pgi-cxx14` environment
+module loaded:
 
 ```bash
 summit$ module load pgi pgi-cxx14
@@ -195,7 +207,9 @@ The `upcxx-run` utility provided with UPC\+\+ is a relatively simple wrapper
 around the `jsrun` job launcher on Summit.  Since the majority of the resource
 allocation/placement capabilities of `jsrun` have no equivalent in `upcxx-run`,
 and due to the complexity of a Summit compute node, we *strongly* recommended
-to use `jsrun` directly, for all but the simplest cases.
+to use `jsrun` directly, for all but the simplest cases.  This is especially
+important when using GPUs, since it is impractical to coerce `upcxx-run` to
+pass the appropriate arguments to `jsrun` on your behalf.
 
 For instructions on launch of UPC\+\+ applications using a system-provided
 "native" spawner, such as IBM's `jsrun` on Summit, see the section
