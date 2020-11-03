@@ -56,7 +56,7 @@ cori$ module load upcxx
 cori$ module switch craype-haswell craype-mic-knl # both work
 
 cori$ upcxx --version
-UPC++ version 2020.3.0  / gex-2020.3.0
+UPC++ version 2020.10.0  / gex-2020.10.0
 Copyright (c) 2020, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
@@ -145,7 +145,7 @@ summit$ module load gcc   # since default `xl` is not supported
 summit$ module load upcxx-cuda
 
 summit$ upcxx -V
-UPC++ version 2020.3.0  / gex-2020.3.0
+UPC++ version 2020.11.0  / gex-2020.11.0-memory_kinds
 Copyright (c) 2020, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
@@ -385,12 +385,12 @@ This is shown in the example below.
 theta$ module load upcxx
 
 theta$ upcxx --version
-UPC++ version 2020.3.0  / gex-2020.3.0
+UPC++ version 2020.10.0  / gex-2020.10.0
 Copyright (c) 2020, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
-icpc (ICC) 19.0.5.281 20190815
+icpc (ICC) 19.1.0.166 20191121
 Copyright (C) 1985-2019 Intel Corporation.  All rights reserved.
 
 theta$ upcxx -O hello-world.cpp -o hello-world.x
