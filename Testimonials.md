@@ -37,8 +37,30 @@ Below are some testimonials from users of the [UPC++ library](https://upcxx.lbl.
 
 -------------------
 
-To provide a testimonial, please [email us](mailto:pagoda@lbl.gov)!
+> UPC++ enabled me to express the remote communication operations used in my
+> actor library in a concise fashion. The main advantage of UPC++ is that it
+> reconciles a high-level, well thought-out interface with the realities of
+> modern interconnection fabrics. RPCs and completions make it easy to overlap
+> computation and communication, a necessity for reaching the best possible
+> performance.
+> 
+> -- Alexander Pöppl, Technical University of Munich, Germany
 
+-------------------
+
+> UPC++ offers an intuitive programming model that captures close-to-the-metal 
+> communication performance over a wide range of platforms.  Applications where
+> latency dominates communication costs will see a benefit, e.g. due to
+> fine-grained irregular data movement patterns.  As a C++ model, UPC++ musters
+> expressive power that reduces development times and enhances software
+> maintainability.  The UPC++ remote procedure call is a particularly powerful
+> construct, and economizes the expression of correct and performant code.
+> 
+> -- Scott Baden, University of California, San Diego and Inria International Chair
+
+-------------------
+
+To provide a testimonial, please [email us](mailto:pagoda@lbl.gov)!
 
 
 Affiliations are for identification purposes only and are not intended to imply an endorsement by the named organization(s).
