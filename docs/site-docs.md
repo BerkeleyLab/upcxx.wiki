@@ -28,6 +28,7 @@ and is not a guide to configuring or installing UPC\+\+.
 + [NERSC Cori](#markdown-header-nersc-cori-haswell-and-knl-nodes)
 + [OLCF Summit](#markdown-header-olcf-summit)
 + [ALCF Theta](#markdown-header-alcf-theta)
++ [NERSC Cori GPU Nodes](#markdown-header-nersc-cori-gpu-nodes)
 
 ------------------------------
 
@@ -430,3 +431,111 @@ described in [README.md](../README.md).  While `/usr/bin/cmake` is too old,
 sufficiently new CMake versions are available on Theta via `module load cmake`.
 With the `upcxx` and `cmake` environment modules both loaded, CMake should
 "just work" on Theta.
+
+------------------------------
+
+## NERSC Cori GPU nodes
+
+In addition to their primary Cray XC system, Cori, NERSC maintains a small
+*non-production* cluster of GPU-equipped nodes connected by multirail
+InfiniBand.  While they share the same home directories and login nodes as the
+Cray XC system, the GPU nodes are not binary compatible with the XC nodes.  The
+following assumes you have been granted access to the GPU nodes, and that you have
+read and understand the [online documentation](https://docs-dev.nersc.gov/cgpu/)
+for their use.
+
+Though covered in the online documentation, it is worth repeating here that by
+default allocations of Cori GPU nodes are *shared* -- you will be running on a
+system with multiple users and therefore **must not** trust performance numbers
+unless you explicitly request an exclusive node allocation.
+
+Stable installs are available through the `upcxx-gpu` environment modules.  A
+wrapper is used to transparently dispatch commands such as `upcxx` to an install
+appropriate to the currently loaded compiler modules.  While these installs do
+not use Cray's `cc` and `CC` wrappers, a loaded `PrgEnv-intel` or `PrgEnv-gnu`
+environment module will determine which compiler family is used.  Note there is
+no support for `PrgEnv-cray` on the GPU nodes.
+
+Due to differences in the environments (installed networking libraries in
+particular) one can *only* load the `upcxx-gpu` environment module on a `cgpu`
+node, *not* on a Cori login node.  This means that compilation of UPC++
+applications to be run on the Cori GPU nodes cannot be done on a login node as
+one would for the Cray XC nodes.  Loading of the `cgpu` and `cuda` environment
+modules are also prerequisites for loading `upcxx-gpu`.
+
+Since the `upcxx-gpu` environment module can only be run on the `cgpu` nodes,
+compilation is typically done in an interactive session launched using `salloc`.
+Since the slurm configuration does change occasionally, one should consult
+NERSC's [online documentation](https://docs-dev.nersc.gov/cgpu/) for the proper
+command, and especially for the options related to allocation of GPUs.
+
+The `upcxx-gpu` environment module selects a default network of `ibv`.  You
+can optionally specify this explicitly on the compile line with `upcxx
+-network=ibv ...`.
+
+### Interactive example:  
+
+Please note that, contrary to all prior examples, the `upcxx` (compile) takes
+place _inside_ the interactive session on the compute nodes.
+
+```bash
+cori$ module load cgpu
+
+cori$ salloc -N2 -C gpu -p gpu --gpus-per-node=1 -t 10
+salloc: Pending job allocation 1149547
+salloc: job 1149547 queued and waiting for resources
+salloc: job 1149547 has been allocated resources
+salloc: Granted job allocation 1149547
+salloc: Waiting for resource configuration
+salloc: Nodes cgpu[02,13] are ready for job
+
+cgpu02$ module load cuda
+
+cgpu02$ module load upcxx-gpu
+
+cgpu02$ upcxx --version
+UPC++ version 2020.11.0  / gex-2020.11.0-memory_kinds
+Copyright (c) 2020, The Regents of the University of California,
+through Lawrence Berkeley National Laboratory.
+https://upcxx.lbl.gov
+
+icpc (ICC) 19.0.3.199 20190206
+Copyright (C) 1985-2019 Intel Corporation.  All rights reserved.
+
+cgpu02$ upcxx -O hello-world.cpp -o hello-world.x
+
+cgpu02$ upcxx-run -n 4 -N 2 ./hello-world.x
+Hello world from process 0 out of 4 processes
+Hello world from process 2 out of 4 processes
+Hello world from process 1 out of 4 processes
+Hello world from process 3 out of 4 processes
+```
+
+### CMake
+
+A `UPCXX` CMake package is provided in the UPC\+\+ install on the Cori GPU
+nodes as described in [README.md](../README.md).  Thus with the `upcxx-gpu`
+environment module loaded, CMake should "just work".
+However, `/usr/bin/cmake` is fairly old and users may want to use a newer
+version via `module load cmake`.
+
+### Multirail networking on Cori GPU Nodes
+
+Each Cori GPU node has five Mellanox InfiniBand Host Channel Adapters (HCAs)
+providing a total of nine network ports.  Of those, as many as seven are
+potentially usable for UPC\+\+.  The `upcxx-gpu` environment module will
+initialize your environment with settings which emphasize correctness over
+network performance.  At this time we strongly advise against changing any
+`GASNET_*` or `UPCXX_*` environment variables set by the `upcxx-gpu`
+environment module unless you are certain you know what you are doing.
+(Running `module show upcxx-gpu` on a GPU node will show what it sets).
+
+### Job launch on Cori GPU nodes
+
+The `upcxx-run` utility provided with UPC\+\+ is a relatively simple wrapper,
+which in the case of the Cori GPU nodes simply runs `srun`.  To have full
+control over process placement, thread pinning and GPU allocation, users are
+advised to consider launching their UPC\+\+ applications directly with `srun`.
+However, one should do so only with the `upcxx-gpu` environment module loaded
+due to the importance of the environment variable settings for use of multiple
+InfiniBand ports, alluded to above.
