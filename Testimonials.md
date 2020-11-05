@@ -4,6 +4,24 @@ Below are some testimonials from users of the [UPC++ library](https://upcxx.lbl.
 
 -------------------
 
+> UPC++ exposes a powerful and intuitive model for communication and
+> computation, making what can otherwise be challenging concepts (one-sided
+> memory operations, async execution, etc.) approachable for application
+> developers. In our work modernizing the distributed data model of a legacy
+> geophysical application, we found that UPC++ offered us a more concise,
+> understandable, and performant model for expressing one-sided communication
+> than MPI-3 RMA, while also offering interoperability with other parallel
+> programming libraries / tools used elsewhere in the codebase (e.g. MPI-IO,
+> OpenMP). Further, the documentation (Specification, Programmer's Guide,
+> etc.) is an invaluable resource for building a solid understanding of key
+> concepts, common idioms, and correctness concerns when developing UPC++
+> applications. Indeed, the Pagoda team clearly prioritizes making their work
+> accessible to users.
+>
+> -- Scott French, Berkeley Seismological Laboratory, U.C. Berkeley; Now at Google, LLC.
+
+-------------------
+
 > "UPC++ is now my programming language of choice for all applications where
 > performance matters, both on HPC systems and single multicore servers. I have
 > used it to completely rewrite a genome assembly application that was originally
