@@ -220,6 +220,14 @@ in the UPC++ Programmer's Guide.
 To become familiar with use of `jsrun` on Summit, you should read the
 [Summit User Guide](https://docs.olcf.ornl.gov/systems/summit_user_guide.html).
 
+If you would normally have passed `-shared-heap` to `upcxx-run`, then you
+should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
+relevant environment variables set (or inherited) by `upcxx-run` can be listed
+by adding `-show` to your `upcxx-run` command.
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the programmer's guide.
+
 ### Network ports on Summit
 
 Each Summit compute node has two POWER9 CPUs, each with its own I/O bus.  Each
@@ -539,3 +547,11 @@ advised to consider launching their UPC\+\+ applications directly with `srun`.
 However, one should do so only with the `upcxx-gpu` environment module loaded
 due to the importance of the environment variable settings for use of multiple
 InfiniBand ports, alluded to above.
+
+If you would normally have passed `-shared-heap` to `upcxx-run`, then you
+should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
+relevant environment variables set (or inherited) by `upcxx-run` can be listed
+by adding `-show` to your `upcxx-run` command.
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the programmer's guide.
