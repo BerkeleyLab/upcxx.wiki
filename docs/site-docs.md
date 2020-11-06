@@ -201,6 +201,23 @@ described in [README.md](../README.md).  CMake is available on Summit via
 loaded, CMake will additionally require either `CXX=mpicxx` in the environment
 or `-DCMAKE_CXX_COMPILER=mpicxx` on the command line.
 
+### Prototype support for GPUDirect RDMA
+
+The default version of the `upcxx-cuda` environment module (but not the `upcxx`
+one) includes prototype support for the GPUDirect RDMA (GDR) capabilities of
+the GPUs and InfiniBand hardware on Summit.  This enables communication to and
+from GPU memory without use of intermediate buffers in host memory.  This
+delivers significantly faster GPU memory transfers via `upcxx::copy()` than
+previous releases without GDR support.  However, there are currently some outstanding
+[known issues](https://upcxx.lbl.gov/wiki/mk/INSTALL.md#markdown-header-known-problems-with-gdr-accelerated-memory-kinds).
+
+The `upcxx-cuda` environment module will initialize your environment with
+settings intended to provide correctness by default, compensating for the known
+issues in GDR support.  This is true even where this may come at the expense of
+performance.  At this time we strongly advise against changing any `GASNET_*`
+or `UPCXX_*` environment variables set by the `upcxx-cuda` environment module
+unless you are certain you know what you are doing.  (Running `module show
+upcxx-cuda` will show what it sets).
 
 ### Job launch on Summit
 
@@ -537,6 +554,24 @@ network performance.  At this time we strongly advise against changing any
 `GASNET_*` or `UPCXX_*` environment variables set by the `upcxx-gpu`
 environment module unless you are certain you know what you are doing.
 (Running `module show upcxx-gpu` on a GPU node will show what it sets).
+
+### Prototype support for GPUDirect RDMA
+
+The default `upcxx-gpu` environment module includes prototype support for the
+GPUDirect RDMA (GDR) capabilities of the GPUs and InfiniBand hardware on the
+Cori GPU nodes.  This enables communication to and from GPU memory without use
+of intermediate buffers in host memory.  This delivers significantly faster
+GPU memory transfers via `upcxx::copy()` than previous releases without GDR
+support.  However, there are currently some outstanding
+[known issues](https://upcxx.lbl.gov/wiki/mk/INSTALL.md#markdown-header-known-problems-with-gdr-accelerated-memory-kinds).
+
+The `upcxx-gpu` environment module will initialize your environment with
+settings intended to provide correctness by default, compensating for the known
+issues in GDR support.  This is true even where this may come at the expense of
+performance.  At this time we strongly advise against changing any `GASNET_*`
+or `UPCXX_*` environment variables set by the `upcxx-gpu` environment module
+unless you are certain you know what you are doing.  (Running `module show
+upcxx-gpu` on a GPU node will show what it sets).
 
 ### Job launch on Cori GPU nodes
 
