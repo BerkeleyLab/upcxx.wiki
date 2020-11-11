@@ -3,7 +3,7 @@
 ### NEWS:
 
 
-**Tue Nov 10, 2020 2:30p EST**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - [Registration](https://sc20.supercomputing.org/attend/register/)
+**Nov 10, 2020**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - now available for on-demand streaming! (SC20 tutorial registration required)
 
 **Oct 30, 2020**: A new UPC++ 2020.10.0 stable release is now available! We've also released a
 [prototype](../wiki/mk/Home) using GPUDirect for native memory kinds support.

@@ -1,12 +1,12 @@
 # [UPC++ v1.0](Home) Training Materials
 
-## Upcoming Events
+## Recent Events
 
-**Tue Nov 10, 2020 2:30p EST**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - [Registration](https://sc20.supercomputing.org/attend/register/)
+**Nov 10, 2020**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - now available for on-demand streaming! (SC20 tutorial registration required)
 
 ## Training Documents
 
-* ALCF/ECP UPC++ Webinar, May 2020:
+* ALCF/ECP UPC++ Webinar, May 2020: 
     - [**Tutorial slides**](pubs/ALCF20-UPCXX-tutorial-slides.pdf)
 
 * Self-paced Programmer's Guide:
