@@ -476,17 +476,18 @@ unless you explicitly request an exclusive node allocation.
 
 Stable installs are available through the `upcxx-gpu` environment modules.  A
 wrapper is used to transparently dispatch commands such as `upcxx` to an install
-appropriate to the currently loaded compiler modules.  While these installs do
-not use Cray's `cc` and `CC` wrappers, a loaded `PrgEnv-intel` or `PrgEnv-gnu`
+appropriate to the currently loaded compiler modules.  Since these installs do
+not use Cray's `cc` and `CC` wrappers, a loaded `intel` or `gcc`
 environment module will determine which compiler family is used.  Note there is
-no support for `PrgEnv-cray` on the GPU nodes.
+no support for `cray`, `pgi`, or `nvhpc` compiler families on the GPU nodes.
 
 Due to differences in the environments (installed networking libraries in
 particular) one can *only* load the `upcxx-gpu` environment module on a `cgpu`
 node, *not* on a Cori login node.  This means that compilation of UPC++
 applications to be run on the Cori GPU nodes cannot be done on a login node as
-one would for the Cray XC nodes.  Loading of the `cgpu` and `cuda` environment
-modules are also prerequisites for loading `upcxx-gpu`.
+one would for the Cray XC nodes.  Loading the `cgpu` and  `cuda` environment
+modules, and a compiler environment module, are all prerequisites for loading
+the `upcxx-gpu` environment module.
 
 Since the `upcxx-gpu` environment module can only be run on the `cgpu` nodes,
 compilation is typically done in an interactive session launched using `salloc`.
@@ -504,6 +505,7 @@ Please note that, contrary to all prior examples, the `upcxx` (compile) takes
 place _inside_ the interactive session on the compute nodes.
 
 ```bash
+cori$ module purge
 cori$ module load cgpu
 
 cori$ salloc -N2 -C gpu -p gpu --gpus-per-node=1 -t 10
@@ -515,6 +517,8 @@ salloc: Waiting for resource configuration
 salloc: Nodes cgpu[02,13] are ready for job
 
 cgpu02$ module load cuda
+
+cgpu02$ module load intel
 
 cgpu02$ module load upcxx-gpu
 
