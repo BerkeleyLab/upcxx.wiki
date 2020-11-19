@@ -181,6 +181,17 @@ Hello world from process 3 out of 4 processes
 Hello world from process 1 out of 4 processes
 ```
 
+### Single-node runs on Summit
+
+On a system configured as Summit has been, there are multiple complications
+related to launch of executables compiled for `-network=smp` such that no use
+of `jsrun` (or simple wrappers around it) can provide a satisfactory solution
+in general.  Therefore, the provided installations on Summit do not support
+`-network=smp`.  We recommend that for single-node (shared memory) application
+runs on Summit, one should compile for the default network (ibv).  It is also
+acceptable to use `-network=mpi`, such as may be required for some hybrid
+applications (UPC++ and MPI in the same executable).
+
 ### Using PGI compilers on Summit
 
 By default, the installation of PGI compilers on Summit uses the `libstdc++`
