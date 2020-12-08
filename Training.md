@@ -2,12 +2,13 @@
 
 ## Recent Events
 
-**Nov 10, 2020**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - now available for on-demand streaming! (SC20 tutorial registration required)
+**Nov 10, 2020**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - available to registrants for on-demand streaming through May 2021!
 
 ## Training Documents
 
-* ALCF/ECP UPC++ Webinar, May 2020: 
-    - [**Tutorial slides**](pubs/ALCF20-UPCXX-tutorial-slides.pdf)
+* SC20 UPC++ Tutorial
+    - [**Tutorial slides**](pubs/SC20-UPCXX-tutorial-slides.pdf)
+    - [**Tutorial video and materials**](https://upcxx.lbl.gov/sc20)
 
 * Self-paced Programmer's Guide:
 
@@ -37,12 +38,6 @@ For citation info and other publications, please see [**Publications**](Publicat
 
 ## Video Tutorials from the [UPC++ YouTube Channel](https://upcxx.lbl.gov/youtube) (please subscribe!)
 
-### UPC++ Tutorial with Hands-on Exercises: (December 2019)    
+[![Hands-on Tutorial for UPC++, presented at SC20](img/tutorial-sc20.png)](https://www.youtube.com/watch?v=4xP9ITPhiPM&list=PLnnjACv-CMkGSovWR0YOblOa2ryCoOaPR&index=1 "Play Hands-on Tutorial for UPC++")
+[![Tutorial Materials](img/materials.png)](https://upcxx.lbl.gov/sc20)
 
-[![Hands-on Tutorial for UPC++](img/tutorial-2019-12.png)](http://www.youtube.com/watch?v=_IwyJEL8FOk "Play Hands-on Tutorial for UPC++")
-[![Tutorial Materials](img/materials.png)](https://upcxx.lbl.gov/tutorial-2019-12)
-
-### UPC++ Application Case Studies: (November 2019)
-
-   [![UPC++ Applications: MetaHipMer](img/tutorial-metahipmer.png)](http://www.youtube.com/watch?v=_4Q3qJtXu20 "Play UPC++ Applications: HipMer")
-   [![UPC++ Applications: Sparse Solvers](img/tutorial-sparsesolver.png)](http://www.youtube.com/watch?v=7sMQzKS93bE "Play UPC++ Applications: Sparse Solvers")
