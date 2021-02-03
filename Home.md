@@ -15,7 +15,6 @@
 **Lawrence Berkeley National Laboratory is hiring!**     
 The Computer Languages and System Software Group (CLaSS) in the Computing Research Division at LBNL is recruiting for the following positions:
 
-* CLaSS Group Lead: [upcxx.lbl.gov/class-lead](https://upcxx.lbl.gov/class-lead)
 * C++ Programmer/Software Engineer: [upcxx.lbl.gov/2020-cxx-dev](https://upcxx.lbl.gov/2020-cxx-dev)
 * HPC Application Developer: [upcxx.lbl.gov/2020-hpc-dev](https://upcxx.lbl.gov/2020-hpc-dev)
 
