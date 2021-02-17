@@ -124,7 +124,7 @@ https://doi.org/10.1038/s41598-020-67416-5
 
 * A. Pöppl, M. Bader and S. Baden    
 "[**A UPC++ Actor Library and Its Evaluation on a Shallow Water Proxy Application**](pubs/poppl-upcxx-actor-paw19.pdf)",  
-In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
+In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/PAW-ATM19/indexPAW-ATM19.html)*, November 2019.   
 https://doi.org/10.25344/S43G60    
 [Talk Slides](pubs/poppl-upcxx-actor-paw19-slides.pdf)
 
