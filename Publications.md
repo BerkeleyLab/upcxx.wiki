@@ -112,8 +112,9 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 # UPC++ v1.0 Application Partners: Publications and Presentations #
 
 * M. Bogusz, P. Samfass, A. Pöppl, J. Klinkenberg, M. Bader    
-"[**Evaluation of Multiple HPC Parallelization Frameworks in a Shallow Water Proxy Application with Multi-Rate Local Time Stepping**](https://conferences.computer.org/scwpub/pdfs/PAW-ATM2020-3hAMYwhCnnpHT0m34Bcu1H/545000a027/545000a027.pdf)"    
-In *[2020 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, ([proceedings](https://conferences.computer.org/scwpub/#!/toc/16)) November 2020.   
+"[**Evaluation of Multiple HPC Parallelization Frameworks in a Shallow Water Proxy Application with Multi-Rate Local Time Stepping**](https://ieeexplore.ieee.org/abstract/document/9307099)"    
+In *[2020 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*.    
+https://doi.org/10.1109/PAWATM51920.2020.00008
 
 * August 2020 [**UPC++ User Webinar BoF Slides**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
 
