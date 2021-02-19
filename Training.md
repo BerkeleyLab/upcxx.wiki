@@ -41,3 +41,20 @@ For citation info and other publications, please see [**Publications**](Publicat
 [![Hands-on Tutorial for UPC++, presented at SC20](img/tutorial-sc20.png)](https://www.youtube.com/watch?v=4xP9ITPhiPM&list=PLnnjACv-CMkGSovWR0YOblOa2ryCoOaPR&index=1 "Play Hands-on Tutorial for UPC++")
 [![Tutorial Materials](img/materials.png)](https://upcxx.lbl.gov/sc20)
 
+## Docker container with UPC++
+
+We maintain a Linux [Docker container with UPC++](https://hub.docker.com/r/upcxx/linux-amd64). 
+
+Assuming you have a Linux-compatible Docker environment, you can get a working
+UPC++ environment in seconds with the following command:
+
+```
+#!sh
+
+docker run -it --rm upcxx/linux-amd64
+```
+The UPC++ commands inside the container are `upcxx` (compiler wrapper) and
+`upcxx-run` (run wrapper), and the home directory contains some example codes.
+Note this container is designed for test-driving UPC++ on a single node, and is
+not intended for long-term development or use in production environments.
+
