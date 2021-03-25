@@ -133,7 +133,7 @@ compiler family on Summit).
 
 ### Setting MODULEPATH
 
-Because the UPC\+\+ installation is not yet as well-integrated as on Cori, one
+In order to access the UPC\+\+ installation on Summit, one
 must run `module use /gpfs/alpine/world-shared/csc296/summit/modulefiles` to
 add a non-default directory to the `MODULEPATH` before the UPC\+\+ environment
 modules will be accessible.  We recommend inclusion of this command in ones
@@ -408,7 +408,7 @@ You can optionally specify this explicitly on the compile line with
 
 ### Setting MODULEPATH
 
-Because the UPC\+\+ installation is not yet as well-integrated as on Cori,
+In order to access the UPC\+\+ installation on Theta,
 one must `module use ...` to add a non-default directory to the `MODULEPATH`
 before the UPC\+\+ environment modules will be accessible.  We recommend
 inclusion of the required command in ones `$HOME/.modulerc` to make it
