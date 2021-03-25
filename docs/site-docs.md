@@ -116,10 +116,8 @@ There are two distinct environment modules available for UPC\+\+:
     transparent communication to/from CUDA memory on Summit's GPUs.  The
     default version uses GPUDirect RDMA capabilities of the GPU and NIC on
     Summit to perform GPU memory transfers at a speed comparable to host
-    memory.  The default version currently supports only the `gcc` compiler
-    family.  However, older versions are still available which support both
-    `gcc` and `pgi` at the expense of lacking acceleration for GPU memory
-    transfers.
+    memory.  
+    This module supports the `gcc` and `pgi` compiler families.
   + `upcxx`  
     This module supports the `gcc` and `pgi` compiler families, but lacks
     support for GPU memory kinds.
@@ -360,10 +358,10 @@ described in [README.md](../README.md).  CMake is available on Summit via
 loaded, CMake will additionally require either `CXX=mpicxx` in the environment
 or `-DCMAKE_CXX_COMPILER=mpicxx` on the command line.
 
-### Prototype support for GPUDirect RDMA
+### Support for GPUDirect RDMA
 
 The default version of the `upcxx-cuda` environment module (but not the `upcxx`
-one) includes prototype support for the GPUDirect RDMA (GDR) capabilities of
+one) includes support for the GPUDirect RDMA (GDR) capabilities of
 the GPUs and InfiniBand hardware on Summit.  This enables communication to and
 from GPU memory without use of intermediate buffers in host memory.  This
 delivers significantly faster GPU memory transfers via `upcxx::copy()` than
@@ -661,9 +659,9 @@ network performance.  At this time we strongly advise against changing any
 environment module unless you are certain you know what you are doing.
 (Running `module show upcxx-gpu` on a GPU node will show what it sets).
 
-### Prototype support for GPUDirect RDMA
+### Support for GPUDirect RDMA
 
-The default `upcxx-gpu` environment module includes prototype support for the
+The default `upcxx-gpu` environment module includes support for the
 GPUDirect RDMA (GDR) capabilities of the GPUs and InfiniBand hardware on the
 Cori GPU nodes.  This enables communication to and from GPU memory without use
 of intermediate buffers in host memory.  This delivers significantly faster
