@@ -8,14 +8,14 @@ https://doi.org/10.25344/S4V88H
 [Talk slides](pubs/ipdps19-upcxx-slides.pdf)
 
 * Dan Bonachea, Amir Kamil.  
-"[**UPC++ v1.0 Specification, Revision 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.10.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍367). 30 Oct 2020. 176 pages.      
-http://doi.org/10.25344/S4CS3F
+"[**UPC++ v1.0 Specification, Revision 2021.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2021.3.0.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍388). 31 Mar 2021. 177 pages.      
+https://doi.org/10.25344/S4K881
 
 * John Bachan, Scott B. Baden, Dan Bonachea, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen.    
 "[**UPC++ Programmer's Guide, Revision 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.10.0.pdf)",  
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍368). 30 Oct 2020. 47 pages.      
-http://doi.org/10.25344/S4HG6Q
+https://doi.org/10.25344/S4HG6Q
 
 * John Bachan, Dan Bonachea, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
 "[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)".  
@@ -32,6 +32,9 @@ Berkeley Lab CS Seminar, February 22, 2021.
 * "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](https://sc20.supercomputing.org/presentation/?id=tut107&sess=sess277)",    
 Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC20), Nov 10, 2020.    
 [More information](events/SC20)
+
+* "[**UPC++ Users Interactive Webinar**](events/2020.8.BoF.md)", Aug 26, 2020.    
+[**Slides from the event**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
 
 * "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](pubs/ALCF20-UPCXX-tutorial-slides.pdf)",    
 Argonne Leadership Computing Facility (ALCF) Webinar Series, May 27, 2020.    
