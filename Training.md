@@ -12,11 +12,11 @@
 
 * Self-paced Programmer's Guide:
 
-    - [**UPC++ Programmer's Guide, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.3.0.pdf)
+    - [**UPC++ Programmer's Guide, Revision 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.10.0.pdf)
 
 * Formal Library Specification:
 
-    - [**UPC++ v1.0 Specification, Revision 2020.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.3.0.pdf)
+    - [**UPC++ v1.0 Specification, Revision 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.10.0.pdf)
 
 * Other Useful Documentation:
 
@@ -57,4 +57,3 @@ The UPC++ commands inside the container are `upcxx` (compiler wrapper) and
 `upcxx-run` (run wrapper), and the home directory contains some example codes.
 Note this container is designed for test-driving UPC++ on a single node, and is
 not intended for long-term development or use in production environments.
-
