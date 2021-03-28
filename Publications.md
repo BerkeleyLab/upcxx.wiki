@@ -26,6 +26,9 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ v1.0 Posters and Presentations
 
+* Hargrove, P. "[**Overview of UPC++:  An Asynchronous RMA/RPC Library for  Distributed C++ Applications**](pubs/UPCxx-2021-02-LBL-seminar-slides.pdf)",     
+Berkeley Lab CS Seminar, February 22, 2021.
+
 * "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](https://sc20.supercomputing.org/presentation/?id=tut107&sess=sess277)",    
 Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC20), Nov 10, 2020.    
 [More information](events/SC20)
@@ -99,6 +102,9 @@ Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017
 https://doi.org/10.2172/1398512 https://escholarship.org/uc/item/03b5g0q4
 
 ## GASNet-EX Posters and Presentations
+
+* Bonachea, D. "[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/GASNet-2021-LBL-seminar-slides.pdf)",     
+Berkeley Lab CS Seminar, March 10, 2021.
 
 * "[**GASNet-EX: RMA and Active Message Communication for Exascale Programming Models**](pubs/AHM20-Poster-GASNet-EX.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2020.
