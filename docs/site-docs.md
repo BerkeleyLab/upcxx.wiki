@@ -366,7 +366,7 @@ the GPUs and InfiniBand hardware on Summit.  This enables communication to and
 from GPU memory without use of intermediate buffers in host memory.  This
 delivers significantly faster GPU memory transfers via `upcxx::copy()` than
 previous releases without GDR support.  However, there are currently some outstanding
-[known issues](https://upcxx.lbl.gov/wiki/mk/INSTALL.md#markdown-header-known-problems-with-gdr-accelerated-memory-kinds).
+[known issues](https://upcxx.lbl.gov/wiki/INSTALL.md#markdown-header-known-problems-with-gdr-accelerated-memory-kinds).
 
 The `upcxx-cuda` environment module will initialize your environment with
 settings intended to provide correctness by default, compensating for the known
@@ -480,7 +480,7 @@ at run time.  However, when choosing to do so one should be prepared to detect
 the invalid results which may result if such patterns do occur.
 
 For more details, search for `GASNET_USE_FENCED_PUTS` in the
-(ibv-conduit README)[https://bitbucket.org/berkeleylab/gasnet/raw/master/ibv-conduit/README]
+[ibv-conduit README](https://bitbucket.org/berkeleylab/gasnet/raw/master/ibv-conduit/README)
 
 ------------------------------
 
@@ -667,7 +667,7 @@ Cori GPU nodes.  This enables communication to and from GPU memory without use
 of intermediate buffers in host memory.  This delivers significantly faster
 GPU memory transfers via `upcxx::copy()` than previous releases without GDR
 support.  However, there are currently some outstanding
-[known issues](https://upcxx.lbl.gov/wiki/mk/INSTALL.md#markdown-header-known-problems-with-gdr-accelerated-memory-kinds).
+[known issues](https://upcxx.lbl.gov/wiki/INSTALL.md#markdown-header-known-problems-with-gdr-accelerated-memory-kinds).
 
 The `upcxx-gpu` environment module will initialize your environment with
 settings intended to provide correctness by default, compensating for the known
