@@ -57,3 +57,13 @@ The UPC++ commands inside the container are `upcxx` (compiler wrapper) and
 `upcxx-run` (run wrapper), and the home directory contains some example codes.
 Note this container is designed for test-driving UPC++ on a single node, and is
 not intended for long-term development or use in production environments.
+
+The container above supports the SMP and UDP backends, and does not include an MPI install.
+If you additionally need MPI support, there is also a larger "full" variant of the container that includes both UPC++ and MPI:
+
+```
+#!sh
+
+docker run -it --rm upcxx/linux-amd64-full
+```
+For details on hybrid programming with MPI, see [Mixing UPC++ with MPI](docs/mpi-hybrid.md).
