@@ -59,7 +59,7 @@ Note this container is designed for test-driving UPC++ on a single node, and is
 not intended for long-term development or use in production environments.
 
 The container above supports the SMP and UDP backends, and does not include an MPI install.
-If you additionally need MPI support, there is also a larger "full" variant of the container that includes both UPC++ and MPI:
+If you additionally need MPI support, there is also a larger ["full" variant of the container](https://hub.docker.com/r/upcxx/linux-amd64-full) that includes both UPC++ and MPI:
 
 ```
 #!sh
