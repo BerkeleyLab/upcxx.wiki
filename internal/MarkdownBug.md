@@ -17,8 +17,10 @@ int main() {
 #!C++
 
 int main() {
-  double x;
-  return 0;
+  auto f = []() -> bool { return true; };
+  std::vector<int> a;
+  for (auto &e : a) { }
+  return static_cast<int>(f());
 }
 ```
 
