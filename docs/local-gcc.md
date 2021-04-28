@@ -55,7 +55,7 @@ achieving the same inseparability as the previous option.  The following
 two-line script (with appropriate substitutions for g++ and GXXLIBDIR) should
 work:  
 
-```
+```bash
 #!/bin/sh  
 exec g++ -Wl,-rpath=GXXLIBDIR "$@"  
 ```
