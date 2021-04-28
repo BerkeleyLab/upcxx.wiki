@@ -61,7 +61,7 @@ Then to launch just use the upcxx-run script. Let me know if you run into proble
 
 10Q. How can I alter GASNET and UPC++ configuration/compilation process and how, for example, to enable debugging output?
 
-10A. Pplease see the INSTALL.md file at
+10A. Please see the INSTALL.md file at
 
 [https://bitbucket.org/berkeleylab/upcxx/wiki/INSTALL](https://bitbucket.org/berkeleylab/upcxx/wiki/INSTALL)
 
@@ -87,11 +87,11 @@ Then to launch just use the upcxx-run script. Let me know if you run into proble
 
 
  b. *mpirun* (possibly invoked from *upcxx-run*) - uses MPI for job spawn ONLY, then IBV for communication
- 
-    * This requires UPC++/GASNet was configured, built and installed with MPI support (usually by setting `CXX=mpicxx`)
-    * Also requires that (non-GASNet) MPI programs spawn correctly via *mpirun* (and any MPI-implementation-specific tweaking required to make that work)
-    * It's also best to use TCP-based MPI if possible for this purpose, to prevent the MPI library from consuming IBV resources that won't be used by the app. There is more info on that topic in this document: [https://gasnet.lbl.gov/dist/other/mpi-spawner/README](https://gasnet.lbl.gov/dist/other/mpi-spawner/README)
-    * *mpirun* often has the -v option to provide spawn status for troubleshooting
+
+   * This requires UPC++/GASNet was configured, built and installed with MPI support (usually by setting `CXX=mpicxx`)
+   * Also requires that (non-GASNet) MPI programs spawn correctly via *mpirun* (and any MPI-implementation-specific tweaking required to make that work)
+   * It's also best to use TCP-based MPI if possible for this purpose, to prevent the MPI library from consuming IBV resources that won't be used by the app. There is more info on that topic in this document: [https://gasnet.lbl.gov/dist/other/mpi-spawner/README](https://gasnet.lbl.gov/dist/other/mpi-spawner/README)
+   * *mpirun* often has the -v option to provide spawn status for troubleshooting
 
  c. PMI spawning.
  
@@ -104,8 +104,7 @@ Then to launch just use the upcxx-run script. Let me know if you run into proble
 14A. The best means of core-binding is system-specific. Parallel job spawners such as SLURM `srun` and IBM `jsrun` have options to control core binding as part of parallel process launch, and on systems with those spawners that's usually the best place to start. This might mean a trial run with `upcxx-run -show` to get the necessary "starting point" for envvars and spawner command, before manually adding some core-binding options. Failing those, tools like hwloc's `hwloc-bind` can be invoked as a wrapper around your application to achieve specific binding, although it might require some scripting trickery to bind different ranks to distinct resources.
 
 Either way on a system with the `hwloc` package installed, you can programmatically verify cores were bound as expected using code like the following, which prints the current core binding to stdout:
-```
-#!C++
+```C++
   std::string s("echo ");
   s += std::to_string(upcxx::rank_me()) + ": `hwloc-bind --get`";
   system(s.c_str());
@@ -120,8 +119,7 @@ If you think same-process/loopback RPCs comprise a significant fraction of your 
 So if the RPC arguments are large (e.g., a large `upcxx::view`) or otherwise expensive to serialize (e.g., lots of `std::string` or other containers requiring individual fine-grained allocations), and/or are called with very high frequency, then you might consider converting a loopback RPC into a direct function call, ideally passing the arguments by reference (assuming the callback can safely share the input argument data without copying it). Such a transformation would be prohibited by the library API semantics (i.e., because it's not transparent), but a user with knowledge of the application and callback semantics could do it safely in many circumstances and potentially get a big win under the right circumstances.
 
 Q. I ran the following program on my cluster and the output arrived in an unexpected order. Does this mean barrier is broken?
-```
-#!C++
+```C++
 printf("Hello world from rank %d\n", upcxx::rank_me());
 fflush(stdout);
 upcxx::barrier();
