@@ -26,6 +26,9 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ v1.0 Posters and Presentations
 
+* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM21-Poster-Pagoda.pdf)",     
+Poster at Exascale Computing Project (ECP) Annual Meeting, April 2021.
+
 * Hargrove, P. "[**Overview of UPC++:  An Asynchronous RMA/RPC Library for  Distributed C++ Applications**](pubs/UPCxx-2021-02-LBL-seminar-slides.pdf)",     
 Berkeley Lab CS Seminar, February 22, 2021.
 
