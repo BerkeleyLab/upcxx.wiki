@@ -123,6 +123,10 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 # UPC++ v1.0 Application Partners: Publications and Presentations #
 
+* M. Moses, S. Hofmeyr, J. Cannon, A. Andrews, R. Gridley, M. Hinga, K. Leyba, A. Pribisova, V. Surjadidjaja, H. Tasnim, S. Forrest    
+"[**Spatially distributed infection increases viral load in a computational model of SARS-CoV-2 lung infection**](https://www.biorxiv.org/content/10.1101/2021.05.19.444569)"    
+https://doi.org/10.1101/2021.05.19.444569
+
 * M. Bogusz, P. Samfass, A. Pöppl, J. Klinkenberg, M. Bader    
 "[**Evaluation of Multiple HPC Parallelization Frameworks in a Shallow Water Proxy Application with Multi-Rate Local Time Stepping**](https://ieeexplore.ieee.org/abstract/document/9307099)"    
 In *[2020 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*.    
