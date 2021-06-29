@@ -9,19 +9,20 @@
 
 2Q. I have defined some types that are not trivially copyable (they contain std containers) and thus they need to be serialized. In MPI I could do that easily with implementing serialize method for each class. upcxx specification says that I should be able to do the same, but when I try to rget an instance of my class, static_assert for TriviallySerializable concept fails. Does upcxx support boost::serialization, or is it just a documented, but not suppported feature? 
 
-2A. We intend to support boost serialization eventually, but this has yet to be implemented. Since the error you are getting refers to TriviallySerializable, the operation you are attempting will likely *never* support the serialization you seek. Operations which are intended to be accelerated by network RMA hardware (such as rput, rget) can only move flat byte sequences, hence we assert the type given can be meaningfully moved that way. RPC's are not restricted in the types they transmit since the CPU is always involved, and we do indeed accept and serialize many std containers (though this is largely undocumented) when given as RPC arguments. But, that does not mean your serializable types will work as RPC arguments. Beware though, I believe the latest release had a serious bug which broke much of std container support. If you want to attempt this perhaps try the v2017.9.0 release.
+2A. The error you are getting refers to TriviallySerializable, the operation you are attempting will likely *never* support the serialization you seek. Operations which are intended to be accelerated by network RMA hardware (such as rput, rget) can only move flat byte sequences, hence we assert the type given can be meaningfully moved that way. RPC's are not restricted in the types they transmit since the CPU is always involved, and we do indeed accept and serialize most std containers when given as RPC arguments. There are also now interfaces for defining custom serialization on your own types for use with RPC (see the spec for details). 
 
 3Q.  Is a rank a thread or a process? Are they created using Pthreads or Linux system call fork()? If each rank is a process, and I run UPC++ in some machine which has security enforced (accessing another process's memory is not allowed), does UPC++ crash when one rank tries to access the memory of another rank? 
 
-3A. Like MPI, a rank is a process. How they are created is platform dependent, but you can count on fork() being a popular case for non-supercomputers. Typically, UPC++ processes use process shared memory (POSIX shm_***) to communicate. If that isn't available, there is an alternate configuration which will use UDP sockets (not a high performance implementation though).
+3A. Like MPI, a rank is a process. How they are created is platform dependent, but you can count on fork() being a popular case for non-supercomputers. Typically, UPC++ processes use process shared memory (POSIX shm_***) to communicate within a node. Several other OS-level shared memory bypass mechanisms are also supported - see [GASNet documentation on "GASNet inter-Process SHared Memory (PSHM)"](https://gasnet.lbl.gov/dist/README) for details.
 
 4Q. How do I launch a  UPC++ program on multiple nodes, and particularly in the case when the nodes are connected by IB?
 
-4A.  The UPC++ install script should autodetect the availability of infiniband (done during a step called "configuring gasnet"). To build a program to run over infiniband, make sure that:
+4A.  The UPC++ configure script should autodetect the availability of infiniband (done during a step called "configuring gasnet"). To build a program to run over infiniband, make sure that:
 
- -  `CXX=mpicxx` is in your environment when calling the install script.
- - `UPCXX_GASNET_CONDUIT=ibv` is in your environment when calling the upcxx-meta scripts that produce compiler flags.
-Then to launch just use the upcxx-run script. Let me know if you run into problems.
+ -  `CXX=mpicxx` is in your environment when calling the configure script.
+ - Compile your program using `upcxx -network=ibv`
+
+Then to launch just use the `upcxx-run` script. 
 
 5Q. When I conjoin futures using when_all(), it appers that progress will  made on only when wait() is called and that the operations complete in an arbitrary order.  In what order do the operations complete? Why do the conjoined operations complete in less time than an explicity serial ordering?  Is there a possilbity of a race condition? Does each future-bearing operation execute in its own thread.
 
