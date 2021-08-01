@@ -19,7 +19,7 @@ https://doi.org/10.25344/S4HG6Q
 
 * John Bachan, Dan Bonachea, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
 "[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)".  
-In *[PAW17: Second Annual PGAS Applications Workshop](http://sourceryinstitute.github.io/PAW/)*, November 12-17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages.  
+In *[PAW17: Second Annual PGAS Applications Workshop](https://go.lbl.gov/paw17)*, November 12-17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages.  
 https://doi.org/10.1145/3144779.3169108
 
 * [Older revisions of the UPC++ v1.0 Specification and Programmer's Guide](https://bitbucket.org/berkeleylab/upcxx/downloads/)
@@ -92,13 +92,13 @@ https://doi.org/10.25344/S4QP4W
 * Hargrove P, Bonachea D.  
 "[**Efficient Active Message RMA in GASNet Using a Target-Side Reassembly Protocol (Extended Abstract)**](pubs/GASNet_PAW-ATM19.pdf)"    
 Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍238).  
-In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*, November 2019.   
+In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm19)*, November 2019.   
 https://doi.org/10.25344/S4PC7M    
 [Talk Slides](pubs/GASNet_PAW-ATM19_Slides.pdf)
 
 * Hargrove P, Bonachea D.  
 "[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/PAW-ATM18_GASNet-EX.pdf)"  
-In *[2018 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)](https://sourceryinstitute.github.io/PAW/PAW-ATM18/indexPAW-ATM18.html)*, November 2018.  
+In *[2018 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)](https://go.lbl.gov/paw-atm18)*, November 2018.  
 https://doi.org/10.1109/PAW-ATM.2018.00008  
 [Talk Slides](pubs/PAW-ATM18_GASNet-EX_Slides.pdf)
 
@@ -129,7 +129,7 @@ https://doi.org/10.1101/2021.05.19.444569
 
 * M. Bogusz, P. Samfass, A. Pöppl, J. Klinkenberg, M. Bader    
 "[**Evaluation of Multiple HPC Parallelization Frameworks in a Shallow Water Proxy Application with Multi-Rate Local Time Stepping**](https://ieeexplore.ieee.org/abstract/document/9307099)"    
-In *[2020 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/)*.    
+In *[2020 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm20)*.    
 https://doi.org/10.1109/PAWATM51920.2020.00008
 
 * August 2020 [**UPC++ User Webinar BoF Slides**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
@@ -140,7 +140,7 @@ https://doi.org/10.1038/s41598-020-67416-5
 
 * A. Pöppl, M. Bader and S. Baden    
 "[**A UPC++ Actor Library and Its Evaluation on a Shallow Water Proxy Application**](pubs/poppl-upcxx-actor-paw19.pdf)",  
-In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://sourceryinstitute.github.io/PAW/PAW-ATM19/indexPAW-ATM19.html)*, November 2019.   
+In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm19)*, November 2019.   
 https://doi.org/10.25344/S43G60    
 [Talk Slides](pubs/poppl-upcxx-actor-paw19-slides.pdf)
 
