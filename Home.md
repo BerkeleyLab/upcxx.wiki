@@ -2,7 +2,7 @@
 
 ### NEWS:
 
-**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://upcxx.lbl.gov/sc21) - Register now for this Mon afternoon tutorial at SC21!
+**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://go.lbl.gov/sc21) - Register now for this Mon afternoon tutorial at SC21!
 
 **Mar 30, 2021**: A new UPC++ 2021.3.0 release is now available for download!
 
