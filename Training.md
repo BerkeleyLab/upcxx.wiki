@@ -1,8 +1,8 @@
 # [UPC++ v1.0](Home) Training Materials
 
-## Recent Events
+## Upcoming Events
 
-**Nov 10, 2020**: [UPC++ Tutorial at SC20](https://upcxx.lbl.gov/sc20) - now available for on-demand streaming!
+**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://upcxx.lbl.gov/sc21) - Register now for this Mon afternoon tutorial at SC21!
 
 ## Training Documents
 
