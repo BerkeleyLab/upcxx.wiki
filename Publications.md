@@ -1,5 +1,7 @@
 # UPC++ v1.0 Publications #
-Please use the following information for citations: ([BibTeX file](pagoda.bib))
+
+## UPC++ Primary Publications and Documents ([BibTeX file](pagoda.bib))
+Please use the following information for citations:
 
 * John Bachan, Scott B. Baden, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Dan Bonachea, Paul H. Hargrove, Hadia Ahmed.  
 "[**UPC++: A High-Performance Communication Framework for Asynchronous Computation**](pubs/ipdps19-upcxx.pdf)",  
@@ -17,14 +19,21 @@ https://doi.org/10.25344/S4K881
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍368). 30 Oct 2020. 47 pages.      
 https://doi.org/10.25344/S4HG6Q
 
+* [Older revisions of the UPC++ v1.0 Specification and Programmer's Guide](https://bitbucket.org/berkeleylab/upcxx/downloads/)
+
+## UPC++ Other Publications
+
+* Dan Bonachea.     
+"[**UPC++ as_eager Working Group Draft, Revision 2020.6.2**](pubs/upcxx-as_eager-2020.6.2.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001416). 9 Aug 2021. 10 pages.     
+https://doi.org/10.25344/S4FK5R
+
 * John Bachan, Dan Bonachea, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Scott B. Baden.  
 "[**The UPC++ PGAS library for Exascale Computing: Extended Abstract**](pubs/paws17-RC4.pdf)".  
 In *[PAW17: Second Annual PGAS Applications Workshop](https://go.lbl.gov/paw17)*, November 12-17, 2017, Denver, CO, USA. ACM, New York, NY, USA, 4 pages.  
 https://doi.org/10.1145/3144779.3169108
 
-* [Older revisions of the UPC++ v1.0 Specification and Programmer's Guide](https://bitbucket.org/berkeleylab/upcxx/downloads/)
-
-## UPC++ v1.0 Posters and Presentations
+## UPC++ Posters and Presentations
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM21-Poster-Pagoda.pdf)",     
 Poster at Exascale Computing Project (ECP) Annual Meeting, April 2021.
