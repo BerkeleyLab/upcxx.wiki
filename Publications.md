@@ -11,12 +11,12 @@ https://doi.org/10.25344/S4V88H
 
 * Dan Bonachea, Amir Kamil.  
 "[**UPC++ v1.0 Specification, Revision 2021.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2021.3.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍388). 31 Mar 2021. 177 pages.      
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001388). 31 Mar 2021. 177 pages.      
 https://doi.org/10.25344/S4K881
 
 * John Bachan, Scott B. Baden, Dan Bonachea, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen.    
 "[**UPC++ Programmer's Guide, Revision 2020.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.10.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍368). 30 Oct 2020. 47 pages.      
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001368). 30 Oct 2020. 47 pages.      
 https://doi.org/10.25344/S4HG6Q
 
 * [Older revisions of the UPC++ v1.0 Specification and Programmer's Guide](https://bitbucket.org/berkeleylab/upcxx/downloads/)
@@ -93,14 +93,14 @@ Also see the [complete GASNet publication list](https://gasnet.lbl.gov/#publicat
 
 * Bonachea D, Hargrove P.  
 "[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/gasnet-ex-lcpc18-6da6911-tech.pdf)",  
-Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍174). Sep 2018.  
+Lawrence Berkeley National Laboratory Technical Report (LBNL-2001174). Sep 2018.  
 Languages and Compilers for Parallel Computing (LCPC'18).  
 https://doi.org/10.25344/S4QP4W  
 [Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
 
 * Hargrove P, Bonachea D.  
 "[**Efficient Active Message RMA in GASNet Using a Target-Side Reassembly Protocol (Extended Abstract)**](pubs/GASNet_PAW-ATM19.pdf)"    
-Lawrence Berkeley National Laboratory Technical Report (LBNL-2001‍238).  
+Lawrence Berkeley National Laboratory Technical Report (LBNL-2001238).  
 In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm19)*, November 2019.   
 https://doi.org/10.25344/S4PC7M    
 [Talk Slides](pubs/GASNet_PAW-ATM19_Slides.pdf)
@@ -113,7 +113,7 @@ https://doi.org/10.1109/PAW-ATM.2018.00008
 
 * Bonachea D, Hargrove P.  
 "[**GASNet Specification, v1.8.1**](pubs/GASNet-1.8.1.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001‍064). 31 Aug 2017. 36 pages.  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001064). 31 Aug 2017. 36 pages.  
 https://doi.org/10.2172/1398512 https://escholarship.org/uc/item/03b5g0q4
 
 ## GASNet-EX Posters and Presentations
