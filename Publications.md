@@ -87,7 +87,7 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017.
 
 ## [UPC++ v0.1 Publications](https://bitbucket.org/pagoda-archive/legacy-upcpp/wiki/Publications) ##
 
-# GASNet / GASNet-EX : Selected Publications and Presentations #
+# GASNet / GASNet-EX : Selected Publications and Presentations ([BibTeX file](pagoda.bib))
 [GASNet-EX](https://gasnet.lbl.gov) is the communications runtime used by UPC++.     
 Also see the [complete GASNet publication list](https://gasnet.lbl.gov/#publications)
 
