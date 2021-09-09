@@ -9,10 +9,11 @@
 A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
 
 **Lawrence Berkeley National Laboratory is hiring!**     
-The Computer Languages and System Software Group (CLaSS) in the Computing Research Division at LBNL is recruiting for the following positions:
+The [Computer Languages and System Software (CLaSS) Group](https://crd.lbl.gov/class) 
+at LBNL is recruiting for the following positions:
 
-* C++ Programmer/Software Engineer: [upcxx.lbl.gov/2020-cxx-dev](https://upcxx.lbl.gov/2020-cxx-dev)
-* HPC Application Developer: [upcxx.lbl.gov/2020-hpc-dev](https://upcxx.lbl.gov/2020-hpc-dev)
+* HPC Application Developer: [go.lbl.gov/pagoda-hpc-dev](https://go.lbl.gov/pagoda-hpc-dev)
+* C++ Programmer/Software Engineer: [go.lbl.gov/pagoda-cxx-dev](https://go.lbl.gov/pagoda-cxx-dev)
 
 ------------
 
