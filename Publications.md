@@ -23,6 +23,16 @@ https://doi.org/10.25344/S4HG6Q
 
 ## UPC++ Other Publications
 
+* Dan Bonachea, Amir Kamil.  
+"**Optimization of Asynchronous Communication Operations through Eager Notifications**" (to appear),  
+In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)*, St. Louis, MO, Nov 2021. 10 pages.   
+https://doi.org/10.25344/S42C71   
+
+* Daniel Waters, Colin A. MacLean, Dan Bonachea, Paul H. Hargrove.  
+"**Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation (Extended Abstract)**" (to appear),  
+In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)* St. Louis, MO, Nov 2021. 5 pages.    
+http://doi.org/10.25344/S4630V   
+
 * Dan Bonachea.     
 "[**UPC++ as_eager Working Group Draft, Revision 2020.6.2**](pubs/upcxx-as_eager-2020.6.2.pdf)",  
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001416). 9 Aug 2021. 10 pages.     
