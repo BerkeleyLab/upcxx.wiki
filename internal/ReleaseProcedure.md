@@ -31,8 +31,9 @@
     `git remote update`  
     `git checkout master`   
     `git pull --ff-only`  
-    `git merge --no-ff -m 'Merge develop for 2017.9.0 release' origin/develop`    
+    `git merge --no-ff --no-log -m 'Merge develop for 2017.9.0 release' origin/develop`    
     (push to a private fork on BitBucket or inspect locally with git log)    
+    `--no-log` **ensures we don't get spurious issue tracker updates from issues mentioned in the auto-generated log**     
     `git push origin master`  
 1. Ask an ADMIN to revoke WRITE access to the 'master' branch
 1. TAG master (updating version below)  
