@@ -15,7 +15,7 @@ Lawrence Berkeley National Laboratory Tech Report (LBNL-2001425). 30 Sep 2021. 1
 https://doi.org/10.25344/S4XK53
 
 * John Bachan, Scott B. Baden, Dan Bonachea, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Daniel Waters.    
-"[**UPC++ Programmer's Guide, Revision 2021.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2021.9.0.pdf)",  
+"[**UPC++ v1.0 Programmer's Guide, Revision 2021.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2021.9.0.pdf)",  
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001424). 30 Sep 2021. 53 pages.      
 https://doi.org/10.25344/S4SW2T
 
