@@ -147,3 +147,34 @@ If your alternative is to send those elements in a container like a `std::vector
 If your alternative is to send each element as an individual unboxed RPC argument, that might be comparable to a view for a *very* small number of elements. But the view should quickly win once you amortize the extra 8 bytes on-the-wire and reap the efficiency benefit of passing the arguments to the callback function via pointer indirection instead of forcing the compiler to copy/move each element to the program stack (beyond the point where they all fit in registers).
 
 ---
+
+Q. Is there a UPC++ equivalent to MPI_COMM_SELF?
+
+A. UPC++ provides built-in teams for the entire job (`upcxx::world()`) and for the processes co-located on the same physical node (`upcxx::local_team()`). There is no built-in singleton team for the calling process, but it's easy to construct one using `team::create()`. For example:
+
+```c++
+#include <upcxx/upcxx.hpp>
+
+upcxx::team *team_self_p;
+inline upcxx::team &self() { return *team_self_p; }
+
+int main() {
+   upcxx::init();
+   int world_rank = upcxx::rank_me();
+   // setup a self-team:
+   team_self_p = new upcxx::team(upcxx::world().create(std::vector<int>{world_rank})); 
+
+   // use the new team
+   UPCXX_ASSERT(self().rank_me() == 0);
+   UPCXX_ASSERT(self().rank_n() == 1);
+   upcxx::barrier(self());
+   upcxx::dist_object<int> dobj(world_rank, self());
+   UPCXX_ASSERT(dobj.fetch(0).wait() == world_rank);
+
+   // cleanup (optional)
+   self().destroy();
+   delete team_self_p;
+
+   upcxx::finalize();
+}
+```
