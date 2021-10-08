@@ -55,7 +55,7 @@ So if the RPC arguments are large (e.g., a large `upcxx::view`) or otherwise exp
 
 ---
 
-## Serialization
+# Serialization
 
 ### How should I handle serialization of user-defined classes?
 
@@ -81,7 +81,7 @@ If your alternative is to send each element as an individual unboxed RPC argumen
 
 ---
 
-## Job Layout and Launch
+# Job Layout and Launch
 
 ### Is a UPC++ rank a thread or a process? How does UPC++ allow one rank tries to directly access the memory of another rank? 
 
@@ -153,7 +153,7 @@ For more details about job spawning see [this guide section](https://upcxx.lbl.g
 
 
 ---
-## Teams and Collectives
+# Teams and Collectives
 
 ### I ran the following program on my cluster and the output arrived in an unexpected order. Does this mean barrier is broken?
 ```C++
