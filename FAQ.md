@@ -44,8 +44,16 @@ A. No. UPC++ provides per-operation completions to this end. See [this guide sec
 
 ---
 
+Q. When I send a lambda expression to RPC, can I safely use lambda captures?
+
+A. The short answer is: NEVER use by-reference lambda captures for RPC, and by-value captures are ONLY safe if the types are TriviallySerializable (TriviallyCopyable). 
+See [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#rpc-and-lambda-captures) for more details.
+
+---
+
 Q. Are UPC++ futures thread-safe?
-A. No.
+
+A. No. See [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#personas) for more details.
 
 ---
 
@@ -55,7 +63,7 @@ A.  See [docs/debugging](docs/debugging.md) for tips on debugging UPC++ codes.
 
 ---
 
-Q. Can a UPC++ program dyanmically add more processes?
+Q. Can a UPC++ program dynamically add more processes?
 
 A. Like MPI and other SPMD models, the maximum amount of potential parallelism has to be specified at job launch. Dynamically asking for more processes to join the job is not possible, but asking for more than you need up front and "waking" them dynamically is doable. Consider having all but rank=0 spinning in a loop on `upcxx::progress().` When rank 0 wants to offload work to rank 1, it can send an rpc which could kick it out of its spin loop to do real work.
 
@@ -140,7 +148,8 @@ So if you launch communication from RPC callback context you need to use UPC++'s
 
 Q. How does the efficiency of passing a `upcxx::view<T>` argument to RPC compare to other mechanisms for passing the same TriviallySerializable `T` elements to an RPC callback?
 
-A. A `view` argument over a TriviallySerializable type adds 8 bytes of serialized data payload to store the number of elements. Aside from that there are no additional overheads to using a `view`. There are no incremental costs associated with direct access to the network buffer from the RPC callback at the target.
+A. [Background info on view-based serialization](https://upcxx.lbl.gov/docs/html/guide.html#view-based-serialization). 
+A `view` argument over a TriviallySerializable type adds 8 bytes of serialized data payload to store the number of elements. Aside from that there are no additional overheads to using a `view`. There are no incremental costs associated with direct access to the network buffer from the RPC callback at the target.
 
 If your alternative is to send those elements in a container like a `std::vector`, `std::list`, `std::set`, etc those also all add 8 bytes of element count in the serialized representation (`std::array` notably does not, as the element count is static info), but these containers all also add additional element data copies and allocation calls to construct the container at the target. So a view should never be worse than a container over the same elements, and can be significantly better.
 
@@ -150,7 +159,7 @@ If your alternative is to send each element as an individual unboxed RPC argumen
 
 Q. Is there a UPC++ equivalent to MPI_COMM_SELF?
 
-A. UPC++ provides built-in teams for the entire job (`upcxx::world()`) and for the processes co-located on the same physical node (`upcxx::local_team()`). There is no built-in singleton team for the calling process, but it's easy to construct one using `team::create()`. For example:
+A. UPC++ provides built-in teams for the entire job (`upcxx::world()`) and for the processes co-located on the same physical node (`upcxx::local_team()`). There is no built-in singleton team for the calling process, but it's easy to construct one using `team::create()` -- see example below. For more info on teams, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#teams).
 
 ```c++
 #include <upcxx/upcxx.hpp>
