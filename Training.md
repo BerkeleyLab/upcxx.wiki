@@ -6,23 +6,25 @@
 
 ## Training Documents
 
-* SC20 UPC++ Tutorial
-    - [**Tutorial slides**](pubs/SC20-UPCXX-tutorial-slides.pdf)
-    - [**Tutorial video and materials**](https://upcxx.lbl.gov/sc20)
 
 * Self-paced Programmer's Guide:
 
-    - [**UPC++ Programmer's Guide**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.10.0.pdf)
+    - [**UPC++ Programmer's Guide (HTML/web format)**](https://upcxx.lbl.gov/docs/html/guide.html)    [**(PDF format)**](https://bitbucket.org/berkeleylab/upcxx/raw/master/docs/guide.pdf)
 
 * Formal Library Specification:
 
-    - [**UPC++ v1.0 Specification, Revision 2021.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2021.3.0.pdf)
+    - [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/raw/master/docs/spec.pdf)
+
+* SC20 UPC++ Tutorial
+    - [**Tutorial slides**](pubs/SC20-UPCXX-tutorial-slides.pdf)
+    - [**Tutorial video and materials**](https://upcxx.lbl.gov/sc20)
 
 * Other Useful Documentation:
 
     - [**Basic compile and command-line instructions (README)**](README.md)
     - [**Using UPC++ on NERSC cori, OLCF summit, and ALCF theta**](docs/site-docs)
     - [**Debugging UPC++ programs**](docs/debugging.md)
+    - [**Frequently Asked Questions (FAQ)**](FAQ)
     - [**Mixing UPC++ with MPI**](docs/mpi-hybrid.md)
     - [**Mixing UPC++ with UPC**](docs/upc-hybrid.md)
     - [**Using UPC++ with oversubscribed cores**](docs/oversubscription.md)
