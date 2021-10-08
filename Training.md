@@ -48,9 +48,7 @@ We maintain a Linux [Docker container with UPC++](https://hub.docker.com/r/upcxx
 Assuming you have a Linux-compatible Docker environment, you can get a working
 UPC++ environment in seconds with the following command:
 
-```
-#!sh
-
+```bash
 docker run -it --rm upcxx/linux-amd64
 ```
 The UPC++ commands inside the container are `upcxx` (compiler wrapper) and
@@ -61,9 +59,7 @@ not intended for long-term development or use in production environments.
 The container above supports the SMP and UDP backends, and does not include an MPI install.
 If you additionally need MPI support, there is also a larger ["full" variant of the container](https://hub.docker.com/r/upcxx/linux-amd64-full) that includes both UPC++ and MPI:
 
-```
-#!sh
-
+```bash
 docker run -it --rm upcxx/linux-amd64-full
 ```
 For details on hybrid programming with MPI, see [Mixing UPC++ with MPI](docs/mpi-hybrid.md).
