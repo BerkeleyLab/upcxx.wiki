@@ -131,6 +131,11 @@ https://doi.org/10.2172/1398512 https://escholarship.org/uc/item/03b5g0q4
 * Bonachea, D. "[**GASNet-EX: A High-Performance, Portable Communication Library for Exascale**](pubs/GASNet-2021-LBL-seminar-slides.pdf)",     
 Berkeley Lab CS Seminar, March 10, 2021.
 
+* Hargrove P., Bonachea D., MacLean C., Waters, D.     
+"**GASNet-EX Memory Kinds: Support for Device Memory in PGAS Programming Models**" (to appear),    
+Research Poster at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC21). Nov 2021.    
+http://doi.org/10.25344/S4P306
+
 * "[**GASNet-EX: RMA and Active Message Communication for Exascale Programming Models**](pubs/AHM20-Poster-GASNet-EX.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2020.
 
