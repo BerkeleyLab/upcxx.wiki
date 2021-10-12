@@ -91,7 +91,7 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
 Notable applications/kernels/frameworks using UPC++:
 
-* [HipMer](https://sourceforge.net/projects/hipmer): An Extreme-Scale De Novo Genome Assembler, developed by the ECP [ExaBiome Project](https://sites.google.com/lbl.gov/exabiome/)
+* [HipMer](https://go.lbl.gov/hipmer) and [MetaHipMer 2](https://go.lbl.gov/mhm2): Extreme-Scale De Novo Genome Assemblers, developed by the ECP [ExaBiome Project](https://sites.google.com/lbl.gov/exabiome/)
 * [SIMCoV](https://github.com/AdaptiveComputationLab/simcov): 3-D agent-based cellular-level model of COVID-19 viral progression in human lungs
 * [symPACK](https://upcxx.lbl.gov/symPACK): A sparse symmetric matrix direct linear solver
 * [mel-upx](https://github.com/Exa-Graph/mel-upx): Implements half-approximate graph matching ([BoF slides](https://drive.google.com/file/d/19Qza3HKdh-svkrJBZOKUuiPh9lmfVEqT)), developed by the ECP [ExaGraph Co-Design Center](https://sites.google.com/lbl.gov/exagraph/). 
