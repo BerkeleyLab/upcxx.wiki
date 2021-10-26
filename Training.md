@@ -41,7 +41,7 @@ For citation info and other publications, please see [**Publications**](Publicat
 ## Video Tutorials from the [UPC++ YouTube Channel](https://upcxx.lbl.gov/youtube) (please subscribe!)
 
 [![Hands-on Tutorial for UPC++, presented at SC20](img/tutorial-sc20.png)](https://www.youtube.com/watch?v=4xP9ITPhiPM&list=PLnnjACv-CMkGSovWR0YOblOa2ryCoOaPR&index=1 "Play Hands-on Tutorial for UPC++")
-[![Tutorial Materials](img/materials.png)](https://upcxx.lbl.gov/sc20)
+[![Tutorial Materials](img/materials.png)](events/SC20)
 
 ## Docker container with UPC++
 
