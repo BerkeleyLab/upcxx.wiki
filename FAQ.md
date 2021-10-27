@@ -81,6 +81,35 @@ If your alternative is to send each element as an individual unboxed RPC argumen
 
 ---
 
+# RMA
+
+### What are the benefits of using `upcxx::rput` and `upcxx::rget` RMA communication?
+
+The main benefits are:
+
+1. The data transfer is performed in a **zero-copy** manner on most HPC-relevant hardware (e.g. Cray networks or InfiniBand). Fewer payload copies means less CPU overheads tied up in communication, and these costs are especially relevant when the payload is large.
+2. On HPC-relevant hardware, the transfer is **one-sided** down to the hardware level. Specifically, the data transfer is offloaded to the network hardware on the remote end, meaning there are no communication delays associated with involvement of the remote CPU.
+
+These same benefits also apply to `upcxx::copy` when applied to host memory or device memory with native memory kinds support.
+
+### Are data transfers still one-sided when using RMA with remote completion?
+
+Yes, with a caveat. UPC++ allows RMA transfers (`rput` and `copy`) to request target-side remote completion notification, sometimes known as "signaling put". This feature is described in [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#remote-completions).
+
+Here's a simple example:
+```c++
+double *lp_src = ...;
+global_ptr<double> gp_dst = ...;
+upcxx::rput(lp_src, gp_dst, count, 
+            remote_cx::as_rpc([](t1 f1, t2 f2){ ... }, a1, a2));
+```
+
+The RMA data payload transfer (from `lp_src` to `gp_dst`) remains fully one-sided and zero-copy using RDMA hardware on networks that provide that capability (eg. Cray Aries and InfiniBand).
+
+The RPC arguments (`a1`, `a2` and the lambda itself) are subject to serialization semantics, so that part of the payload is not zero-copy; however in a well-written application this is typically small (under a few cache lines) so the extra copies are irrelevant to performance. Also as usual, the RPC callback will not execute until the target process enters UPC++ user-level progress.
+
+---
+
 # Job Layout and Launch
 
 ### Is a UPC++ rank a thread or a process? How does UPC++ allow one rank tries to directly access the memory of another rank? 
