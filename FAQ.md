@@ -28,7 +28,7 @@ Futures progress sequentially *on the calling thread* and in unspecified order. 
 
 ---
 
-# RPC
+# Remote Procedure Call (RPC)
 
 ### When I send a lambda expression to RPC, can I safely use lambda captures?
 
@@ -81,7 +81,7 @@ If your alternative is to send each element as an individual unboxed RPC argumen
 
 ---
 
-# RMA
+# Remote Memory Access (RMA)
 
 ### What are the benefits of using `upcxx::rput` and `upcxx::rget` RMA communication?
 
