@@ -122,9 +122,9 @@ The RPC arguments (`a1`, `a2` and the lambda itself) are subject to serializatio
 
 ### What happens if there are conflicting RMA accesses to the same memory location?
 
-If two or more RMA operations concurrently access the same memory location with no intervening synchronization and at least one of them is a write/put, that constitutes a data race, just like in shared-memory programming. An RMA data race is not immediately fatal, but any values returned and/or deposited in memory will be indeterminate, ie potentially garbage. Well-written programs should use synchronization to avoid data races.
+If two or more non-atomic RMA operations concurrently access the same shared memory location with no intervening synchronization and at least one of them is a write/put, that constitutes a data race, just like in thread-style programming. This property holds whether the accesses are performed via RMA function calls (e.g. `upcxx::rput`) or via deference operations on raw C++ pointers by a process local to the shared memory. An RMA data race is not immediately fatal, but any values returned and/or deposited in memory will be indeterminate, i.e. potentially garbage. Well-written programs should use synchronization to avoid data races.
 
-UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/guide.html#atomics) that guarantee atomicity in the presence of conflicting RMAs to locations in shared memory. These can be used in ways analogous to atomic operations in shared-memory programming to ensure deterministically correct behavior.
+UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/guide.html#atomics) that guarantee atomicity in the presence of conflicting RMAs to locations in shared memory. These can be used in ways analogous to atomic operations in thread-style programming to ensure deterministically correct behavior.
 
 ---
 
