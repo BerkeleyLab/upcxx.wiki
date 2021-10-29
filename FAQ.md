@@ -37,6 +37,14 @@ See [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#rpc-and-lamb
 
 ---
 
+### Can I safely send a pointer to static data variables and dereference them in an RPC callback?
+
+In general this is NOT guaranteed to work correctly. In particular, systems using [Address space layout randomization (ASLR)](https://en.wikipedia.org/wiki/Address_space_layout_randomization) (a security feature which is enabled by default on many Linux and macOS systems) will load static data and possibly even code segments at different randomized base addresses in virtual memory for each process in the job. 
+
+Note your callbacks can safely refer to static/global variables by *name*, which will be resolved correctly wherever the callback runs. For variables with a dynamic lifetime, the recommended solution is to use a `dist_object` wrapper; sending a `dist_object` reference as an RPC argument automatically ensures the callback receives a reference to the corresponding local representative of the `dist_object`.
+
+---
+
 ### Can you make a RPC call from within a RPC callback? When we try to wait on the nested RPC we get an error/hang.
 
 You can absolutely launch RPC, RMA or other communication from within an RPC callback. However you cannot *wait* on the completion of communication from within the RPC callback. If you run in debug mode you'll get an error message explaining that, e.g.: "You have attempted to wait() on a non-ready future within upcxx progress, this is prohibited because it will never complete."
@@ -92,6 +100,8 @@ The main benefits are:
 
 These same benefits also apply to `upcxx::copy` when applied to host memory or device memory with native memory kinds support.
 
+---
+
 ### Are data transfers still one-sided when using RMA with remote completion?
 
 Yes, with a caveat. UPC++ allows RMA transfers (`rput` and `copy`) to request target-side remote completion notification, sometimes known as "signaling put". This feature is described in [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#remote-completions).
@@ -107,6 +117,14 @@ upcxx::rput(lp_src, gp_dst, count,
 The RMA data payload transfer (from `lp_src` to `gp_dst`) remains fully one-sided and zero-copy using RDMA hardware on networks that provide that capability (eg. Cray Aries and InfiniBand).
 
 The RPC arguments (`a1`, `a2` and the lambda itself) are subject to serialization semantics, so that part of the payload is not zero-copy; however in a well-written application this is typically small (under a few cache lines) so the extra copies are irrelevant to performance. Also as usual, the RPC callback will not execute until the target process enters UPC++ user-level progress.
+
+---
+
+### What happens if there are conflicting RMA accesses to the same memory location?
+
+If two or more RMA operations concurrently access the same memory location with no intervening synchronization and at least one of them is a write/put, that constitutes a data race, just like in shared-memory programming. An RMA data race is not immediately fatal, but any values returned and/or deposited in memory will be indeterminate, ie potentially garbage. Well-written programs should use synchronization to avoid data races.
+
+UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/guide.html#atomics) that guarantee atomicity in the presence of conflicting RMAs to locations in shared memory. These can be used in ways analogous to atomic operations in shared-memory programming to ensure deterministically correct behavior.
 
 ---
 
