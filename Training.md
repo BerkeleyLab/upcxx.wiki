@@ -15,9 +15,9 @@
 
     - [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/raw/master/docs/spec.pdf)
 
-* SC20 UPC++ Tutorial
-    - [**Tutorial slides**](pubs/SC20-UPCXX-tutorial-slides.pdf)
-    - [**Tutorial video and materials**](https://upcxx.lbl.gov/sc20)
+* SC21 UPC++ Tutorial
+    - [**Tutorial slides**](pubs/SC21-UPCXX-tutorial-slides.pdf)
+    - [**Tutorial videos and materials**](https://go.lbl.gov/sc21)
 
 * Other Useful Documentation:
 
@@ -40,8 +40,8 @@ For citation info and other publications, please see [**Publications**](Publicat
 
 ## Video Tutorials from the [UPC++ YouTube Channel](https://upcxx.lbl.gov/youtube) (please subscribe!)
 
-[![Hands-on Tutorial for UPC++, presented at SC20](img/tutorial-sc20.png)](https://www.youtube.com/watch?v=4xP9ITPhiPM&list=PLnnjACv-CMkGSovWR0YOblOa2ryCoOaPR&index=1 "Play Hands-on Tutorial for UPC++")
-[![Tutorial Materials](img/materials.png)](events/SC20)
+[![Hands-on Tutorial for UPC++, presented at SC21](img/tutorial-sc21.png)](https://www.youtube.com/watch?v=ptZjmwSyEtY&list=PLnnjACv-CMkFCzxgag38VRVRjQKELRU49&index=2 "Play Hands-on Tutorial for UPC++")
+[![Tutorial Materials](img/materials.png)](events/SC21)
 
 ## Docker container with UPC++
 
