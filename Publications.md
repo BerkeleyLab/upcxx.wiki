@@ -5,7 +5,7 @@ Please use the following information for citations:
 
 * John Bachan, Scott B. Baden, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Dan Bonachea, Paul H. Hargrove, Hadia Ahmed.  
 "[**UPC++: A High-Performance Communication Framework for Asynchronous Computation**](pubs/ipdps19-upcxx.pdf)",  
-In *[33rd IEEE International Parallel & Distributed Processing Symposium](https://doi.org/10.1109/IPDPS.2019.00104) ([IPDPS'19](http://www.ipdps.org/ipdps2019/))*, May 20-24, 2019, Rio de Janeiro, Brazil. IEEE. 11 pages.  
+In *[33rd IEEE International Parallel & Distributed Processing Symposium](https://doi.org/10.1109/IPDPS.2019.00104) ([IPDPS'19](https://www.ipdps.org/ipdps2019/))*, May 20-24, 2019, Rio de Janeiro, Brazil. IEEE. 11 pages.  
 https://doi.org/10.25344/S4V88H  
 [Talk slides](pubs/ipdps19-upcxx-slides.pdf)
 
@@ -31,7 +31,7 @@ https://doi.org/10.25344/S42C71
 * Daniel Waters, Colin A. MacLean, Dan Bonachea, Paul H. Hargrove.  
 "**Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation (Extended Abstract)**" (to appear),  
 In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)* St. Louis, MO, Nov 2021. 5 pages.    
-http://doi.org/10.25344/S4630V   
+https://doi.org/10.25344/S4630V   
 
 * Dan Bonachea.     
 "[**UPC++ as_eager Working Group Draft, Revision 2020.6.2**](pubs/upcxx-as_eager-2020.6.2.pdf)",  
@@ -73,7 +73,7 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, January 2019.
 
 * "[**UPC++ Tutorial**](https://upcxx.lbl.gov/tutorial-2019-12)",    
 Tutorial at National Energy Research Scientific Computing Center (NERSC), December 16, 2019.   
-[Video presentation](http://www.youtube.com/watch?v=_IwyJEL8FOk)
+[Video presentation](https://www.youtube.com/watch?v=_IwyJEL8FOk)
 
 * "[**UPC++ Tutorial**](https://upcxx.lbl.gov/tutorial-2019-11)",    
 Tutorial at National Energy Research Scientific Computing Center (NERSC), November 1, 2019. 
@@ -134,7 +134,7 @@ Berkeley Lab CS Seminar, March 10, 2021.
 * Hargrove P., Bonachea D., MacLean C., Waters, D.     
 "**GASNet-EX Memory Kinds: Support for Device Memory in PGAS Programming Models**" (to appear),    
 Research Poster at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC21). Nov 2021.    
-http://doi.org/10.25344/S4P306
+https://doi.org/10.25344/S4P306
 
 * "[**GASNet-EX: RMA and Active Message Communication for Exascale Programming Models**](pubs/AHM20-Poster-GASNet-EX.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2020.
