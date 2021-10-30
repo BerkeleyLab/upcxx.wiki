@@ -250,4 +250,26 @@ int main() {
 
 For more info on teams, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#teams).
 
+
 ---
+# Interoperability
+
+### Can I mix UPC++ with C++ threads and/or POSIX threads?
+
+Absolutely! The main caveat is that if more than one thread will make UPC++ calls then you need to build using the thread-safe version of UPC++. This usually just means compiling with `upcxx -threadmode=par` (or with envvar `UPCXX_THREADMODE=par`). 
+
+The UPC++ model is fully thread-aware, and even provides LPC messaging queues between threads as a convenience. For details, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#personas).
+
+---
+
+### My program has multiple threads, but only one of them makes UPC++ calls. Can I use the default threadmode=seq UPC++ library?
+
+If exactly one thread per process ever makes UPC++ calls over the lifetime of the program, then yes. This is analogous to `MPI_THREAD_FUNNELED`, and is permitted under UPC++ threadmode=seq. However threadmode=seq does NOT allow UPC++ communication calls from multiple threads per process, *even* if those calls are serialized by the caller to avoid concurrency (the analog of `MPI_THREAD_SERIALIZED`).
+
+For more details on what is permitted in threadmode=seq [see this document](https://bitbucket.org/berkeleylab/upcxx/wiki/docs/implementation-defined.md#markdown-header-upcxx_threadmodeseq-restrictions).
+
+---
+
+### Can I use UPC++ with Kokkos?
+
+Yes! The communication facilities provided by UPC++ nicely complement the on-node computational abstractions provided by Kokkos. Here's a [simple example showing UPC++ with Kokkos](https://bitbucket.org/berkeleylab/upcxx-extras/src/master/examples/kokkos_montecarlo/). You can even integrate UPC++ memory kinds (GPU support) with GPU computation managed by Kokkos - here's an [example of that](https://bitbucket.org/berkeleylab/upcxx-extras/src/master/examples/kokkos_3dhalo/), which is also the topic of a [recent paper showing how this code can outperform an equivalent Kokkos+MPI program](https://doi.org/10.25344/S4630V).
