@@ -13,6 +13,7 @@
    Note the https and host
 1. Commit final guide PDF to docs/guide.pdf
     1. validate tech report number and version number on the cover and PDF metadata are correct
+    1. Post HTML version to a private location and run a [W3C link check](https://validator.w3.org/checklink) to validate internal linkage (ignore warnings about "data URIs")
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
     1. TAG the [guide repo](https://bitbucket.org/berkeleylab/upcxx-prog-guide)
 1. Commit final spec PDF to docs/spec.pdf
@@ -81,6 +82,8 @@
         2. add new file to CVS
         3. cvs up this directory and upcxx directory on the backup webservers
     1. Ask Dan to run deadlinkchecker scan on the updated site
+    1. Run an [W3C link check on the guide](https://validator.w3.org/checklink?uri=https%3A%2F%2Fupcxx.lbl.gov%2Fdocs%2Fhtml%2Fguide.html&hide_redirects=on&hide_type=all&depth=&check=Check) to validate internal linkage (ignore warnings about "data URIs")
+    1. Run an [W3C link check on the FAQ](https://validator.w3.org/checklink?uri=https%3A%2F%2Fbitbucket.org%2Fberkeleylab%2Fupcxx%2Fwiki%2FFAQ&hide_redirects=on&hide_type=all&depth=&check=Check) to validate anchor linkage to the guide
 1. Add md5sum of each download (code, guide, spec) to announcement
 1. Send the announcement
     To: upcxx@googlegroups.com, upcxx-announce@lbl.gov
