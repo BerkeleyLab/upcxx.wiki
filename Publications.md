@@ -24,12 +24,12 @@ https://doi.org/10.25344/S4SW2T
 ## UPC++ Other Publications
 
 * Dan Bonachea, Amir Kamil.  
-"**Optimization of Asynchronous Communication Operations through Eager Notifications**" (to appear),  
+"[**Optimization of Asynchronous Communication Operations through Eager Notifications**](pubs/PAW-ATM21-upcxx-eager.pdf)",  
 In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)*, St. Louis, MO, Nov 2021. 10 pages.   
 https://doi.org/10.25344/S42C71   
 
 * Daniel Waters, Colin A. MacLean, Dan Bonachea, Paul H. Hargrove.  
-"**Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation (Extended Abstract)**" (to appear),  
+"[**Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation (Extended Abstract)**](pubs/PAW-ATM21-upcxx-kokkos.pdf)",  
 In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)* St. Louis, MO, Nov 2021. 5 pages.    
 https://doi.org/10.25344/S4630V   
 
@@ -132,9 +132,10 @@ https://doi.org/10.2172/1398512 https://escholarship.org/uc/item/03b5g0q4
 Berkeley Lab CS Seminar, March 10, 2021.
 
 * Hargrove P., Bonachea D., MacLean C., Waters, D.     
-"**GASNet-EX Memory Kinds: Support for Device Memory in PGAS Programming Models**" (to appear),    
+"[**GASNet-EX Memory Kinds: Support for Device Memory in PGAS Programming Models**](pubs/sc21-gasnet-poster.pdf)",    
 Research Poster at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC21). Nov 2021.    
-https://doi.org/10.25344/S4P306
+https://doi.org/10.25344/S4P306    
+[Video presentation](https://doi.org/10.25344/S48W25)
 
 * "[**GASNet-EX: RMA and Active Message Communication for Exascale Programming Models**](pubs/AHM20-Poster-GASNet-EX.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, February 2020.
