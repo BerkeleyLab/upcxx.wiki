@@ -26,12 +26,16 @@ https://doi.org/10.25344/S4SW2T
 * Dan Bonachea, Amir Kamil.  
 "[**Optimization of Asynchronous Communication Operations through Eager Notifications**](pubs/PAW-ATM21-upcxx-eager.pdf)",  
 In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)*, St. Louis, MO, Nov 2021. 10 pages.   
-https://doi.org/10.25344/S42C71   
+Paper: https://doi.org/10.25344/S42C71     
+[Video presentation](https://doi.org/10.25344/S4JC7C)    
+[Talk slides](pubs/PAW-ATM21-upcxx-eager_slides.pdf)
 
 * Daniel Waters, Colin A. MacLean, Dan Bonachea, Paul H. Hargrove.  
 "[**Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation (Extended Abstract)**](pubs/PAW-ATM21-upcxx-kokkos.pdf)",  
 In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)* St. Louis, MO, Nov 2021. 5 pages.    
-https://doi.org/10.25344/S4630V   
+Paper: https://doi.org/10.25344/S4630V      
+[Video presentation](https://doi.org/10.25344/S4DK5F)    
+[Talk slides](pubs/PAW-ATM21-upcxx-kokkos_slides.pdf)
 
 * Dan Bonachea.     
 "[**UPC++ as_eager Working Group Draft, Revision 2020.6.2**](pubs/upcxx-as_eager-2020.6.2.pdf)",  
