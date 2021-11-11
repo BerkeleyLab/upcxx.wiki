@@ -91,6 +91,7 @@
     Reply-to: pagoda@lbl.gov
 1. Ask Dan or Paul to update the [SourceForge download mirror](https://sourceforge.net/projects/gasnet/files/UPC%2B%2B/)
 1. Bug Paul to install on NERSC, Summit, Dirac, Kotten, etc. ...
+1. Email Todd Gamblin and Sameer Shende to request the release cutoff dates for the next Spack + E4S releases
 1. Update this list
 
 Post-release management goop  
