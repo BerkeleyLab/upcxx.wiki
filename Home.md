@@ -2,7 +2,12 @@
 
 ### NEWS:
 
-# **Nov 15, 2021**: [**SC21 UPC++ Tutorial attendees - PLEASE CLICK HERE!!**](../wiki/events/SC21)
+**Fri Nov 19, 2021**: [**PAW-ATM'21 Workshop at SC21**](https://go.lbl.gov/paw-atm) - we are presenting two UPC++ papers:
+
+* 9:20 - 9:40 [Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation](https://doi.org/10.25344/S4630V)
+* 11:10 - 11:30 [Optimization of Asynchronous Communication Operations through Eager Notifications](https://doi.org/10.25344/S42C71)
+
+**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://go.lbl.gov/sc21) - this Mon afternoon tutorial at SC21 is available on-demand!
 
 **Sept 30, 2021**: A new UPC++ 2021.9.0 release is now available for download!
 
