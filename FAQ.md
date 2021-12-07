@@ -350,6 +350,41 @@ Yes! The communication facilities provided by UPC++ nicely complement the on-nod
 
 # Troubleshooting
 
+### How do I report a problem or suspected bug in UPC++?
+
+Use the [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov/) to report issues or enhancement requests for the implementation or documentation.
+
+---
+
+### Where else can I find help with UPC++?
+
+The [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) is a public forum where you can ask questions or browse prior discussions.
+
+You may also contact us via the [staff email](mailto:pagoda@lbl.gov) for private communication or non-technical questions.
+
+---
+
+### Where can I find documentation for the GASNet-EX network layer?
+
+The [GASNet website](https://gasnet.lbl.gov/) includes links to documentation relevant to the networking layer inside UPC++. This includes:
+
+1. The [GASNet README](https://gasnet.lbl.gov/dist-ex/README) provides detailed information on running jobs using GASNet (every UPC++ program is also a GASNet program). This notably includes documentation on environment variables that influence the operation of UPC++/GASNet jobs.
+2. The [GASNet ChangeLog](https://gasnet.lbl.gov/dist-ex/ChangeLog) documents detailed changes deployed at the network level in each release (GASNet-EX releases are generally synchronized with UPC++ releases).
+3. GASNet conduit READMEs provide detailed network-specific documentation regarding UPC++ jobs using that particular network backend. These notably include network-specific environment variables that influence the operation of UPC++/GASNet jobs.  For example:
+    * [aries-conduit README](https://gasnet.lbl.gov/dist-ex/aries-conduit/README)
+    * [ibv-conduit README](https://gasnet.lbl.gov/dist-ex/ibv-conduit/README)
+    * [smp-conduit README](https://gasnet.lbl.gov/dist-ex/smp-conduit/README)
+    * [udp-conduit README](https://gasnet.lbl.gov/dist-ex/udp-conduit/README)
+  
+
+---
+
+### Where can I read about known issues in the GASNet-EX network layer?
+
+The [GASNet Issue Tracker](https://gasnet-bugs.lbl.gov/) contains the latest detailed information about known issues or enhancement requests in the GASNet-EX networking layer. Note that GASNet is an internal component of UPC++ that is also used by other programming models, so many of the issues there may not be relevant to UPC++.
+
+---
+
 ### What does the `ECONGESTION` error from the UDP network backend mean?
 
 Under some circumstances with udp-conduit you might see a runtime error like this:
