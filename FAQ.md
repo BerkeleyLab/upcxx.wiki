@@ -1,6 +1,72 @@
 # UPC\+\+ FAQs
 
 ---
+ 
+# General
+
+### What's the best way to get started learning UPC++?
+
+For training materials to get started using UPC++, see the [**UPC++ Training Page**](https://upcxx.lbl.gov/training)
+
+---
+
+### How do I download/install UPC++ for my system?
+
+There are several ways to access a working UPC++ environment:
+
+#### Installs on the major DOE centers     
+
+We maintain public installs of UPC++ at several DOE centers.
+
+See [**Using UPC++ on NERSC Cori, OLCF Summit, and ALCF Theta**](../docs/site-docs)
+
+#### Download and install from source     
+
+UPC++ supports a wide range of UNIX-like systems and architectures, ranging from supercomputers to laptops, including Linux, macOS and Windows 10 (via WSL).
+
+Visit the [**UPC++ download page**](https://upcxx.lbl.gov) for links to download and install UPC++ on your own system.
+
+#### Docker containers with UPC++ 
+
+We maintain a Linux [Docker container with UPC++](https://hub.docker.com/r/upcxx/linux-amd64).
+
+Assuming you have a Linux-compatible Docker environment, you can get a working
+UPC++ environment in seconds with the following command:
+
+```bash
+docker run -it --rm upcxx/linux-amd64
+```
+The UPC++ commands inside the container are `upcxx` (compiler wrapper) and
+`upcxx-run` (run wrapper), and the home directory contains some example codes.
+Note this container is designed for test-driving UPC++ on a single node, and is
+not intended for long-term development or use in production environments.
+
+The container above supports the SMP and UDP backends, and does not include an MPI install.
+If you additionally need MPI support, there is also a larger ["full" variant of the container](https://hub.docker.com/r/upcxx/linux-amd64-full) that includes both UPC++ and MPI:
+
+```bash
+docker run -it --rm upcxx/linux-amd64-full
+```
+For details on hybrid programming with MPI, see [Mixing UPC++ with MPI](docs/mpi-hybrid.md).
+
+---
+
+### Is UPC++ available in any containers?
+
+We provide minimal Docker containers intended for test-driving the latest UPC++ release (see above answer).
+
+The [E4S project](https://e4s-project.github.io/download.html) provides a variety of full-featured containers in Docker, Singularity, OVA and EC2 that include UPC++, along with the entire E4S SDK. See documentation at the E4S website for usage instructions.
+
+---
+
+### How should I cite UPC++ in publications?
+
+The [UPC++ publications page](https://upcxx.lbl.gov/publications) provides the recommended general citations for citing UPC++ and/or GASNet-EX, along with a BibTex file you can import directly to make it easy. 
+
+We're especially interested to hear about work-in-progress publications using UPC++, please contact us to start a discussion!
+
+
+---
 
 # Futures and completion 
 
