@@ -6,7 +6,13 @@
 
 ### What's the best way to get started learning UPC++?
 
-For training materials to get started using UPC++, see the [**UPC++ Training Page**](https://upcxx.lbl.gov/training)
+For training materials to get started using UPC++, see the [UPC++ Training Page](https://upcxx.lbl.gov/training)
+
+---
+
+### What systems support UPC++?
+
+UPC++ runs on a variety of systems, ranging from laptops to custom supercomputers. The complete list of officially supported platforms (and C++ compilers) appears in the [UPC++ INSTALL document](INSTALL.md). This currently includes systems with x86-64, ARM64 and PowerPC64 architectures running Linux, macOS or Windows 10 (with WSL). It's also been successfully used on other POSIX-like systems, despite not being officially supported.
 
 ---
 
@@ -18,13 +24,13 @@ There are several ways to access a working UPC++ environment:
 
 We maintain public installs of UPC++ at several DOE centers.
 
-See [**Using UPC++ on NERSC Cori, OLCF Summit, and ALCF Theta**](../docs/site-docs)
+See [Using UPC++ on NERSC Cori, OLCF Summit, and ALCF Theta](../docs/site-docs)
 
 #### Download and install from source     
 
 UPC++ supports a wide range of UNIX-like systems and architectures, ranging from supercomputers to laptops, including Linux, macOS and Windows 10 (via WSL).
 
-Visit the [**UPC++ download page**](https://upcxx.lbl.gov) for links to download and install UPC++ on your own system.
+Visit the [UPC++ download page](https://upcxx.lbl.gov) for links to download and install UPC++ on your own system.
 
 #### Docker containers with UPC++ 
 
