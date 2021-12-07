@@ -24,7 +24,7 @@ There are several ways to access a working UPC++ environment:
 
 We maintain public installs of UPC++ at several DOE centers.
 
-See [Using UPC++ on NERSC Cori, OLCF Summit, and ALCF Theta](../docs/site-docs)
+See [Using UPC++ on NERSC Cori, OLCF Summit, and ALCF Theta](docs/site-docs)
 
 #### Download and install from source     
 
