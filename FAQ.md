@@ -194,7 +194,7 @@ UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/g
 
 ---
 
-# Job Layout and Launch
+# Running UPC++ Programs
 
 ### Is a UPC++ rank a thread or a process? How does UPC++ allow one rank tries to directly access the memory of another rank? 
 
@@ -205,6 +205,12 @@ Like MPI, a UPC++ rank is a process. How they are created is platform dependent,
 ### What is the strategy for using a debugger with UPC++?
 
 See [docs/debugging](docs/debugging.md) for tips on debugging UPC++ codes.
+
+---
+
+### How can I use Valgrind with UPC++?
+
+See [docs/debugging](docs/debugging.md) for information about using the Valgrind instrumentation framework in UPC++ programs.
 
 ---
 
