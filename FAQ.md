@@ -199,6 +199,40 @@ If two or more non-atomic RMA operations concurrently access the same shared mem
 UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/guide.html#atomics) that guarantee atomicity in the presence of conflicting RMAs to locations in shared memory. These can be used in ways analogous to atomic operations in thread-style programming to ensure deterministically correct behavior.
 
 ---
+ 
+# Memory Kinds and GPU support
+
+### How does UPC++ support GPU accelerators?
+
+UPC++ provides the [Memory Kinds interface](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds) which enables RMA communication between GPU memories and host memories anywhere in the system, all within a convenient and uniform abstraction. UPC++ `global_ptr`'s can reference memory in host or GPU memory, local or remote, and the `upcxx::copy()` function moves data between them.
+
+For more details see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds)
+
+---
+
+### What GPUs does UPC++ support?
+
+The [UPC++ Memory Kinds interface](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds) currently supports CUDA-compatible devices, including all recent NVIDIA-branded GPUs. On systems with Mellanox-branded InfiniBand network hardware, this additionally includes native RMA support implemented using GPUDirect RDMA. Forthcoming releases will add memory kinds supporting GPUs manufactured by AMD and Intel, and native RMA support for GPU memory on additional networks.
+
+---
+
+### How can I share GPU device memory between UPC++ and other libraries?
+
+UPC++ provides two overloads for the `upcxx::device_allocator` object constructor. The first allocates a segment of the requested size on the device (i.e. UPC++ performs the allocation). The second accepts a pre-existing device segment (e.g. allocated using `cudaMalloc` or some other GPU-enabled library). 
+
+Once constructed, the `device_allocator` abstraction can optionally be used to carve up the segment into individual objects using `device_allocator::::allocate()`. A local pointer into the device segment can be converted into a `global_ptr` of appropriate memory kind via `device_allocator::to_global_ptr()`, and back again via `device_allocator::local()`. The `global_ptr` version of the pointer can be shared with other processes and used in the `upcxx::copy` communication calls, and the local version of the device pointer can be passed to GPU compute kernels and other GPU-aware libraries.
+
+---
+
+### Are UPC++ Memory Kinds compatible with CUDA Managed Memory (aka Unified Memory)?
+
+[CUDA Managed Memory](https://developer.nvidia.com/blog/unified-memory-cuda-beginners/) (sometimes referred to as "Unified Memory") is a feature that allows memory allocated in a special way to transparently migrate back-and-forth between physical pages resident in GPU memory and system DRAM, based on accesses. This migration uses page fault hardware to detect accesses and perform page migration on-demand, which can have a substantial performance cost. 
+
+The `upcxx::device_allocator` constructors either allocate a (non-managed) device segment in GPU memory or accept a pre-allocated device-resident memory segment. In both cases the entire device segment must be resident in GPU memory. When native Memory Kinds are active (enabled by default for supported networks) the pages comprising the `cuda_device` memory segment are pinned/locked in physical memory and registered with the network adapter as a prerequisite to enabling offloaded GPUDirect RDMA access on behalf of remote processes. This currently precludes Managed Memory on device segments, as it prevents migration of pages in the memory kinds segment (prohibiting direct/implicit access from the host processor). The host processor can explicitly copy data to/from a memory kinds device segment using `upcxx::copy`, or (for segments it owns) using an appropriate `cudaMemcpy` call.
+
+Nothing prevents use of CUDA Managed Memory for objects outside a UPC++ device segment.
+
+---
 
 # Running UPC++ Programs
 
