@@ -345,3 +345,22 @@ For more details on what is permitted in threadmode=seq [see this document](http
 ### Can I use UPC++ with Kokkos?
 
 Yes! The communication facilities provided by UPC++ nicely complement the on-node computational abstractions provided by Kokkos. Here's a [simple example showing UPC++ with Kokkos](https://bitbucket.org/berkeleylab/upcxx-extras/src/master/examples/kokkos_montecarlo/). You can even integrate UPC++ memory kinds (GPU support) with GPU computation managed by Kokkos - here's an [example of that](https://bitbucket.org/berkeleylab/upcxx-extras/src/master/examples/kokkos_3dhalo/), which is also the topic of a [recent paper showing how this code can outperform an equivalent Kokkos+MPI program](https://doi.org/10.25344/S4630V).
+
+---
+
+# Troubleshooting
+
+### What does the `ECONGESTION` error from the UDP network backend mean?
+
+Under some circumstances with udp-conduit you might see a runtime error like this:
+
+```
+*** FATAL ERROR(Node 0): An active message was returned to sender,
+    and trapped by the default returned message handler (handler 0):
+Error Code: ECONGESTION: Congestion at destination endpoint 
+...       
+```
+
+`ECONGESTION` is the error that indicates a sending process timed out and gave up trying to send a packet to a receiver who never answered. Under default settings, this means the udp-conduit retransmit protocol gave up after around 60 seconds with no network attentiveness at the target process. The most common way this occurs is when the target process is genuinely frozen; generally because the target process is either (1) stuck in a prolonged compute loop with no UPC++ internal progress or communication calls from any thread, or (2) stopped by a debugger.  The other thing we've occasionally seen is some DDoS filters or firewalls will step in and stop delivering UDP traffic after a certain point if it exceeds an activity threshold.
+
+The udp-conduit retransmission protocol parameters can be tweaked using environment variables, as described in the [udp-conduit README](https://gasnet.lbl.gov/dist-ex/udp-conduit/README). So for example if you are using a debugger to temporarily freeze some processes, you probably want to set the timeout to infinite via envvar `export GASNET_REQUESTTIMEOUT_MAX=0` which tells sending processes to never time out waiting for a network-level response from a potentially frozen process.
