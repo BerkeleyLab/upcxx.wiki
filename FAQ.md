@@ -398,7 +398,7 @@ Use the [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov/) to report issues or e
 
 ### Where else can I find help with UPC++?
 
-The [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) is a public forum where you can ask questions or browse prior discussions.
+The [UPC++ Support Forum](https://groups.google.com/g/upcxx) ([email](mailto:upcxx@googlegroups.com)) is a public forum where you can ask questions or browse prior discussions.
 
 You may also contact us via the [staff email](mailto:pagoda@lbl.gov) for private communication or non-technical questions.
 

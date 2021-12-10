@@ -97,7 +97,7 @@
 Post-release management goop  
 
 1. Generate short URL for the Google Groups announcement
-    1. Visit the [upcxx-announce googlegroup page](https://groups.google.com/a/lbl.gov/forum/#!forum/upcxx-announce)
+    1. Visit the [upcxx-announce googlegroup page](https://groups.google.com/a/lbl.gov/g/upcxx-announce)
     1. Click on the announcement to view it
     1. Click the :arrow_down_small: to the right of the message date (says "More message actions" when you roll over)
     1. Select ":link: Link"

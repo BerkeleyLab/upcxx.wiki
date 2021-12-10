@@ -131,6 +131,6 @@ UPC++ is developed and maintained by the [Pagoda Project](https://go.lbl.gov/pag
 * **2017.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2017.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2017.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-V1.0-Draft4.pdf) [[Announcement]](https://groups.google.com/g/upcxx/c/51ruVG-1eG8/m/Q9oPmMXCBAAJ)
 
 ### Contact Info
-* [UPC++ Support Forum](https://groups.google.com/forum/#!forum/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
+* [UPC++ Support Forum](https://groups.google.com/g/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
 * [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
 * [Staff email](mailto:pagoda@lbl.gov) - for private communication or non-technical questions
