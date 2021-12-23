@@ -1,0 +1,109 @@
+# Link Check List
+
+This page exists to hold a list of links for regular scanning by our link checking service, in order to detect broken redirection links. Note our scan is currently configured to check up to 1000 links per page and total.
+
+## go.lbl.gov redirections: 
+
+* <https://go.lbl.gov/amcr>
+* <https://go.lbl.gov/amcrd>
+* <https://go.lbl.gov/blcr>
+* <https://go.lbl.gov/bonachea>
+* <https://go.lbl.gov/class>
+* <https://go.lbl.gov/crd>
+* <https://go.lbl.gov/cs>
+* <https://go.lbl.gov/dan-bonachea>
+* <https://go.lbl.gov/dan.bonachea>
+* <https://go.lbl.gov/dobonachea>
+* <https://go.lbl.gov/flexflow>
+* <https://go.lbl.gov/gasnet>
+* <https://go.lbl.gov/gasnet-2021_9_0>
+* <https://go.lbl.gov/gasnet-bugs>
+* <https://go.lbl.gov/gasnet-zoom>
+* <https://go.lbl.gov/hipmer>
+* <https://go.lbl.gov/pagoda>
+* <https://go.lbl.gov/pagoda-cxx-dev>
+* <https://go.lbl.gov/pagoda-hpc-dev>
+* <https://go.lbl.gov/pagoda-zoom>
+* <https://go.lbl.gov/paradise>
+* <https://go.lbl.gov/paw>
+* <https://go.lbl.gov/paw-atm>
+* <https://go.lbl.gov/paw-atm18>
+* <https://go.lbl.gov/paw-atm19>
+* <https://go.lbl.gov/paw-atm20>
+* <https://go.lbl.gov/paw-atm21>
+* <https://go.lbl.gov/paw-atm21-hubb>
+* <https://go.lbl.gov/paw16>
+* <https://go.lbl.gov/paw17>
+* <https://go.lbl.gov/paw18>
+* <https://go.lbl.gov/paw19>
+* <https://go.lbl.gov/paw20>
+* <https://go.lbl.gov/paw21>
+* <https://go.lbl.gov/paw21-kokkos-mpi-heat-conduction>
+* <https://go.lbl.gov/paw21-kokkos-upcxx-heat-conduction>
+* <https://go.lbl.gov/rambutan>
+* <https://go.lbl.gov/sc20>
+* <https://go.lbl.gov/sc21>
+* <https://go.lbl.gov/sc21-awards-hubb>
+* <https://go.lbl.gov/sc21-hubb>
+* <https://go.lbl.gov/sc21-mhm-hubb>
+* <https://go.lbl.gov/sc21-pitch>
+* <https://go.lbl.gov/sc21-poster-hubb>
+* <https://go.lbl.gov/sc21-poster-sess>
+* <https://go.lbl.gov/sc22>
+* <https://go.lbl.gov/sc23>
+* <https://go.lbl.gov/sc24>
+* <https://go.lbl.gov/sc25>
+* <https://go.lbl.gov/upc>
+* <https://go.lbl.gov/upc-bugs>
+* <https://go.lbl.gov/upc++>
+* <https://go.lbl.gov/upcxx>
+* <https://go.lbl.gov/upcxx-2021_9_0>
+* <https://go.lbl.gov/upcxx-bugs>
+* <>
+* <>
+* <>
+* <>
+
+## upcxx.lbl.gov redirections: 
+
+* <https://upcxx.lbl.gov/tutorial-2019-11>
+* <https://upcxx.lbl.gov/tutorial-2019-12>
+* <https://upcxx.lbl.gov/tutorial-2020-11>
+* <https://upcxx.lbl.gov/tutorial-2021-11>
+* <https://upcxx.lbl.gov/sc20>
+* <https://upcxx.lbl.gov/sc21>
+* <https://upcxx.lbl.gov/youtube>
+* <https://upcxx.lbl.gov/pub>
+* <https://upcxx.lbl.gov/train>
+* <https://upcxx.lbl.gov/extra>
+* <https://upcxx.lbl.gov/forum>
+* <https://upcxx.lbl.gov/sympack>
+* <https://upcxx.lbl.gov/2021-hpc-dev>
+* <https://upcxx.lbl.gov/2021-cxx-dev>
+* <https://upcxx.lbl.gov/third-party/hipmer/upcxx-latest.tar.gz>
+* <https://upcxx.lbl.gov/third-party/hipmer/berkeley_upc-latest.tar.gz>
+* <https://upcxx.lbl.gov/third-party/GASNet-2019.3.tar.gz>
+* <>
+* <>
+* <>
+* <>
+
+## gasnet.lbl.gov redirections: 
+
+* <https://gasnet.lbl.gov/pull-request/1>
+* <https://gasnet.lbl.gov/bug/1>
+* <https://gasnet.lbl.gov/issue/1>
+* <>
+* <>
+* <>
+
+
+
+## upc.lbl.gov redirections: 
+
+* <https://upc.lbl.gov/pull-request/1>
+* <https://upc.lbl.gov/bug/1>
+* <https://upc.lbl.gov/issue/1>
+* <>
+* <>
+* <>
