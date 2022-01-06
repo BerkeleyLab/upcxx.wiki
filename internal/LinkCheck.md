@@ -8,6 +8,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/amcrd>
 * <https://go.lbl.gov/blcr>
 * <https://go.lbl.gov/bonachea>
+* <https://go.lbl.gov/caffeine>
 * <https://go.lbl.gov/class>
 * <https://go.lbl.gov/crd>
 * <https://go.lbl.gov/cs>
