@@ -1,14 +1,5 @@
 # [UPC++ v1.0](Home) Training Materials
 
-## Upcoming Events
-
-**Fri Nov 19, 2021**: [**PAW-ATM'21 Workshop at SC21**](https://go.lbl.gov/paw-atm) - we proudly presented two UPC++ papers:
-
-* [Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation](https://doi.org/10.25344/S4630V) &nbsp; [(video)](https://doi.org/10.25344/S4DK5F)
-* [Optimization of Asynchronous Communication Operations through Eager Notifications](https://doi.org/10.25344/S42C71) &nbsp; [(video)](https://doi.org/10.25344/S4JC7C)
-
-**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://go.lbl.gov/sc21) - this Mon afternoon tutorial at SC21 is available on-demand!
-
 ## Training Documents
 
 
