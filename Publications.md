@@ -154,8 +154,8 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 * M. Moses, S. Hofmeyr, J. Cannon, A. Andrews, R. Gridley, M. Hinga, K. Leyba, A. Pribisova, V. Surjadidjaja, H. Tasnim, S. Forrest    
 "[**Spatially distributed infection increases viral load in a computational model of SARS-CoV-2 lung infection**](https://www.biorxiv.org/content/10.1101/2021.05.19.444569)"    
-PLOS Computational Biology (to appear)    
-https://doi.org/10.1101/2021.05.19.444569
+PLOS Computational Biology 17(12) (2021)    
+https://doi.org/10.1371/journal.pcbi.1009735
 
 * M. Bogusz, P. Samfass, A. Pöppl, J. Klinkenberg, M. Bader    
 "[**Evaluation of Multiple HPC Parallelization Frameworks in a Shallow Water Proxy Application with Multi-Rate Local Time Stepping**](https://ieeexplore.ieee.org/abstract/document/9307099)"    
