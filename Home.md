@@ -92,7 +92,7 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 Notable applications/kernels/frameworks using UPC++:
 
 * [HipMer](https://go.lbl.gov/hipmer) and [MetaHipMer 2](https://go.lbl.gov/mhm2): Extreme-Scale De Novo Genome Assemblers, developed by the ECP [ExaBiome Project](https://sites.google.com/lbl.gov/exabiome/)
-* [SIMCoV](https://github.com/AdaptiveComputationLab/simcov): 3-D agent-based cellular-level model of COVID-19 viral progression in human lungs
+* [SIMCoV](https://github.com/AdaptiveComputationLab/simcov): 3-D agent-based cellular-level model of COVID-19 viral progression in human lungs ([press release](https://cs.lbl.gov/news-media/news/2022/simcov-models-cell-by-cell-spread-of-respiratory-infections/))
 * [symPACK](https://upcxx.lbl.gov/symPACK): A sparse symmetric matrix direct linear solver
 * [mel-upx](https://github.com/Exa-Graph/mel-upx): Implements half-approximate graph matching ([BoF slides](https://drive.google.com/file/d/19Qza3HKdh-svkrJBZOKUuiPh9lmfVEqT)), developed by the ECP [ExaGraph Co-Design Center](https://sites.google.com/lbl.gov/exagraph/). 
 * [SWE-UPC++/Pond](https://mediatum.ub.tum.de/doc/1520197/1520197.pdf): Shallow Water Equations for tsunami simulation, using the [UPC++ Actor Library](https://bitbucket.org/apoeppl/actor-upcxx/src/master/)
