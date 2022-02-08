@@ -2,7 +2,7 @@
 
 ### NEWS:
 
-**Nov 15, 2021**: [UPC++ Tutorial](https://go.lbl.gov/sc21) - this Mon afternoon tutorial presented at SC21 is now available on-demand!
+**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://go.lbl.gov/sc21) - now available on-demand!
 
 **Sept 30, 2021**: A new UPC++ 2021.9.0 release is now available for download!
 
@@ -12,8 +12,9 @@ A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, includ
 The [Computer Languages and System Software (CLaSS) Group](https://go.lbl.gov/class) 
 at LBNL is recruiting for the following positions:
 
-* HPC Application Developer: [go.lbl.gov/pagoda-hpc-dev](https://go.lbl.gov/pagoda-hpc-dev)
-* C++ Programmer/Software Engineer: [go.lbl.gov/pagoda-cxx-dev](https://go.lbl.gov/pagoda-cxx-dev)
+* [HPC Application Developer](https://go.lbl.gov/pagoda-hpc-dev)
+* [AI Application Postdoctoral Fellow](https://go.lbl.gov/class-ai-application-postdoc)
+* [Compiler Test Engineer](https://go.lbl.gov/class-compiler-test-engineer)
 
 ------------
 
