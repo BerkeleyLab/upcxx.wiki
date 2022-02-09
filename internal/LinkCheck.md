@@ -80,7 +80,6 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://upcxx.lbl.gov/forum>
 * <https://upcxx.lbl.gov/sympack>
 * <https://upcxx.lbl.gov/2021-hpc-dev>
-* <https://upcxx.lbl.gov/2021-cxx-dev>
 * <https://upcxx.lbl.gov/third-party/hipmer/upcxx-latest.tar.gz>
 * <https://upcxx.lbl.gov/third-party/hipmer/berkeley_upc-latest.tar.gz>
 * <https://upcxx.lbl.gov/third-party/GASNet-2019.3.tar.gz>
