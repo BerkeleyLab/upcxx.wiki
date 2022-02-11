@@ -6,6 +6,9 @@
     1. PP = patch number, starting at 0 for a "normal" (ie not hotfix) release
     1. PP should be zero for UPCXX_SPEC_VERSION 
 1. Update version info in utils/upcxx-run:load_args()
+1. Update feature macros to match specified value:
+    1. UPCXX_KIND_CUDA
+    1. UPCXX_KIND_HIP
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog 
 1. Update configure default URL to point at EX release tarball. This should look like: 
