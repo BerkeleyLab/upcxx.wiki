@@ -1,5 +1,10 @@
 * [UPCXX nightly test results](https://upc-bugs.lbl.gov/upc_tests/index.php?date=newest&opt_dbg=both&branch=ALL&failtype_inc=Exclude&keyword_cnt=5&keyword%5B%5D=upcxx)
 
+1. Verify that GitLab/pushbuild CI is passing on all supported platforms
+    1. Any test failures should have corresponding triaged issues, with workarounds whenever possible
+1. `configure --enable-valgrind` on dirac and run a valgrind test to find memory leaks:
+    * `env UPCXX_VERBOSE=1 make -j16 dev-check-debug NETWORKS=smp 'RUN_WRAPPER=timeout -k 10m 5m $(VALGRIND_WRAPPER)' NO_TESTS=neg-`
+   * Any leaks should be triaged and fixed or annotated as known issues
 1. Update UPCXX_VERSION and UPCXX_SPEC_VERSION definitions in src/version.hpp 
     1. should be of the form: `YYYYMMPP` 
     1. Y and M represent numeric year and month of the release
