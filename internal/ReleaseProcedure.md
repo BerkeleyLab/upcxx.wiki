@@ -3,7 +3,7 @@
 1. Verify that GitLab/pushbuild CI is passing on all supported platforms
     1. Any test failures should have corresponding triaged issues, with workarounds whenever possible
 1. `configure --enable-valgrind` on dirac and run a valgrind test to find memory leaks:
-    * `env UPCXX_VERBOSE=1 UPCXX_OVERSUBSCRIBED=1 TEST_ARGS_PERSONA_EXAMPLE=100 make -j16 dev-check-debug NETWORKS=smp RUN_WRAPPER='timeout -k 15m 10m $(VALGRIND_WRAPPER)' NO_TESTS=neg-`
+    * `env UPCXX_VERBOSE=1 UPCXX_OVERSUBSCRIBED=1 OMP_NUM_THREADS=1 TEST_ARGS_PERSONA_EXAMPLE=100 make -j16 dev-check-debug NETWORKS=smp RUN_WRAPPER='timeout -k 15m 10m $(VALGRIND_WRAPPER)' NO_TESTS=neg-`
    * Any leaks should be triaged and fixed or annotated as known issues
 1. Update UPCXX_VERSION and UPCXX_SPEC_VERSION definitions in src/version.hpp 
     1. should be of the form: `YYYYMMPP` 
