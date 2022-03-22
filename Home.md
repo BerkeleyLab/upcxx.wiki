@@ -13,7 +13,6 @@ The [Computer Languages and System Software (CLaSS) Group](https://go.lbl.gov/cl
 at LBNL is recruiting for the following positions:
 
 * [HPC Application Developer](https://go.lbl.gov/pagoda-hpc-dev)
-* [AI Application Postdoctoral Fellow](https://go.lbl.gov/class-ai-application-postdoc)
 * [Compiler Test Engineer](https://go.lbl.gov/class-compiler-test-engineer)
 
 ------------
