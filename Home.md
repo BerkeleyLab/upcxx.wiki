@@ -2,9 +2,9 @@
 
 ### NEWS:
 
-**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://go.lbl.gov/sc21) - now available on-demand!
+**Mar 31, 2022**: A new UPC++ 2022.3.0 release is now available for download!
 
-**Sept 30, 2021**: A new UPC++ 2021.9.0 release is now available for download!
+**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://go.lbl.gov/sc21) - now available on-demand!
 
 A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
 
@@ -18,7 +18,7 @@ at LBNL is recruiting for the following positions:
 
 ### Latest Stable Downloads:
 
-* [**UPC++ Implementation 2021.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2021.9.0.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2022.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2022.3.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * **Note:** Usage information for public installs of UPC\+\+ at certain computing centers
        is available [online](https://upcxx.lbl.gov/wiki/docs/site-docs.md).
@@ -47,7 +47,7 @@ at LBNL is recruiting for the following positions:
 
 ### Overview
 
-UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA and other HPC frameworks. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC). 
+UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA, ROCm HIP and other HPC frameworks. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC). 
 
 ### Design Philosophy
 
@@ -112,6 +112,7 @@ UPC++ is developed and maintained by the [Pagoda Project](https://go.lbl.gov/pag
 
 ### Previous Releases:
 
+* **2021.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2021.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2021.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2021.9.0.pdf) [[Announcement]](https://groups.google.com/a/lbl.gov/g/upcxx-announce/c/Bw2exQiF5xA)
 * **2021.3.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2021.3.0.tar.gz) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2021.3.0.pdf) [[Announcement]](https://groups.google.com/a/lbl.gov/g/upcxx-announce/c/M2-YmvxC1yw)
 * **2020.11.0**: [[Implementation (memory kinds prototype)]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.11.0-memory_kinds_prototype.tar.gz) [[Specification (draft)]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.11.0-draft.pdf) [[Announcement]](https://groups.google.com/a/lbl.gov/g/upcxx-announce/c/HRq2DyCzEOU)
 * **2020.10.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2020.10.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2020.10.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2020.10.0.pdf) [[Announcement]](https://groups.google.com/a/lbl.gov/g/upcxx-announce/c/4X3A_8wosZc)
