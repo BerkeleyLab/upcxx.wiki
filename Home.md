@@ -24,10 +24,10 @@ at LBNL is recruiting for the following positions:
        is available [online](https://upcxx.lbl.gov/wiki/docs/site-docs.md).
      * Includes all of the documentation
      * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
-* [**UPC++ Programmer's Guide**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2021.9.0.pdf) (PDF)
+* [**UPC++ Programmer's Guide**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2022.3.0.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
      * Also available online as a [single HTML page](https://upcxx.lbl.gov/docs/html/guide.html)
-* [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2021.9.0.pdf) (PDF)
+* [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2022.3.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 * [**UPC++ Extras**](https://bitbucket.org/berkeleylab/upcxx-extras) (Repo)
      * Optional extensions, including a new `dist_array` class template for scalable distributed arrays
