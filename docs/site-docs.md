@@ -26,7 +26,10 @@ and is not a guide to configuring or installing UPC\+\+.
 ## Table of contents
 
 + [NERSC Cori](#markdown-header-nersc-cori-haswell-and-knl-nodes)
++ [NERSC Perlmutter](#markdown-header-nersc-perlmutter)
 + [OLCF Summit](#markdown-header-olcf-summit)
++ [OLCF Crusher](#markdown-header-olcf-crusher)
++ [OLCF Spock](#markdown-header-olcf-spock)
 + [ALCF Theta](#markdown-header-alcf-theta)
 + [NERSC Cori GPU Nodes](#markdown-header-nersc-cori-gpu-nodes)
 
@@ -100,6 +103,15 @@ For more information on hugepages, run `man intro_hugepages` on a Cori login
 node.  However, one should disregard the text describing PGAS models (and
 `$XT_SYMMETRIC_HEAP_SIZE` in particular) as these apply to the Cray-provided
 PGAS implementations, and not to GASNet-based ones such as UPC\+\+.
+
+------------------------------
+
+## NERSC Perlmutter
+
+COMING SOON: installs of UPC\+\+ on NERSC's Perlmutter via environment modules.
+
+Run `module use /global/common/software/m2878/perlmutter/modulefiles` to add
+the necessary non-default directory to your `MODULEPATH`
 
 ------------------------------
 
@@ -481,6 +493,24 @@ the invalid results which may result if such patterns do occur.
 
 For more details, search for `GASNET_USE_FENCED_PUTS` in the
 [ibv-conduit README](https://bitbucket.org/berkeleylab/gasnet/raw/master/ibv-conduit/README)
+
+------------------------------
+
+## OLCF Crusher
+
+COMING SOON: installs of UPC\+\+ on OLCF's Crusher via environment modules.
+
+Run `module use /gpfs/alpine/world-shared/csc296/crusher/modulefiles` to add
+the necessary non-default directory to your `MODULEPATH`
+
+------------------------------
+
+## OLCF Spock
+
+COMING SOON: installs of UPC\+\+ on OLCF's Spock via environment modules.
+
+Run `module use /gpfs/alpine/world-shared/csc296/spock/modulefiles` to add
+the necessary non-default directory to your `MODULEPATH`
 
 ------------------------------
 
