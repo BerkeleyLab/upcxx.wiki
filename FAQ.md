@@ -24,11 +24,11 @@ There are several ways to access a working UPC++ environment:
 
 We maintain public installs of UPC++ at several DOE centers.
 
-See [Using UPC++ on NERSC Cori, OLCF Summit, and ALCF Theta](docs/site-docs)
+See [UPC++ at NERSC, OLCF, and ALCF](docs/site-docs)
 
 #### Download and install from source     
 
-UPC++ supports a wide range of UNIX-like systems and architectures, ranging from supercomputers to laptops, including Linux, macOS and Windows 10 (via WSL).
+UPC++ supports a wide range of UNIX-like systems and architectures, ranging from supercomputers to laptops, including Linux, macOS and Windows (via WSL).
 
 Visit the [UPC++ download page](https://upcxx.lbl.gov) for links to download and install UPC++ on your own system.
 
@@ -90,13 +90,22 @@ No. UPC++ provides per-operation completions to this end. See [this guide sectio
 
 ### Will calling `sleep()` flip a future to the ready state?
 
-No. It is a requirement that `upcxx::progress()` be called for futures to flip to their ready state. No amount of chrono sleeping will flip a future *even if the transfer has actually completed*.
+No. Futures returned  by communication operations will only become readied during `upcxx::progress()` or other library calls with user-level progress such as `future::wait()`.
+No amount of chrono sleeping will flip a future *even if the transfer has actually completed*.
 
 ---
 
 ### When I conjoin futures using `when_all()`, in what order do the operations complete?  Is there a possibility of a race condition? 
 
-Futures progress sequentially *on the calling thread* and in unspecified order. UPC++ futures are not a tool for expressing parallelism, but instead non-deterministic sequential behavior. Futures allow a thread to react to events in the order they actually occur, since the order in which communication operations complete is not deterministic. While UPC++ does support multiple threads within each process, and each thread can be managing its own futures, the same future must never be accessed concurrently by multiple threads. Also, UPC++ will never "spawn" new threads. See the section "Futures and Promises" of the UPC++ specification.
+Futures progress sequentially *on their owning thread* and in unspecified
+order. UPC++ futures are not a tool for expressing parallelism, but instead
+non-deterministic sequential behavior. Futures allow a thread to react to
+events in the order they actually occur, since the order in which communication
+operations complete is not deterministic. While UPC++ does support multiple
+threads within each process, and each thread can be managing its own futures,
+the same future must never be accessed concurrently by multiple threads. Also,
+UPC++ will never "spawn" new threads. See the section "Futures and Promises" of
+the UPC++ specification.
 
 ---
 
@@ -117,7 +126,7 @@ Note your callbacks can safely refer to static/global variables by *name*, which
 
 ---
 
-### Can you make a RPC call from within a RPC callback? When we try to wait on the nested RPC we get an error/hang.
+### Can you make an RPC call from within a RPC callback? When I try to wait on the nested RPC I get an error/hang.
 
 You can absolutely launch RPC, RMA or other communication from within an RPC callback. However you cannot *wait* on the completion of communication from within the RPC callback. If you run in debug mode you'll get an error message explaining that, e.g.: "You have attempted to wait() on a non-ready future within upcxx progress, this is prohibited because it will never complete."
 
@@ -125,7 +134,7 @@ So if you launch communication from RPC callback context you need to use UPC++'s
 
 ---
 
-### Does upcxx do any optimization if I happen to call an rpc destined to `rank_me()`? Do I need to explicitly do anything to make that more efficient?
+### Does upcxx do any optimization if I happen to call an RPC destined to `rank_me()`? Do I need to explicitly do anything to make that more efficient?
 
 There is an optimization applied to all targets in the `local_team()` (shared-memory bypass avoids one payload copy for large payloads using the rendezvous-get protocol), but nothing specific to same-process "loopback" (`rank_me`).
 
@@ -146,7 +155,15 @@ Note that if you are transferring a container of data elements "consumed" by the
 
 ### I have defined some types that are not trivially copyable and thus need to be serialized. When I try to RMA an instance of my class, static_assert for TriviallySerializable concept fails.
 
-The error you are getting refers to TriviallySerializable because the RMA operation you are attempting does not support the serialization you seek. Operations which are intended to be accelerated by network RMA hardware (such as rput, rget) can only move flat byte sequences, hence we assert the type given can be meaningfully moved that way. RPC's are not restricted in the types they transmit since the CPU is always involved, and we do indeed accept and serialize most std containers when given as RPC arguments. There are also now interfaces for defining custom serialization on your own types for use with RPC (see the spec for details). 
+The error you are getting refers to TriviallySerializable because the RMA
+operation you are attempting does not support the serialization you seek.
+Operations which are intended to be accelerated by network RMA hardware (such
+as rput, rget) can only move flat byte sequences, hence we assert the type
+given can be meaningfully moved that way. RPC's are not restricted in the types
+they transmit since the CPU is always involved, and we do indeed accept and
+serialize most std containers when given as RPC arguments. There are also now
+interfaces for defining custom serialization on your own types for use with RPC -
+see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#serialization).
 
 ---
 
@@ -212,15 +229,50 @@ For more details see [this guide section](https://upcxx.lbl.gov/docs/html/guide.
 
 ### What GPUs does UPC++ support?
 
-The [UPC++ Memory Kinds interface](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds) currently supports CUDA-compatible devices, including all recent NVIDIA-branded GPUs. On systems with Mellanox-branded InfiniBand network hardware, this additionally includes native RMA support implemented using GPUDirect RDMA. Forthcoming releases will add memory kinds supporting GPUs manufactured by AMD and Intel, and native RMA support for GPU memory on additional networks.
+The [UPC++ Memory Kinds interface](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds) 
+currently supports:
+
+* CUDA-compatible devices, including all recent NVIDIA-branded GPUs
+* ROCm/HIP-compatible devices, including all recent AMD-branded GPUs
+
+On systems with Mellanox-branded InfiniBand network hardware, this additionally
+includes native RMA support implemented using offload technologies
+such as GPUDirect RDMA and ROCmRDMA. 
+Forthcoming releases will add memory kinds supporting GPUs manufactured by Intel,
+and native RMA support for GPU memory on additional networks.
 
 ---
 
 ### How can I share GPU device memory between UPC++ and other libraries?
 
-UPC++ provides two overloads for the `upcxx::device_allocator` object constructor. The first allocates a segment of the requested size on the device (i.e. UPC++ performs the allocation). The second accepts a pre-existing device segment (e.g. allocated using `cudaMalloc` or some other GPU-enabled library). 
+UPC++ provides several options for constructing a device segment, which is
+managed by a `upcxx::device_allocator` object. The simplest way to construct
+a device segment is the `upcxx::make_gpu_allocator()` factory function,
+which is discussed in
+[this guide section](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds).
 
-Once constructed, the `device_allocator` abstraction can optionally be used to carve up the segment into individual objects using `device_allocator::::allocate()`. A local pointer into the device segment can be converted into a `global_ptr` of appropriate memory kind via `device_allocator::to_global_ptr()`, and back again via `device_allocator::local()`. The `global_ptr` version of the pointer can be shared with other processes and used in the `upcxx::copy` communication calls, and the local version of the device pointer can be passed to GPU compute kernels and other GPU-aware libraries.
+By default, device segment creation allocates a segment of the requested size
+on the device (i.e. UPC++ performs the allocation). 
+However there is also an argument that optionally accepts a pointer to
+previously allocated device memory (e.g. allocated using `cudaMalloc` or some other
+GPU-enabled library). 
+
+Once constructed, the `device_allocator` abstraction can optionally be used to
+carve up the segment into individual objects using `device_allocator::::allocate<T>()`. 
+
+Alternatively you may construct a UPC++ device segment around a provided region
+of device memory that already contains objects and data (e.g. created using
+a different programming model). Constructing a `device_allocator` in this case
+allows UPC++ to register the device memory with the network for RMA and
+provides the means to create a `global_ptr` referencing the device memory that
+can be shared with other processes.
+
+A local pointer into the device segment can be converted into a `global_ptr` of
+appropriate memory kind via `device_allocator::to_global_ptr()`, and back again
+via `device_allocator::local()`. The `global_ptr` version of the pointer can be
+shared with other processes and used in the `upcxx::copy` communication calls,
+and the local version of the device pointer can be passed to GPU compute
+kernels and other GPU-aware libraries.
 
 ---
 
@@ -228,7 +280,19 @@ Once constructed, the `device_allocator` abstraction can optionally be used to c
 
 [CUDA Managed Memory](https://developer.nvidia.com/blog/unified-memory-cuda-beginners/) (sometimes referred to as "Unified Memory") is a feature that allows memory allocated in a special way to transparently migrate back-and-forth between physical pages resident in GPU memory and system DRAM, based on accesses. This migration uses page fault hardware to detect accesses and perform page migration on-demand, which can have a substantial performance cost. 
 
-The `upcxx::device_allocator` constructors either allocate a (non-managed) device segment in GPU memory or accept a pre-allocated device-resident memory segment. In both cases the entire device segment must be resident in GPU memory. When native Memory Kinds are active (enabled by default for supported networks) the pages comprising the `cuda_device` memory segment are pinned/locked in physical memory and registered with the network adapter as a prerequisite to enabling offloaded GPUDirect RDMA access on behalf of remote processes. This currently precludes Managed Memory on device segments, as it prevents migration of pages in the memory kinds segment (prohibiting direct/implicit access from the host processor). The host processor can explicitly copy data to/from a memory kinds device segment using `upcxx::copy`, or (for segments it owns) using an appropriate `cudaMemcpy` call.
+The `upcxx::device_allocator` constructors either allocate a (non-managed)
+device segment in GPU memory or accept a pre-allocated device-resident memory
+segment. In both cases the entire device segment must be resident in GPU
+memory. When native Memory Kinds are active (enabled by default for supported
+networks) the pages comprising the `cuda_device` memory segment are
+pinned/locked in physical memory and registered with the network adapter as a
+prerequisite to enabling offloaded RDMA access (e.g. GPUDirect RDMA) on behalf
+of remote processes. This currently precludes Managed Memory on device
+segments, as it prevents migration of pages in the memory kinds segment
+(prohibiting direct/implicit access from the host processor). The host
+processor can explicitly copy data to/from a memory kinds device segment using
+`upcxx::copy`, or (for segments it owns) using an appropriate `cudaMemcpy`
+call.
 
 Nothing prevents use of CUDA Managed Memory for objects outside a UPC++ device segment.
 
@@ -236,7 +300,7 @@ Nothing prevents use of CUDA Managed Memory for objects outside a UPC++ device s
 
 # Running UPC++ Programs
 
-### Is a UPC++ rank a thread or a process? How does UPC++ allow one rank tries to directly access the memory of another rank? 
+### Is a UPC++ rank a thread or a process? How does UPC++ allow one rank to directly access the memory of another rank? 
 
 Like MPI, a UPC++ rank is a process. How they are created is platform dependent, but you can count on fork() being a popular case for non-supercomputers. Typically, UPC++ processes use process shared memory (POSIX shm_***) to communicate within a node. Several other OS-level shared memory bypass mechanisms are also supported - see [GASNet documentation on "GASNet inter-Process SHared Memory (PSHM)"](https://gasnet.lbl.gov/dist/README) for details.
 
@@ -262,7 +326,7 @@ Like MPI and other SPMD models, the maximum amount of potential parallelism has 
 
 ### How do I launch a UPC++ program on multiple nodes, and particularly in the case when the nodes are connected by IB?
 
-The UPC++ configure script should autodetect the availability of InfiniBand (done during a step called "configuring gasnet"). To build a program to run over infiniband, make sure that:
+The UPC++ configure script should autodetect the availability of InfiniBand (done during a step called "configuring gasnet"). To build a program to run over InfiniBand, make sure that:
 
  -  `CXX=mpicxx` is in your environment when calling the configure script.
  - Compile your program using `upcxx -network=ibv`
@@ -278,10 +342,10 @@ You have 3 options:
 
   a. *upcxx-run* (which internally invokes `gasnetrun_ibv`) to perform ssh-based spawning.
   
-   * This option requires you to correctly setup password-less SSH authentication from at least your head node to all the compute nodes - this document describes how to do that in the context of BUPC (which also uses GASNet) and the information is analogous for UPC++
+   * This option requires you to correctly setup password-less SSH authentication from at least your head node to all the compute nodes - [this document](https://upc.lbl.gov/docs/user/sshagent.shtml) describes how to do that in the context of BUPC (which also uses GASNet) and the information is analogous for UPC++
    * It additionally requires that you pass the host names into the environment, e.g. `GASNET_SSH_SERVERS="host1 host2 host3...`
    * The `gasnetrun_ibv -v` option is often useful for troubleshooting site-specific problems that may arise here.
-   * You can see more details of what upcxx-run is doing by setting `UPCXX_VERBOSE=1` in the environment, and even more by manually passing -v to the underlying `gasnetrun_ibv` command.
+   * You can see more details of what upcxx-run is doing by passing the `-v` option or setting `UPCXX_VERBOSE=1` in the environment, and even more using `upcxx-run -vv`, which passes `-v` to the underlying `gasnetrun_ibv` command.
 
 
  b. *mpirun* (possibly invoked from *upcxx-run*) - uses MPI for job spawn ONLY, then IBV for communication
