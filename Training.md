@@ -18,14 +18,15 @@
 * Other Useful Documentation:
 
     - [**Basic compile and command-line instructions (README)**](README.md)
-    - [**Using UPC++ on NERSC cori, OLCF summit, and ALCF theta**](docs/site-docs)
+    - [**UPC++ at NERSC, OLCF, and ALCF**](docs/site-docs)
     - [**Debugging UPC++ programs**](docs/debugging.md)
     - [**Frequently Asked Questions (FAQ)**](FAQ)
-    - [**Mixing UPC++ with MPI**](docs/mpi-hybrid.md)
-    - [**Mixing UPC++ with UPC**](docs/upc-hybrid.md)
-    - [**Using UPC++ with oversubscribed cores**](docs/oversubscription.md)
     - [**Software change history (ChangeLog)**](ChangeLog.md)
     - [**Implementation-defined behavior**](docs/implementation-defined.md)
+    - [**Mixing UPC++ with MPI**](docs/mpi-hybrid.md)
+    - [**Mixing UPC++ with UPC**](docs/upc-hybrid.md)
+    - [**UPC++ with oversubscribed cores**](docs/oversubscription.md)
+    - [**UPC++ RPC into shared libraries**](docs/ccs-rpc.md)
 
 * Introductory Research Paper:
 
