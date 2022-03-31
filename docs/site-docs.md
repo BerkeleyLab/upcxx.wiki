@@ -2,6 +2,15 @@
 
 This document provides usage instructions for installations of UPC++ at
 various computing centers.
+This document describes command line use of existing UPC\+\+ installations
+and is not a guide to installing or programming UPC\+\+.
+
+For other types of information:
+
+* General information about UPC++ and additional links, see: [README.md](../README.md)
+* Installing the UPC++ software, see: [INSTALL.md](../INSTALL.md)
+* Tutorial on programming with UPC++, see: [UPC++ Programmer's Guide](guide.pdf)
+* Formal details on UPC++ semantics, see: [UPC++ Specification](spec.pdf)
 
 This document is a continuous work-in-progress, the purpose of which is to
 provide up-to-date information on public installs maintained by (or in
@@ -17,9 +26,6 @@ above.
 
 This document is not a replacement for the documentation provided by the
 centers, and assumes general familiarity with the use of the systems.
-
-This document is intended to describe *use* of existing UPC\+\+ installations
-and is not a guide to configuring or installing UPC\+\+.
 
 ------------------------------
 
