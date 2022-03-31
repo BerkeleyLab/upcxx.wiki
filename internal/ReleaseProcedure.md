@@ -25,11 +25,13 @@
     1. Post HTML version to a private location and run a [W3C link check](https://validator.w3.org/checklink) to validate internal linkage (ignore warnings about "data URIs")
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
     1. TAG the [guide repo](https://bitbucket.org/berkeleylab/upcxx-prog-guide)
+    1. Advance patch number in upcxx-prog-guide/Makefile   
 1. Commit final spec PDF to docs/spec.pdf
     1. validate tech report version number on the cover is correct
     1. validate UPCXX_SPEC_VERSION and the matching version on the cover and PDF metadata 
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-spec-2017.9.0.pdf`
     1. TAG the [spec repo](https://bitbucket.org/berkeleylab/upcxx-spec)
+    1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Generate source release-candidate tarball (from git working dir)  
     1. Run the follow command in the git working directory:    
     `env REPO=origin BRANCH=develop utils/release.sh`   
@@ -62,8 +64,6 @@
     `gzip -cd upcxx-2017.9.0.tar.gz | git get-tar-commit-id`
     1. Validate the git hash matches the tip of master holding the release tag.
     1. Unpack the tarball and inspect the contents of README.md and src/version.hpp for correct versioning.
-1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
-1. Advance patch number in upcxx-prog-guide/Makefile   
 1. Advance patch version number on develop branch in src/version.hpp  
 1. Change configure URL back to `https://gasnet-bugs.lbl.gov/nightly/unlisted/GASNet-stable.tar.gz` on develop 
 1. Tag the develop branch to match the new content of src/version.hpp  
@@ -84,7 +84,8 @@
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
 1. Update NEWS and Download sections of wiki/Home.md with info on the new release download including links, moving old links to a new line in the Previous Releases section
 1. Run the script `wiki/internal/import-release.sh` to import the documentation from the release, overwriting the corresponding files in the working copy.
-    Be sure to audit the changes before committing to look for information loss.
+    1. `git add` any new documents and remove any obsolete ones
+    1. Audit the changes before committing to look for information loss.
 1. Push your wiki changes and audit everything on the live page, especially checking for broken links.
     1. Upload new guide HTML to upcxx.lbl.gov:docs/html
         1. update the guide.html symlink
