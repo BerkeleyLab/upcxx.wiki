@@ -1,9 +1,9 @@
-# Site-specific Documentation for Public UPC\+\+ Installs
+# Site-specific Documentation for Public UPC++ Installs
 
 This document provides usage instructions for installations of UPC++ at
 various computing centers.
-This document describes command line use of existing UPC\+\+ installations
-and is not a guide to installing or programming UPC\+\+.
+This document describes command line use of existing UPC++ installations
+and is not a guide to installing or programming UPC++.
 
 For other types of information:
 
@@ -14,11 +14,11 @@ For other types of information:
 
 This document is a continuous work-in-progress, the purpose of which is to
 provide up-to-date information on public installs maintained by (or in
-collaboration with) the UPC\+\+ team.  However, systems are constantly
+collaboration with) the UPC++ team.  However, systems are constantly
 changing.  So, please report of any errors or omissions in the
 [issue tracker](https://upcxx-bugs.lbl.gov).
 
-Typically installs of UPC\+\+ are maintained only for the current default
+Typically installs of UPC++ are maintained only for the current default
 versions of the system-provided environment modules such as compilers and CUDA.
 If you find one of the installs described in this document to be out-of-date
 with respect to the current defaults, please report using the issue tracker link
@@ -48,7 +48,7 @@ to transparently dispatch commands such as `upcxx` to an install appropriate to
 the currently loaded `PrgEnv-{intel,gnu,cray}`, `craype-{haswell,mic-knl}` and
 compiler (`intel`, `gcc`, or `cce`) environment modules.
 
-On Cori, the UPC\+\+ environment modules select a default network of `aries`.
+On Cori, the UPC++ environment modules select a default network of `aries`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=aries ...`.
 
@@ -90,7 +90,7 @@ Hello world from process 3 out of 4 processes
 
 ### CMake
 
-A `UPCXX` CMake package is provided in the UPC\+\+ install on Cori, as
+A `UPCXX` CMake package is provided in the UPC++ install on Cori, as
 described in [README.md](../README.md).  Thus with the `upcxx` environment
 module loaded, CMake should "just work" on Cori.  However, `/usr/bin/cmake` on
 Cori is fairly old and users may want to use a newer version via `module load
@@ -98,7 +98,7 @@ cmake`.
 
 ### Running 64-PPN on Haswell Nodes
 
-Running 64 UPC\+\+ processes per node on Cori Haswell nodes (using both
+Running 64 UPC++ processes per node on Cori Haswell nodes (using both
 hardware threads of all 32 cores) requires a non-default value (`4M` or larger)
 for the default size of "hugepages".  This can be achieved by loading an
 appropriate `craype-hugepages[size]` environment module at run time or by
@@ -108,13 +108,13 @@ value of `4M` or larger.
 For more information on hugepages, run `man intro_hugepages` on a Cori login
 node.  However, one should disregard the text describing PGAS models (and
 `$XT_SYMMETRIC_HEAP_SIZE` in particular) as these apply to the Cray-provided
-PGAS implementations, and not to GASNet-based ones such as UPC\+\+.
+PGAS implementations, and not to GASNet-based ones such as UPC++.
 
 ------------------------------
 
 ## NERSC Perlmutter
 
-COMING SOON: installs of UPC\+\+ on NERSC's Perlmutter via environment modules.
+COMING SOON: installs of UPC++ on NERSC's Perlmutter via environment modules.
 
 Run `module use /global/common/software/m2878/perlmutter/modulefiles` to add
 the necessary non-default directory to your `MODULEPATH`
@@ -127,10 +127,10 @@ Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate
 to the currently loaded compiler environment module.
 
-There are two distinct environment modules available for UPC\+\+:
+There are two distinct environment modules available for UPC++:
 
   + `upcxx-cuda`  
-    This module supports "memory kinds", a UPC\+\+ feature that enables
+    This module supports "memory kinds", a UPC++ feature that enables
     transparent communication to/from CUDA memory on Summit's GPUs.  The
     default version uses GPUDirect RDMA capabilities of the GPU and NIC on
     Summit to perform GPU memory transfers at a speed comparable to host
@@ -140,7 +140,7 @@ There are two distinct environment modules available for UPC\+\+:
     This module supports the `gcc` and `pgi` compiler families, but lacks
     support for GPU memory kinds.
 
-On Summit, the UPC\+\+ environment modules select a default network of `ibv`.
+On Summit, the UPC++ environment modules select a default network of `ibv`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=ibv ...`.
 
@@ -149,9 +149,9 @@ compiler family on Summit).
 
 ### Setting MODULEPATH
 
-In order to access the UPC\+\+ installation on Summit, one
+In order to access the UPC++ installation on Summit, one
 must run `module use /gpfs/alpine/world-shared/csc296/summit/modulefiles` to
-add a non-default directory to the `MODULEPATH` before the UPC\+\+ environment
+add a non-default directory to the `MODULEPATH` before the UPC++ environment
 modules will be accessible.  We recommend inclusion of this command in ones
 shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
 
@@ -161,7 +161,7 @@ environment module.
 
 ### Job launch on Summit
 
-The `upcxx-run` utility provided with UPC\+\+ is a relatively simple wrapper
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper
 around the `jsrun` job launcher on Summit.  The majority of the resource
 allocation/placement capabilities of `jsrun` have no equivalent in `upcxx-run`.
 So due to the complexity of a Summit compute node, we *strongly* discourage
@@ -171,8 +171,8 @@ pass the appropriate arguments to `jsrun` on your behalf.
 
 Instead of using `upcxx-run` or `jsrun` for job launch on Summit, we recommend
 use of the `upcxx-jsrun` script we have provided.  This script wraps `jsrun` to
-set certain environment variables appropriate to running UPC\+\+ applications,
-and to accept additional (non-jsrun) options which are specific to UPC\+\+ or
+set certain environment variables appropriate to running UPC++ applications,
+and to accept additional (non-jsrun) options which are specific to UPC++ or
 which automate otherwise error-prone settings.  Other than `--help`, which
 `upcxx-jsrun` acts on alone, all `jsrun` options are available via `upcxx-jsrun`
 with some caveats noted in the paragraphs which follow.
@@ -260,15 +260,15 @@ are available via `upcxx-jsrun` with the caveats noted above.
 
 If you need to use `upcxx-run` options not accepted by `upcxx-jsrun`, then it
 may be necessary to set environment variables to mimic those options.  To do so,
-follow the instructions on launch of UPC\+\+ applications using a
+follow the instructions on launch of UPC++ applications using a
 system-provided "native" spawner, in the section
 [Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
-in the UPC\+\+ Programmer's Guide.
+in the UPC++ Programmer's Guide.
 
 If you need to understand the operation of `upcxx-jsrun`, the `--show` and
 `--show-full` options may be of use.  Passing either of these options will echo
 (a portion of) a `jsrun` command rather than executing it.  The use of `--show`
-will print the `jsrun` command and its options, eliding the UPC\+\+ executable
+will print the `jsrun` command and its options, eliding the UPC++ executable
 and its arguments.  This is sufficient to understand the operation of the
 `--by-*` options.
 
@@ -360,7 +360,7 @@ applications (UPC++ and MPI in the same executable).
 
 By default, the installation of PGI compilers on Summit uses the `libstdc++`
 from the (extremely old) `/usr/bin/g++`.   This has been seen to lead to
-errors compiling and linking modern C\+\+ code.  If you must use PGI compilers,
+errors compiling and linking modern C++ code.  If you must use PGI compilers,
 we strongly recommend only doing so with the additional `pgi-cxx14` environment
 module loaded:
 
@@ -370,7 +370,7 @@ summit$ module load pgi pgi-cxx14
 
 ### CMake
 
-A `UPCXX` CMake package is provided in the UPC\+\+ install on Summit, as
+A `UPCXX` CMake package is provided in the UPC++ install on Summit, as
 described in [README.md](../README.md).  CMake is available on Summit via
 `module load cmake`.  With the `upcxx` and `cmake` environment modules both
 loaded, CMake will additionally require either `CXX=mpicxx` in the environment
@@ -410,7 +410,7 @@ named `mlx5_0` through `mlx5_3`.
 | mlx5_2 | Socket 1 |  A   |
 | mlx5_3 | Socket 1 |  B   |
 
-Which HCAs are used in a UPC\+\+ application is determined at run time by the
+Which HCAs are used in a UPC++ application is determined at run time by the
 `GASNET_IBV_PORTS` family of environment variables.  Which ports are used can
 have a measurable impact on network performance, but unfortunately there is no
 "one size fits all" optimal setting.  For instance, the lowest latency is
@@ -421,7 +421,7 @@ network rail from a single socket requires use of both I/O buses.
 More information can be found in
 [slides](https://www.olcf.ornl.gov/wp-content/uploads/2018/12/summit_workshop_zimmer_network.pdf)
 which describe the node layout from the point of view of running MPI
-applications on Summit.  However, the manner in which MPI and UPC\+\+ use
+applications on Summit.  However, the manner in which MPI and UPC++ use
 multiple HCAs differs, which accounts for small differences between those
 recommendations and the settings used by `upcxx-jsrun` and described below.
 
@@ -476,7 +476,7 @@ specifies a default to be used not only for socket 0 (due to the absence of a
 The use of multiple HCAs per node will typically open the possibility of a
 corner-case correctness problem, for which the recommended work-around is to set
 `GASNET_USE_FENCED_PUTS=1` in ones environment.  This is done by default in the
-`upcxx` and `upcxx-cuda` environment modules.  However, if you launch UPC\+\+
+`upcxx` and `upcxx-cuda` environment modules.  However, if you launch UPC++
 applications without the module loaded, we recommend setting this yourself at
 run time.
 
@@ -504,7 +504,7 @@ For more details, search for `GASNET_USE_FENCED_PUTS` in the
 
 ## OLCF Crusher
 
-COMING SOON: installs of UPC\+\+ on OLCF's Crusher via environment modules.
+COMING SOON: installs of UPC++ on OLCF's Crusher via environment modules.
 
 Run `module use /gpfs/alpine/world-shared/csc296/crusher/modulefiles` to add
 the necessary non-default directory to your `MODULEPATH`
@@ -513,7 +513,7 @@ the necessary non-default directory to your `MODULEPATH`
 
 ## OLCF Spock
 
-COMING SOON: installs of UPC\+\+ on OLCF's Spock via environment modules.
+COMING SOON: installs of UPC++ on OLCF's Spock via environment modules.
 
 Run `module use /gpfs/alpine/world-shared/csc296/spock/modulefiles` to add
 the necessary non-default directory to your `MODULEPATH`
@@ -527,15 +527,15 @@ to transparently dispatch commands such as `upcxx` to an install appropriate
 to the currently loaded `PrgEnv-{intel,gnu,cray}` and compiler (`intel`,
 `gcc`, or `cce`) environment modules.
 
-On Theta, the UPC\+\+ environment modules select a default network of `aries`.
+On Theta, the UPC++ environment modules select a default network of `aries`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=aries ...`.
 
 ### Setting MODULEPATH
 
-In order to access the UPC\+\+ installation on Theta,
+In order to access the UPC++ installation on Theta,
 one must `module use ...` to add a non-default directory to the `MODULEPATH`
-before the UPC\+\+ environment modules will be accessible.  We recommend
+before the UPC++ environment modules will be accessible.  We recommend
 inclusion of the required command in ones `$HOME/.modulerc` to make it
 persistent.  This file must begin with a `#%Module` line to be accepted by
 the `module` command.
@@ -587,7 +587,7 @@ Hello from 2 of 4
 ```
 ### CMake
 
-A `UPCXX` CMake package is provided in the UPC\+\+ install on Theta, as
+A `UPCXX` CMake package is provided in the UPC++ install on Theta, as
 described in [README.md](../README.md).  While `/usr/bin/cmake` is too old,
 sufficiently new CMake versions are available on Theta via `module load cmake`.
 With the `upcxx` and `cmake` environment modules both loaded, CMake should
@@ -678,7 +678,7 @@ Hello world from process 3 out of 4 processes
 
 ### CMake
 
-A `UPCXX` CMake package is provided in the UPC\+\+ install on the Cori GPU
+A `UPCXX` CMake package is provided in the UPC++ install on the Cori GPU
 nodes as described in [README.md](../README.md).  Thus with the `upcxx-gpu`
 environment module loaded, CMake should "just work".
 However, `/usr/bin/cmake` is fairly old and users may want to use a newer
@@ -688,7 +688,7 @@ version via `module load cmake`.
 
 Each Cori GPU node has five Mellanox InfiniBand Host Channel Adapters (HCAs)
 providing a total of nine network ports.  Of those, as many as seven are
-potentially usable for UPC\+\+.  The `upcxx-gpu` environment module will
+potentially usable for UPC++.  The `upcxx-gpu` environment module will
 initialize your environment with settings which emphasize correctness over
 network performance.  At this time we strongly advise against changing any
 `GASNET_*` or `UPCXX_*` environment variables set by the `upcxx-gpu`
@@ -715,10 +715,10 @@ upcxx-gpu` on a GPU node will show what it sets).
 
 ### Job launch on Cori GPU nodes
 
-The `upcxx-run` utility provided with UPC\+\+ is a relatively simple wrapper,
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
 which in the case of the Cori GPU nodes simply runs `srun`.  To have full
 control over process placement, thread pinning and GPU allocation, users are
-advised to consider launching their UPC\+\+ applications directly with `srun`.
+advised to consider launching their UPC++ applications directly with `srun`.
 However, one should do so only with the `upcxx-gpu` environment module loaded
 due to the importance of the environment variable settings for use of multiple
 InfiniBand ports, alluded to above.
