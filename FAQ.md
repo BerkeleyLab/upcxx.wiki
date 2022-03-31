@@ -1,5 +1,10 @@
 # UPC\+\+ FAQs
 
+Below are some Frequently Asked Questions (FAQs) for UPC++.
+
+All answers refer to the latest release of the UPC++ implementation and specification, 
+which are available at the [UPC++ home page](https://upcxx.lbl.gov).
+
 ---
  
 # General
@@ -12,7 +17,7 @@ For training materials to get started using UPC++, see the [UPC++ Training Page]
 
 ### What systems support UPC++?
 
-UPC++ runs on a variety of systems, ranging from laptops to custom supercomputers. The complete list of officially supported platforms (and C++ compilers) appears in the [UPC++ INSTALL document](INSTALL.md). This currently includes systems with x86-64, ARM64 and PowerPC64 architectures running Linux, macOS or Windows 10 (with WSL). It's also been successfully used on other POSIX-like systems, despite not being officially supported.
+UPC++ runs on a variety of systems, ranging from laptops to custom supercomputers. The complete list of officially supported platforms (and C++ compilers) appears in the [UPC++ INSTALL document](INSTALL.md). This currently includes systems with x86-64, ARM64 and PowerPC64 architectures running Linux, macOS or Windows (with WSL). It's also been successfully used on other POSIX-like systems, despite not being officially supported.
 
 ---
 
@@ -477,6 +482,7 @@ The [GASNet website](https://gasnet.lbl.gov/) includes links to documentation re
 3. GASNet conduit READMEs provide detailed network-specific documentation regarding UPC++ jobs using that particular network backend. These notably include network-specific environment variables that influence the operation of UPC++/GASNet jobs.  For example:
     * [aries-conduit README](https://gasnet.lbl.gov/dist-ex/aries-conduit/README)
     * [ibv-conduit README](https://gasnet.lbl.gov/dist-ex/ibv-conduit/README)
+    * [ofi-conduit README](https://gasnet.lbl.gov/dist-ex/ofi-conduit/README)
     * [smp-conduit README](https://gasnet.lbl.gov/dist-ex/smp-conduit/README)
     * [udp-conduit README](https://gasnet.lbl.gov/dist-ex/udp-conduit/README)
   
