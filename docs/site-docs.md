@@ -66,8 +66,9 @@ cori$ module load upcxx
 cori$ module switch craype-haswell craype-mic-knl # both work
 
 cori$ upcxx --version
-UPC++ version 2020.10.0  / gex-2020.10.0
-Copyright (c) 2020, The Regents of the University of California,
+UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
+Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
@@ -321,13 +322,14 @@ summit$ module load gcc   # since default `xl` is not supported
 summit$ module load upcxx-cuda
 
 summit$ upcxx -V
-UPC++ version 2020.11.0  / gex-2020.11.0-memory_kinds
-Copyright (c) 2020, The Regents of the University of California,
+UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
+Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
-g++ (GCC) 6.4.0
-Copyright (C) 2017 Free Software Foundation, Inc.
+g++ (GCC) 9.1.0
+Copyright (C) 2019 Free Software Foundation, Inc.
 This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
@@ -561,8 +563,9 @@ This is shown in the example below.
 theta$ module load upcxx
 
 theta$ upcxx --version
-UPC++ version 2020.10.0  / gex-2020.10.0
-Copyright (c) 2020, The Regents of the University of California,
+UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
+Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
@@ -659,8 +662,9 @@ cgpu02$ module load intel
 cgpu02$ module load upcxx-gpu
 
 cgpu02$ upcxx --version
-UPC++ version 2020.11.0  / gex-2020.11.0-memory_kinds
-Copyright (c) 2020, The Regents of the University of California,
+UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
+Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
