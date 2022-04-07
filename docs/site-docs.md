@@ -121,7 +121,100 @@ PGAS implementations, and not to GASNet-based ones such as UPC++.
 
 ## NERSC Perlmutter
 
-COMING SOON: installs of UPC++ on NERSC's Perlmutter via environment modules.
+Stable installs are available through environment modules.  A wrapper is used
+to transparently dispatch commands such as `upcxx` to an install appropriate to
+the currently loaded `PrgEnv-{gnu,cray,nvidia,aocc}` and compiler (`gcc`,
+`cce`, `nvidia` or `aocc`) environment modules.
+
+### Environment Modules
+
+In order to access the UPC++ installation on Perlmutter, one must run  
+```bash
+$ module use /global/common/software/m2878/perlmutter/modulefiles
+```
+to add a non-default directory to the `MODULEPATH` before the UPC++ environment
+modules will be accessible.  We recommend inclusion of this command in ones
+shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
+
+If not adding the command to ones shell startup files, the `module use ...`
+command will be required once per login shell in which you need a `upcxx`
+environment module.
+
+There are two distinct environment modules available for UPC++:
+
+  + `upcxx-cuda`  
+    This module supports "memory kinds", a UPC++ feature that enables
+    communication to/from CUDA memory when utilizing `upcxx::device_allocator`.
+  + `upcxx`  
+    This omits support for `upcxx::device_allocator<upcxx::cuda_device>`,
+    resulting in a small potential speed-up for applications which do not
+    require this feature.
+
+### Caveats
+
+Support in UPC++ for the HPE Cray EX platform utilizes GASNet-EX's
+`ofi-conduit` which is currently considered "experimental".  While support is
+believed to be complete and correct, performance has not yet been tuned.  Every
+run of a UPC++ application on Perlmutter will issue a warning message to remind
+you of this.
+
+The installs provided on Perlmutter utilize the Cray Programming Environment,
+and the `cc` and `CC` compiler wrappers in particular.  It is possible to use
+`upcxx` (or `CC` and `upcxx-meta`) to link code compiled with the "native
+compliers" such as `g++` and `nvc++` (provided they match the `PrgEnv-*`
+module).  However, direct use of the native compilers to link UPC++ code is not
+supported with these installs.
+
+Currently, we have insufficient experience with `PrgEnv-nvidia` and
+`PrgEnv-aocc` to include them in our list of supported compilers.  However, we
+*are* providing corresponding builds on Perlmutter.  We encourage reporting (to
+our [issue tracker](https://upcxx-bugs.lbl.gov)) of difficulties specific to
+these two PrgEnv's.
+
+### Batch jobs
+
+By default, batch jobs on Perlmutter inherit both `$PATH` and the `$MODULEPATH`
+from the environment at the time the job is submitted/requested using `sbatch`
+or `salloc`.  So, no additional steps are needed to use `upcxx-run` if a
+`upcxx` environment module was loaded when `sbatch` or `salloc` ran.
+
+### Interactive example:  
+```bash
+perlmutter$ module use /global/common/software/m2878/perlmutter/modulefiles
+
+perlmutter$ module load upcxx
+
+perlmutter$ upcxx --version
+UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
+Copyright (c) 2022, The Regents of the University of California,
+through Lawrence Berkeley National Laboratory.
+https://upcxx.lbl.gov
+
+nvc++ 21.11-0 64-bit target on x86-64 Linux -tp zen2-64
+NVIDIA Compilers and Tools
+Copyright (c) 2021, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+perlmutter$ upcxx -O hello-world.cpp -o hello-world.x
+
+perlmutter$ salloc -C gpu -q interactive --nodes 2
+salloc: Granted job allocation 1722947
+salloc: Waiting for resource configuration
+salloc: Nodes nid[002700-002701] are ready for job
+
+nid002700$ upcxx-run -n 4 -N 2 ./hello-world.x
+[... an expected WARNING ...]
+Hello world from process 0 out of 4 processes
+Hello world from process 1 out of 4 processes
+Hello world from process 2 out of 4 processes
+Hello world from process 3 out of 4 processes
+```
+
+### CMake
+
+A `UPCXX` CMake package is provided in the UPC++ install on Perlmutter, as
+described in [README.md](../README.md).  Thus with the `upcxx` environment
+module loaded, CMake should "just work".
 
 ------------------------------
 
