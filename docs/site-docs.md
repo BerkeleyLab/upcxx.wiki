@@ -358,18 +358,6 @@ runs on Summit, one should compile for the default network (ibv).  It is also
 acceptable to use `-network=mpi`, such as may be required for some hybrid
 applications (UPC++ and MPI in the same executable).
 
-### Using PGI compilers on Summit
-
-By default, the installation of PGI compilers on Summit uses the `libstdc++`
-from the (extremely old) `/usr/bin/g++`.   This has been seen to lead to
-errors compiling and linking modern C++ code.  If you must use PGI compilers,
-we strongly recommend only doing so with the additional `pgi-cxx14` environment
-module loaded:
-
-```bash
-summit$ module load pgi pgi-cxx14
-```
-
 ### CMake
 
 A `UPCXX` CMake package is provided in the UPC++ install on Summit, as
