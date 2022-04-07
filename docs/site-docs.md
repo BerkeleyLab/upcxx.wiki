@@ -132,14 +132,14 @@ There are two distinct environment modules available for UPC++:
 
   + `upcxx-cuda`  
     This module supports "memory kinds", a UPC++ feature that enables
-    transparent communication to/from CUDA memory on Summit's GPUs.  The
-    default version uses GPUDirect RDMA capabilities of the GPU and NIC on
+    communication to/from CUDA memory when utilizing `upcxx::device_allocator`.
+    The default version uses GPUDirect RDMA capabilities of the GPU and NIC on
     Summit to perform GPU memory transfers at a speed comparable to host
     memory.  
     This module supports the `gcc` and `pgi` compiler families.
   + `upcxx`  
     This module supports the `gcc` and `pgi` compiler families, but lacks
-    support for GPU memory kinds.
+    support for `upcxx::device_allocator<upcxx::cuda_device>`.
 
 On Summit, the UPC++ environment modules select a default network of `ibv`.
 You can optionally specify this explicitly on the compile line with
