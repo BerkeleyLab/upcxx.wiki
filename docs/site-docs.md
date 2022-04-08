@@ -48,6 +48,12 @@ to transparently dispatch commands such as `upcxx` to an install appropriate to
 the currently loaded `PrgEnv-{intel,gnu,cray}`, `craype-{haswell,mic-knl}` and
 compiler (`intel`, `gcc`, or `cce`) environment modules.
 
+### Environment Modules
+
+In order to access the UPC++ installation on Cori, is it sufficient to
+`module load upcxx`.  This environment module is located in the default
+`MODULEPATH`.
+
 On Cori, the UPC++ environment modules select a default network of `aries`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=aries ...`.
@@ -117,9 +123,6 @@ PGAS implementations, and not to GASNet-based ones such as UPC++.
 
 COMING SOON: installs of UPC++ on NERSC's Perlmutter via environment modules.
 
-Run `module use /global/common/software/m2878/perlmutter/modulefiles` to add
-the necessary non-default directory to your `MODULEPATH`
-
 ------------------------------
 
 ## OLCF Summit
@@ -127,6 +130,20 @@ the necessary non-default directory to your `MODULEPATH`
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate
 to the currently loaded compiler environment module.
+
+### Environment Modules
+
+In order to access the UPC++ installation on Summit, one must run  
+```bash
+$ module use /gpfs/alpine/world-shared/csc296/summit/modulefiles
+```
+to add a non-default directory to the `MODULEPATH` before the UPC++ environment
+modules will be accessible.  We recommend inclusion of this command in ones
+shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
+
+If not adding the command to ones shell startup files, the `module use ...`
+command will be required once per login shell in which you need a `upcxx`
+environment module.
 
 There are two distinct environment modules available for UPC++:
 
@@ -145,20 +162,10 @@ On Summit, the UPC++ environment modules select a default network of `ibv`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=ibv ...`.
 
+### Caveats
+
 Please note that UPC++ does not yet work with the IBM XL compilers (the default
 compiler family on Summit).
-
-### Setting MODULEPATH
-
-In order to access the UPC++ installation on Summit, one
-must run `module use /gpfs/alpine/world-shared/csc296/summit/modulefiles` to
-add a non-default directory to the `MODULEPATH` before the UPC++ environment
-modules will be accessible.  We recommend inclusion of this command in ones
-shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
-
-If not adding the command to ones shell startup files, the `module use ...`
-command will be required once per login shell in which you need a `upcxx`
-environment module.
 
 ### Job launch on Summit
 
@@ -517,27 +524,34 @@ to transparently dispatch commands such as `upcxx` to an install appropriate
 to the currently loaded `PrgEnv-{intel,gnu,cray}` and compiler (`intel`,
 `gcc`, or `cce`) environment modules.
 
-On Theta, the UPC++ environment modules select a default network of `aries`.
-You can optionally specify this explicitly on the compile line with
-`upcxx -network=aries ...`.
+### Environment Modules
 
-### Setting MODULEPATH
+In order to access the UPC++ installation on Theta, one must run  
+```bash
+$ module use /projects/CSC250STPM17/modulefiles
+```
+to add a non-default directory to the `MODULEPATH` before the UPC++ environment
+modules will be accessible.  We recommend inclusion of this command in ones
+shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
 
-In order to access the UPC++ installation on Theta,
-one must `module use ...` to add a non-default directory to the `MODULEPATH`
-before the UPC++ environment modules will be accessible.  We recommend
-inclusion of the required command in ones `$HOME/.modulerc` to make it
-persistent.  This file must begin with a `#%Module` line to be accepted by
-the `module` command.
+If not adding the command to ones shell startup files, the `module use ...`
+command will be required once per login shell and batch job in which you need a
+`upcxx` environment module.
 
+It is also possible to instead include the required command in ones
+`$HOME/.modulerc` to make it persistent.  This file must begin with a
+`#%Module` line to be accepted by the `module` command.  This approachh may
+have a slight advantage over the shell startup files in that a `module use ...`
+is not needed in a batch job (though `module load upcxx` still is).  
 A complete `.modulerc` suitable for Theta:
 ```
 #%Module
 module use /projects/CSC250STPM17/modulefiles
 ```
 
-If not using `.modulerc`, the `module use ...` command will be required once
-per login shell in which you need a `upcxx` environment module.
+On Theta, the UPC++ environment modules select a default network of `aries`.
+You can optionally specify this explicitly on the compile line with
+`upcxx -network=aries ...`.
 
 ### Batch jobs 
 
@@ -546,8 +560,9 @@ settings from the submit-time environment, meaning both the `module use ...`
 and `module load upcxx` may be required in batch jobs which use `upcxx-run`.
 This is shown in the example below.
 
-### Interactive example (assuming use of .modulerc):
+### Interactive example
 ```bash
+theta$ module use /projects/CSC250STPM17/modulefiles
 theta$ module load upcxx
 
 theta$ upcxx --version
@@ -576,6 +591,7 @@ Hello from 1 of 4
 Hello from 3 of 4
 Hello from 2 of 4
 ```
+
 ### CMake
 
 A `UPCXX` CMake package is provided in the UPC++ install on Theta, as
