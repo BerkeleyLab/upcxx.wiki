@@ -1,8 +1,15 @@
 * [UPCXX nightly test results](https://upc-bugs.lbl.gov/upc_tests/index.php?date=newest&opt_dbg=both&branch=ALL&failtype_inc=Exclude&keyword_cnt=5&keyword%5B%5D=upcxx)
 
 1. Verify that GitLab/pushbuild CI is passing on all supported platforms
+    1. Manually run the following non-standard GitLab experiments:
+         1. Single-rank `CI_RANKS=1`
+         1. Any high-risk non-default configure options not covered in GitLab, eg
+              1. Previous GASNet release: `--with-gasnet=https://bitbucket.org/berkeleylab/gasnet/get/master.tar.gz`
+              1. `--disable-ccs-rpc`
+              1. `--enable-discontig-ranks`
     1. Any test failures should have corresponding triaged issues, with workarounds whenever possible
-1. `configure --enable-valgrind` on dirac and run a valgrind test to find memory leaks:
+1. Valgrind check for memory leaks in GPU tests on dirac CX5: (not covered by GitLab)
+    * `configure --enable-valgrind --enable-cuda --enable-hip --with-hip-home=/opt/rocm --with-hip-platform=nvidia ` 
     * `env UPCXX_VERBOSE=1 UPCXX_OVERSUBSCRIBED=1 OMP_NUM_THREADS=1 TEST_ARGS_PERSONA_EXAMPLE=100 make -j16 dev-check-debug NETWORKS=smp RUN_WRAPPER='timeout -k 15m 10m $(VALGRIND_WRAPPER)' NO_TESTS=neg-`
    * Any leaks should be triaged and fixed or annotated as known issues
 1. Update UPCXX_VERSION and UPCXX_SPEC_VERSION definitions in src/version.hpp 
