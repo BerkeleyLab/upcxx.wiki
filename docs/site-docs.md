@@ -43,6 +43,8 @@ centers, and assumes general familiarity with the use of the systems.
 
 ## NERSC Cori (Haswell and KNL nodes)
 
+![NERSC Cori](../img/system-cori.jpg)
+
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate to
 the currently loaded `PrgEnv-{intel,gnu,cray}`, `craype-{haswell,mic-knl}` and
@@ -120,6 +122,8 @@ PGAS implementations, and not to GASNet-based ones such as UPC++.
 ------------------------------
 
 ## NERSC Perlmutter
+
+![Perlmutter](../img/system-perlmutter.jpg)
 
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate to
@@ -223,6 +227,8 @@ module loaded, CMake should "just work".
 ------------------------------
 
 ## OLCF Summit
+
+![OLCF Summit](../img/system-summit.jpg)
 
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate
@@ -603,6 +609,8 @@ For more details, search for `GASNET_USE_FENCED_PUTS` in the
 
 ## OLCF Crusher
 
+![OLCF Crusher](../img/system-crusher.jpg)
+
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate to
 the currently loaded `PrgEnv-{gnu,cray,amd}` and compiler (`gcc`, `cce`, `amd`)
@@ -713,6 +721,8 @@ module loaded, CMake should "just work".
 
 ## OLCF Spock
 
+![OLCF Spock](../img/system-spock.jpg)
+
 Spock at OLCF is very similar to Crusher, but with some differences in
 hardware and software versions.  Consequently, the `upcxx` environment modules
 for Spock differ from those for Crusher, and object files, libraries and
@@ -732,6 +742,8 @@ $ module use /gpfs/alpine/world-shared/csc296/$LMOD_SYSTEM_NAME/modulefiles
 ------------------------------
 
 ## ALCF Theta
+
+![ALCF Theta](../img/system-theta.jpg)
 
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate
@@ -817,6 +829,8 @@ With the `upcxx` and `cmake` environment modules both loaded, CMake should
 ------------------------------
 
 ## NERSC Cori GPU nodes
+
+![NERSC Cori GPU](../img/system-cori-gpu.jpg)
 
 In addition to their primary Cray XC system, Cori, NERSC maintains a small
 *non-production* cluster of GPU-equipped nodes connected by multirail
