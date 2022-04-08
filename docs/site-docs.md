@@ -231,8 +231,13 @@ In order to access the UPC++ installation on Summit, one must run
 $ module use /gpfs/alpine/world-shared/csc296/summit/modulefiles
 ```
 to add a non-default directory to the `MODULEPATH` before the UPC++ environment
-modules will be accessible.  We recommend inclusion of this command in ones
-shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
+modules will be accessible.  We recommend this be done in ones shell startup
+files, such as `$HOME/.login` or `$HOME/.bash_profile`.  However, to ensure
+compatibility with other OLCF systems sharing the same `$HOME`, the following
+form should be used:  
+```bash
+$ module use /gpfs/alpine/world-shared/csc296/$LMOD_SYSTEM_NAME/modulefiles
+```
 
 If not adding the command to ones shell startup files, the `module use ...`
 command will be required once per login shell in which you need a `upcxx`
@@ -594,19 +599,127 @@ For more details, search for `GASNET_USE_FENCED_PUTS` in the
 
 ## OLCF Crusher
 
-COMING SOON: installs of UPC++ on OLCF's Crusher via environment modules.
+Stable installs are available through environment modules.  A wrapper is used
+to transparently dispatch commands such as `upcxx` to an install appropriate to
+the currently loaded `PrgEnv-{gnu,cray,amd}` and compiler (`gcc`, `cce`, `amd`)
+environment modules.
 
-Run `module use /gpfs/alpine/world-shared/csc296/crusher/modulefiles` to add
-the necessary non-default directory to your `MODULEPATH`
+### Environment Modules
+
+In order to access the UPC++ installation on Crusher, one must run  
+```bash
+$ module use /gpfs/alpine/world-shared/csc296/crusher/modulefiles
+```
+to add a non-default directory to the `MODULEPATH` before the UPC++ environment
+modules will be accessible.  We recommend this be done in ones shell startup
+files, such as `$HOME/.login` or `$HOME/.bash_profile`.  However, to ensure
+compatibility with other OLCF systems sharing the same `$HOME`, the following
+form should be used:  
+```bash
+$ module use /gpfs/alpine/world-shared/csc296/$LMOD_SYSTEM_NAME/modulefiles
+```
+
+If not adding the command to ones shell startup files, the `module use ...`
+command will be required once per login shell in which you need a `upcxx`
+environment module.
+
+There are two distinct environment modules available for UPC++:
+
+  + `upcxx-hip`  
+    This module supports "memory kinds", a UPC++ feature that enables
+    communication to/from CUDA memory when utilizing `upcxx::device_allocator`.
+  + `upcxx`  
+    This omits support for `upcxx::device_allocator<upcxx::hip>`,
+    resulting in a small potential speed-up for applications which do not
+    require this feature.
+
+### Caveats
+
+Support in UPC++ for the HPE Cray EX platform utilizes GASNet-EX's
+`ofi-conduit` which is currently considered "experimental".  While support is
+believed to be complete and correct, performance has not yet been tuned.  Every
+run of a UPC++ application on Crusher will issue a warning message to remind
+you of this.
+
+The installs provided on Crusher utilize the Cray Programming Environment, and
+the `cc` and `CC` compiler wrappers in particular.  It is possible to use
+`upcxx` (or `CC` and `upcxx-meta`) to link code compiled with the "native
+compliers" such as `g++` and `amdclang++` (provided they match the `PrgEnv-*`
+module).  However, direct use of the native compilers to link UPC++ code is not
+supported with these installs.
+
+Currently, we have insufficient experience with `PrgEnv-amd` to include it in
+our list of supported compilers.  However, we *are* providing corresponding
+builds on Crusher.  We encourage reporting (to our
+[issue tracker](https://upcxx-bugs.lbl.gov)) of difficulties specific to this
+PrgEnv.
+
+### Batch jobs
+
+By default, batch jobs on Crusher inherit both `$PATH` and the `$MODULEPATH`
+from the environment at the time the job is submitted/requested using `sbatch`
+or `salloc`.  So, no additional steps are needed to use `upcxx-run` if a
+`upcxx` environment module was loaded when `sbatch` or `salloc` ran.
+
+### Interactive example:  
+```bash
+crusher$ module use /global/common/software/m2878/crusher/modulefiles
+
+crusher$ module load upcxx
+
+crusher$ upcxx --version
+UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
+Copyright (c) 2022, The Regents of the University of California,
+through Lawrence Berkeley National Laboratory.
+https://upcxx.lbl.gov
+
+Cray clang version 13.0.0  (24b043d62639ddb4320c86db0b131600fdbc6ec6)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /opt/cray/pe/cce/13.0.0/cce-clang/x86_64/share/../bin
+
+crusher$ upcxx -O hello-world.cpp -o hello-world.x
+
+crusher$ salloc -t 5 --nodes 2
+salloc: Granted job allocation 96088
+salloc: Waiting for resource configuration
+salloc: Nodes crusher[083-084] are ready for job
+crusher083$ upcxx-run -n 4 -N 2 ./hello-world.x
+ WARNING: ofi-conduit is experimental and should not be used for
+          performance measurements.
+          Please see `ofi-conduit/README` for more details.
+Hello from 0 of 4
+Hello from 1 of 4
+Hello from 2 of 4
+Hello from 3 of 4
+```
+
+### CMake
+
+A `UPCXX` CMake package is provided in the UPC++ install on Crusher, as
+described in [README.md](../README.md).  Thus with the `upcxx` environment
+module loaded, CMake should "just work".
 
 ------------------------------
 
 ## OLCF Spock
 
-COMING SOON: installs of UPC++ on OLCF's Spock via environment modules.
+Spock at OLCF is very similar to Crusher, but with some differences in
+hardware and software versions.  Consequently, the `upcxx` environment modules
+for Spock differ from those for Crusher, and object files, libraries and
+executables for the two systems are *not* interchangeable.
 
-Run `module use /gpfs/alpine/world-shared/csc296/spock/modulefiles` to add
-the necessary non-default directory to your `MODULEPATH`
+Despite those differences, *use* of `upcxx` is nearly identical.  Everything
+described immediately above for Crusher is true on Spock, so long as the
+correct environment modules are used:  
+```bash
+$ module use /global/common/software/m2878/spock/modulefiles
+```
+OR  
+```bash
+$ module use /gpfs/alpine/world-shared/csc296/$LMOD_SYSTEM_NAME/modulefiles
+```
 
 ------------------------------
 
