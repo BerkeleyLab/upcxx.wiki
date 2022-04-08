@@ -140,7 +140,7 @@ If not adding the command to ones shell startup files, the `module use ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
-There are two distinct environment modules available for UPC++:
+Environment modules provide two alternative installations of the UPC++ library:
 
   + `upcxx-cuda`  
     This module supports "memory kinds", a UPC++ feature that enables
@@ -149,6 +149,10 @@ There are two distinct environment modules available for UPC++:
     This omits support for `upcxx::device_allocator<upcxx::cuda_device>`,
     resulting in a small potential speed-up for applications which do not
     require this feature.
+
+On Perlmutter, the UPC++ environment modules select a default network of `ofi`.
+You can optionally specify this explicitly on the compile line with
+`upcxx -network=ofi ...`.
 
 ### Caveats
 
@@ -243,7 +247,7 @@ If not adding the command to ones shell startup files, the `module use ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
-There are two distinct environment modules available for UPC++:
+Environment modules provide two alternative installations of the UPC++ library:
 
   + `upcxx-cuda`  
     This module supports "memory kinds", a UPC++ feature that enables
@@ -623,7 +627,7 @@ If not adding the command to ones shell startup files, the `module use ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
-There are two distinct environment modules available for UPC++:
+Environment modules provide two alternative installations of the UPC++ library:
 
   + `upcxx-hip`  
     This module supports "memory kinds", a UPC++ feature that enables
@@ -632,6 +636,10 @@ There are two distinct environment modules available for UPC++:
     This omits support for `upcxx::device_allocator<upcxx::hip>`,
     resulting in a small potential speed-up for applications which do not
     require this feature.
+
+On Crusher, the UPC++ environment modules select a default network of `ofi`.
+You can optionally specify this explicitly on the compile line with
+`upcxx -network=ofi ...`.
 
 ### Caveats
 
