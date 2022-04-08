@@ -765,7 +765,7 @@ command will be required once per login shell and batch job in which you need a
 
 It is also possible to instead include the required command in ones
 `$HOME/.modulerc` to make it persistent.  This file must begin with a
-`#%Module` line to be accepted by the `module` command.  This approachh may
+`#%Module` line to be accepted by the `module` command.  This approach may
 have a slight advantage over the shell startup files in that a `module use ...`
 is not needed in a batch job (though `module load upcxx` still is).  
 A complete `.modulerc` suitable for Theta:
@@ -809,6 +809,7 @@ Memory mode set to cache quad for queue debug-cache-quad
 Wait for job 418194 to start...
 Opening interactive session to 3833,3836
 thetamom3$ # Note that modules have reset to defaults
+thetamom3$ module use /projects/CSC250STPM17/modulefiles
 thetamom3$ module load upcxx
 thetamom3$ upcxx-run -n 4 -N 2 ./a.out
 Hello from 0 of 4
