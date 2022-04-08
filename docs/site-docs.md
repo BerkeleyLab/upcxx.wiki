@@ -679,8 +679,7 @@ or `salloc`.  So, no additional steps are needed to use `upcxx-run` if a
 
 ### Interactive example:  
 ```bash
-crusher$ module use /global/common/software/m2878/crusher/modulefiles
-
+crusher$ module use /gpfs/alpine/world-shared/csc296/crusher/modulefiles
 crusher$ module load upcxx
 
 crusher$ upcxx --version
@@ -732,7 +731,7 @@ Despite those differences, *use* of `upcxx` is nearly identical.  Everything
 described immediately above for Crusher is true on Spock, so long as the
 correct environment modules are used:  
 ```bash
-$ module use /global/common/software/m2878/spock/modulefiles
+$ module use /gpfs/alpine/world-shared/csc296/spock/modulefiles
 ```
 OR  
 ```bash
