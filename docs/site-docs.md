@@ -60,6 +60,35 @@ On Cori, the UPC++ environment modules select a default network of `aries`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=aries ...`.
 
+### Job launch
+
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
+which in the case of Cori Haswell and KNL nodes uses `srun`, along with the
+addition of some sane default core bindings.  To have full control over process
+placement and thread pinning, users are advised to consider launching their
+UPC++ applications directly with `srun`.  However, one should do so only with
+the `upcxx` environment module loaded to ensure the appropriate environment
+variable settings.
+
+If you would normally have passed `-shared-heap` to `upcxx-run`, then you
+should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
+relevant environment variables set (or inherited) by `upcxx-run` can be listed
+by adding `-show` to your `upcxx-run` command.
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the UPC++ v1.0 Programmer's Guide.
+
+### Single-node runs
+
+On a system like Cori, there are multiple complications related to launch of
+executables compiled for `-network=smp` such that no use of `srun` (or simple
+wrappers around it) can provide a satisfactory solution in general.  Therefore,
+we recommend that for single-node (shared memory) application runs on Cori, one
+should compile for the default network (aries).  It is also acceptable to use
+`-network=mpi`, such as may be required for some hybrid applications (UPC++ and
+MPI in the same executable).  However, note that in multi-node runs
+`-network=mpi` imposes a significant performance penalty.
+
 ### Batch jobs
 
 By default, batch jobs on Cori inherit both `$PATH` and the `$MODULEPATH` from
@@ -179,6 +208,34 @@ Currently, we have insufficient experience with `PrgEnv-nvidia` and
 our [issue tracker](https://upcxx-bugs.lbl.gov)) of difficulties specific to
 these two PrgEnv's.
 
+### Job launch
+
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
+which in the case of Perlmutter uses `srun`.  To have full control over process
+placement, thread pinning and GPU allocation, users are advised to consider
+launching their UPC++ applications directly with `srun`.  However, one should
+do so only with the `upcxx` or `upcxx-cuda` environment module loaded to ensure
+the appropriate environment variable settings.
+
+If you would normally have passed `-shared-heap` to `upcxx-run`, then you
+should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
+relevant environment variables set (or inherited) by `upcxx-run` can be listed
+by adding `-show` to your `upcxx-run` command.
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the UPC++ v1.0 Programmer's Guide.
+
+### Single-node runs
+
+On a system like Perlmutter, there are multiple complications related to launch
+of executables compiled for `-network=smp` such that no use of `srun` (or
+simple wrappers around it) can provide a satisfactory solution in general.
+Therefore, we recommend that for single-node (shared memory) application runs
+on Perlmutter, one should compile for the default network (ofi).  It is also
+acceptable to use `-network=mpi`, such as may be required for some hybrid
+applications (UPC++ and MPI in the same executable).  However, note that in
+multi-node runs `-network=mpi` imposes a significant performance penalty.
+
 ### Batch jobs
 
 By default, batch jobs on Perlmutter inherit both `$PATH` and the `$MODULEPATH`
@@ -275,7 +332,7 @@ You can optionally specify this explicitly on the compile line with
 Please note that UPC++ does not yet work with the IBM XL compilers (the default
 compiler family on Summit).
 
-### Job launch on Summit
+### Job launch
 
 The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper
 around the `jsrun` job launcher on Summit.  The majority of the resource
@@ -423,6 +480,18 @@ Where the `1:` indicates this is the first `jsrun` in a given job, and the
 _second_ field is a rank (both due to use of `--stdio_mode prepended`).
 Cores 21 and 43 are reserved to system use and thus never appear this output.
 
+### Single-node runs
+
+On a system configured as Summit has been, there are multiple complications
+related to launch of executables compiled for `-network=smp` such that no use
+of `jsrun` (or simple wrappers around it) can provide a satisfactory solution
+in general.  Therefore, the provided installations on Summit do not support
+`-network=smp`.  We recommend that for single-node (shared memory) application
+runs on Summit, one should compile for the default network (ibv).  It is also
+acceptable to use `-network=mpi`, such as may be required for some hybrid
+applications (UPC++ and MPI in the same executable).  However, note that in
+multi-node runs `-network=mpi` imposes a significant performance penalty.
+
 ### Batch jobs
 
 By default, batch jobs on Summit inherit both `$PATH` and the `$MODULEPATH`
@@ -461,17 +530,6 @@ Hello world from process 2 out of 4 processes
 Hello world from process 3 out of 4 processes
 Hello world from process 1 out of 4 processes
 ```
-
-### Single-node runs on Summit
-
-On a system configured as Summit has been, there are multiple complications
-related to launch of executables compiled for `-network=smp` such that no use
-of `jsrun` (or simple wrappers around it) can provide a satisfactory solution
-in general.  Therefore, the provided installations on Summit do not support
-`-network=smp`.  We recommend that for single-node (shared memory) application
-runs on Summit, one should compile for the default network (ibv).  It is also
-acceptable to use `-network=mpi`, such as may be required for some hybrid
-applications (UPC++ and MPI in the same executable).
 
 ### CMake
 
@@ -670,6 +728,34 @@ builds on Crusher.  We encourage reporting (to our
 [issue tracker](https://upcxx-bugs.lbl.gov)) of difficulties specific to this
 PrgEnv.
 
+### Job launch
+
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
+which in the case of Crusher uses `srun`.  To have full control over process
+placement, thread pinning and GPU allocation, users are advised to consider
+launching their UPC++ applications directly with `srun`.  However, one should
+do so only with the `upcxx` or `upcxx-hip` environment module loaded to ensure
+the appropriate environment variable settings.
+
+If you would normally have passed `-shared-heap` to `upcxx-run`, then you
+should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
+relevant environment variables set (or inherited) by `upcxx-run` can be listed
+by adding `-show` to your `upcxx-run` command.
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the UPC++ v1.0 Programmer's Guide.
+
+### Single-node runs
+
+On a system like Crusher, there are multiple complications related to launch of
+executables compiled for `-network=smp` such that no use of `srun` (or simple
+wrappers around it) can provide a satisfactory solution in general.  Therefore,
+we recommend that for single-node (shared memory) application runs on Crusher,
+one should compile for the default network (ofi).  It is also acceptable to use
+`-network=mpi`, such as may be required for some hybrid applications (UPC++ and
+MPI in the same executable).  However, note that in multi-node runs
+`-network=mpi` imposes a significant performance penalty.
+
 ### Batch jobs
 
 By default, batch jobs on Crusher inherit both `$PATH` and the `$MODULEPATH`
@@ -778,6 +864,34 @@ On Theta, the UPC++ environment modules select a default network of `aries`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=aries ...`.
 
+### Job launch
+
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
+which in the case of Theta uses `aprun`.  To have full control over process
+placement and thread pinning, users are advised to consider launching their
+UPC++ applications directly with `aprun`.  However, one should do so only with
+the `upcxx` environment module loaded to ensure the appropriate environment
+variable settings.
+
+If you would normally have passed `-shared-heap` to `upcxx-run`, then you
+should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
+relevant environment variables set (or inherited) by `upcxx-run` can be listed
+by adding `-show` to your `upcxx-run` command.
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the UPC++ v1.0 Programmer's Guide.
+
+### Single-node runs
+
+On a system like Theta, there are multiple complications related to launch of
+executables compiled for `-network=smp` such that no use of `aprun` (or simple
+wrappers around it) can provide a satisfactory solution in general.  Therefore,
+we recommend that for single-node (shared memory) application runs on Theta,
+one should compile for the default network (aries).  It is also acceptable to
+use `-network=mpi`, such as may be required for some hybrid applications (UPC++
+and MPI in the same executable).  However, note that in multi-node runs
+`-network=mpi` imposes a significant performance penalty.
+
 ### Batch jobs 
 
 COBALT jobs (both batch and interactive) do *not* inherit the necessary
@@ -870,6 +984,35 @@ The `upcxx-gpu` environment module selects a default network of `ibv`.  You
 can optionally specify this explicitly on the compile line with `upcxx
 -network=ibv ...`.
 
+### Job launch
+
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
+which in the case of the Cori GPU nodes simply runs `srun`.  To have full
+control over process placement, thread pinning and GPU allocation, users are
+advised to consider launching their UPC++ applications directly with `srun`.
+However, one should do so only with the `upcxx-gpu` environment module loaded
+due to the importance of the environment variable settings for use of multiple
+InfiniBand ports, alluded to above.
+
+If you would normally have passed `-shared-heap` to `upcxx-run`, then you
+should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
+relevant environment variables set (or inherited) by `upcxx-run` can be listed
+by adding `-show` to your `upcxx-run` command.
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the UPC++ v1.0 Programmer's Guide.
+
+### Single-node runs
+
+On a system like Cori GPU, there are multiple complications related to launch
+of executables compiled for `-network=smp` such that no use of `srun` (or
+simple wrappers around it) can provide a satisfactory solution in general.
+Therefore, we recommend that for single-node (shared memory) application runs
+on Cori GPU, one should compile for the default network (ibv).  It is also
+acceptable to use `-network=mpi`, such as may be required for some hybrid
+applications (UPC++ and MPI in the same executable).  However, note that in
+multi-node runs `-network=mpi` imposes a significant performance penalty.
+
 ### Interactive example:  
 
 Please note that, contrary to all prior examples, the `upcxx` (compile) takes
@@ -948,21 +1091,3 @@ performance.  At this time we strongly advise against changing any `GASNET_*`
 or `UPCXX_*` environment variables set by the `upcxx-gpu` environment module
 unless you are certain you know what you are doing.  (Running `module show
 upcxx-gpu` on a GPU node will show what it sets).
-
-### Job launch on Cori GPU nodes
-
-The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
-which in the case of the Cori GPU nodes simply runs `srun`.  To have full
-control over process placement, thread pinning and GPU allocation, users are
-advised to consider launching their UPC++ applications directly with `srun`.
-However, one should do so only with the `upcxx-gpu` environment module loaded
-due to the importance of the environment variable settings for use of multiple
-InfiniBand ports, alluded to above.
-
-If you would normally have passed `-shared-heap` to `upcxx-run`, then you
-should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
-relevant environment variables set (or inherited) by `upcxx-run` can be listed
-by adding `-show` to your `upcxx-run` command.
-Additional information is available in the
-[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
-chapter of the programmer's guide.
