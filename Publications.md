@@ -49,6 +49,9 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ Posters and Presentations
 
+* "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM22-Poster-Pagoda.pdf)",     
+Poster at Exascale Computing Project (ECP) Annual Meeting, May 2022.
+
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM21-Poster-Pagoda.pdf)",     
 Poster at Exascale Computing Project (ECP) Annual Meeting, April 2021.
 
