@@ -18,7 +18,7 @@ A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, includ
        is available [online](https://upcxx.lbl.gov/wiki/docs/site-docs.md).
      * Includes all of the documentation
      * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
-* [**UPC++ Programmer's Guide**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2022.3.0.pdf) (PDF)
+* [**UPC++ Programmer's Guide**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2022.3.0-2.pdf) (PDF)
      * A gentle introduction to UPC++ with examples and descriptions.
      * Also available online as a [single HTML page](https://upcxx.lbl.gov/docs/html/guide.html)
 * [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2022.3.0.pdf) (PDF)
