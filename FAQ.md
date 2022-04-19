@@ -131,6 +131,16 @@ Note your callbacks can safely refer to static/global variables by *name*, which
 
 ---
 
+## Do RPC callbacks incur concurrency or thread-safety issues?
+
+No. 
+
+Remote Procedure Call (RPC) callbacks always execute sequentially and synchronously inside user-level progress for the thread holding the unique "master persona" (a special persona that is initially granted to the thread calling `upcxx::init()` on each process). User-level progress only occurs inside a handful of explicit UPC++ library calls (e.g. `upcxx::progress()` and `upcxx::future::wait()`).
+
+For more details, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#master-persona).
+
+---
+
 ### Can you make an RPC call from within a RPC callback? When I try to wait on the nested RPC I get an error/hang.
 
 You can absolutely launch RPC, RMA or other communication from within an RPC callback. However you cannot *wait* on the completion of communication from within the RPC callback. If you run in debug mode you'll get an error message explaining that, e.g.: "You have attempted to wait() on a non-ready future within upcxx progress, this is prohibited because it will never complete."
@@ -308,6 +318,14 @@ Nothing prevents use of CUDA Managed Memory for objects outside a UPC++ device s
 ### Is a UPC++ rank a thread or a process? How does UPC++ allow one rank to directly access the memory of another rank? 
 
 Like MPI, a UPC++ rank is a process. How they are created is platform dependent, but you can count on fork() being a popular case for non-supercomputers. Typically, UPC++ processes use process shared memory (POSIX shm_***) to communicate within a node. Several other OS-level shared memory bypass mechanisms are also supported - see [GASNet documentation on "GASNet inter-Process SHared Memory (PSHM)"](https://gasnet.lbl.gov/dist/README) for details.
+
+---
+
+### How can I control the size of the shared heap segment?
+
+The shared heap segment size for each process is determined at job creation and remains fixed for the lifetime of the job. The easiest way to control the shared segment size is the `upcxx-run -shared-heap=HEAPSZ` argument, where `HEAPSZ` can be either an absolute per-process size (e.g., `-shared-heap=512MB`, `-shared-heap=2GB`, etc) or a percentage of physical memory (e.g., `-shared-heap=50%`, which devotes half of compute-node physical memory to shared heap, divided evenly between co-located processes).
+
+For details on `upcxx-run` see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#running-upc-programs)
 
 ---
 
