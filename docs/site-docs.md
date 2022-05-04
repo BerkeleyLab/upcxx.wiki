@@ -329,8 +329,32 @@ You can optionally specify this explicitly on the compile line with
 
 ### Caveats
 
+#### No support for IBM XL compilers
+
 Please note that UPC++ does not yet work with the IBM XL compilers (the default
 compiler family on Summit).
+
+#### Module name conflicts with E4S SDK
+
+Currently the default `MODULEPATH` on Summit includes center-provided E4S SDK
+installs of UPC++ which are not (yet) as well integrated as the ones described
+here.  It is currently safe to load `upcxx` and `upcxx-cuda` if one wishes to
+use the latest installs described here (the default, and our strong
+recommendation).  However, `module load upcxx/[version]` *may* resolve to
+something different than what one was expecting.
+
+The `MODULEPATH` may change each time one loads a `gcc` module, among others.
+This could silently give the E4S SDK installs precedence over the ones intended
+by the `module use` command above.  Consequently, it is advisable to check
+prior to loading a `upcxx` environment module, as follows.  A command such as
+`module --loc show upcxx/2022.3.0` will show the full path which would be
+loaded (*without* making changes to ones environment).  If the result does
+*not* begin with `/gpfs/alpine/world-shared/csc296`, then one should repeat the
+`module use` command above to restore the precedence of the installs provided
+by the maintainers of UPC++.
+
+Note that these changes to `MODULEPATH` are only relevant _until_ you have
+loaded a UPC++ environment module.
 
 ### Job launch
 
