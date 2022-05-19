@@ -101,6 +101,7 @@
     1. Ask Dan to run deadlinkchecker scan on the updated site
     1. Run an [W3C link check on the guide](https://validator.w3.org/checklink?uri=https%3A%2F%2Fupcxx.lbl.gov%2Fdocs%2Fhtml%2Fguide.html&hide_redirects=on&hide_type=all&depth=&check=Check) to validate internal linkage (ignore warnings about "data URIs")
     1. Run an [W3C link check on the FAQ](https://validator.w3.org/checklink?uri=https%3A%2F%2Fbitbucket.org%2Fberkeleylab%2Fupcxx%2Fwiki%2FFAQ&hide_redirects=on&hide_type=all&depth=&check=Check) to validate anchor linkage to the guide
+    1. Run an [W3C link check on INSTALL](https://validator.w3.org/checklink?uri=https%3A%2F%2Fbitbucket.org%2Fberkeleylab%2Fupcxx%2Fwiki%2FINSTALL&hide_redirects=on&hide_type=all&depth=&check=Check) to validate anchor linkage
 1. Add md5sum of each download (code, guide, spec) to announcement
 1. Send the announcement
     To: upcxx@googlegroups.com, upcxx-announce@lbl.gov
