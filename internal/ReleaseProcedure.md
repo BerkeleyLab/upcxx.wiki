@@ -31,7 +31,7 @@
     1. validate tech report number and version number on the cover and PDF metadata are correct
     1. Post HTML version to a private location and run a [W3C link check](https://validator.w3.org/checklink) to validate internal linkage (ignore warnings about "data URIs")
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
-    1. TAG the [guide repo](https://bitbucket.org/berkeleylab/upcxx-prog-guide)
+    1. TAG the guide repo
     1. Advance patch number in upcxx-prog-guide/Makefile   
 1. Commit final spec PDF to docs/spec.pdf
     1. validate tech report version number on the cover is correct
