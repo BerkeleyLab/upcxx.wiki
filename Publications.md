@@ -155,6 +155,12 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 # UPC++ v1.0 Application Partners: Publications and Presentations #
 
+* B. B. Fraguela, D. Andrade.    
+"[**The new UPC++ DepSpawn high performance library for data-flow computing with hybrid parallelism**](https://gac.udc.es/~basilio/papers/Fraguela22-UPCxxDepSpawn.pdf)".    
+International Conference on Computational Science (ICCS 2022).
+Lecture Notes in Computer Science vol. 13350. pp. 761–774, June 2022.     
+http://dx.doi.org/10.1007/978-3-031-08751-6_55
+
 * M. Moses, S. Hofmeyr, J. Cannon, A. Andrews, R. Gridley, M. Hinga, K. Leyba, A. Pribisova, V. Surjadidjaja, H. Tasnim, S. Forrest    
 "[**Spatially distributed infection increases viral load in a computational model of SARS-CoV-2 lung infection**](https://www.biorxiv.org/content/10.1101/2021.05.19.444569)"    
 PLOS Computational Biology 17(12) (2021)    
