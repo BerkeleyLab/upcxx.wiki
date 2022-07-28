@@ -313,7 +313,20 @@ Nothing prevents use of CUDA Managed Memory for objects outside a UPC++ device s
 
 ---
 
-# Running UPC++ Programs
+# Building and Running UPC++ Programs
+
+### How should I compile and link my program that uses UPC++?
+
+The `upcxx` compiler wrapper is the best and recommended way to compile most programs using UPC++ from the command line or Makefiles. It's a script that works analogously to the familiar `mpicxx` wrapper, in that it invokes the underlying C++ compiler with the provided options, and automatically prepends the options necessary for including/linking the UPC++ library. 
+
+For details on `upcxx`, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#compiling-upc-programs)
+
+For CMake projects, a UPCXX CMake package is provided in the installation directory. To use it in a CMake project, append the UPC++ installation directory to the `CMAKE_PREFIX_PATH` variable (`cmake ... -DCMAKE_PREFIX_PATH=/path/to/upcxx/install/prefix ...`), then use `find_package(UPCXX)` in the
+CMakeLists.txt file of the project.
+
+Some advanced use cases (notably when composing a hybrid of UPC++ with certain other parallel programming models) might require more manual control of the underlying compiler commands. For those use cases there is also a `upcxx-meta` script that directly supplies the relevant compiler flags, analogously to the `pkg-config` tool. For details on `upcxx-meta`, see [the README section](https://bitbucket.org/berkeleylab/upcxx/wiki/README#markdown-header-compiling-against-upc4343-in-makefiles).
+
+---
 
 ### Is a UPC++ rank a thread or a process? How does UPC++ allow one rank to directly access the memory of another rank? 
 
