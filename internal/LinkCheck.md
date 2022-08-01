@@ -1,6 +1,8 @@
 # Link Check List
 
-This page exists to hold a list of links for regular scanning by our link checking service, in order to detect broken redirection links. Note our scan is currently configured to check up to 1000 links per page and total.
+This page exists to hold a list of links for regular scanning by our link checking service, in order to detect broken redirection links. 
+
+**Note our scan is currently configured to check up to 1000 links per page and total.**
 
 ## go.lbl.gov redirections: 
 
@@ -10,14 +12,17 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/bonachea>
 * <https://go.lbl.gov/caffeine>
 * <https://go.lbl.gov/class>
+* <https://go.lbl.gov/costin-iancu>
 * <https://go.lbl.gov/crd>
 * <https://go.lbl.gov/cs>
+* <https://go.lbl.gov/damian-rouson?
 * <https://go.lbl.gov/dan-bonachea>
 * <https://go.lbl.gov/dan.bonachea>
 * <https://go.lbl.gov/dobonachea>
 * <https://go.lbl.gov/flexflow>
 * <https://go.lbl.gov/gasnet>
 * <https://go.lbl.gov/gasnet-2021_9_0>
+* <https://go.lbl.gov/gasnet-2022_3_0>
 * <https://go.lbl.gov/gasnet-bugs>
 * <https://go.lbl.gov/gasnet-zoom>
 * <https://go.lbl.gov/hipmer>
@@ -26,6 +31,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/pagoda-hpc-dev>
 * <https://go.lbl.gov/pagoda-zoom>
 * <https://go.lbl.gov/paradise>
+* <https://go.lbl.gov/paul-hargrove>
 * <https://go.lbl.gov/paw>
 * <https://go.lbl.gov/paw-atm>
 * <https://go.lbl.gov/paw-atm18>
@@ -33,6 +39,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/paw-atm20>
 * <https://go.lbl.gov/paw-atm21>
 * <https://go.lbl.gov/paw-atm21-hubb>
+* <https://go.lbl.gov/paw-atm22>
 * <https://go.lbl.gov/paw16>
 * <https://go.lbl.gov/paw17>
 * <https://go.lbl.gov/paw18>
@@ -41,6 +48,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/paw21>
 * <https://go.lbl.gov/paw21-kokkos-mpi-heat-conduction>
 * <https://go.lbl.gov/paw21-kokkos-upcxx-heat-conduction>
+* <https://go.lbl.gov/paw22>
 * <https://go.lbl.gov/rambutan>
 * <https://go.lbl.gov/sc20>
 * <https://go.lbl.gov/sc21>
@@ -59,6 +67,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/upc++>
 * <https://go.lbl.gov/upcxx>
 * <https://go.lbl.gov/upcxx-2021_9_0>
+* <https://go.lbl.gov/upcxx-2022_3_0>
 * <https://go.lbl.gov/upcxx-bugs>
 * <>
 * <>
