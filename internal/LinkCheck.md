@@ -116,3 +116,16 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <>
 * <>
 * <>
+
+## Orphaned DOIs
+
+These are **only** DOIs we manage which are **not** known to be linked from web pages covered by our automated DLC scanning (for example because they only appear in citations inside PDFs). In particular, DOIs to publications authored by group members should already be reachable from the crawls of our group/staff publication pages and should NOT be added here.
+
+
+* <https://doi.org/10.25344/S4RW2H> Cray White Paper WP- Aries01-1112,
+* <https://doi.org/10.25344/S4WK5S> Aurora press release
+* <https://doi.org/10.25344/S4D012> Cori KNL Top 500
+* <https://doi.org/10.25344/S4859K> Cori Haswell
+* <https://doi.org/10.25344/S48C7W> AM2 Spec
+* <>
+* <>
