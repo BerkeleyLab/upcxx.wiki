@@ -15,7 +15,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/costin-iancu>
 * <https://go.lbl.gov/crd>
 * <https://go.lbl.gov/cs>
-* <https://go.lbl.gov/damian-rouson?
+* <https://go.lbl.gov/damian-rouson>
 * <https://go.lbl.gov/dan-bonachea>
 * <https://go.lbl.gov/dan.bonachea>
 * <https://go.lbl.gov/dobonachea>
