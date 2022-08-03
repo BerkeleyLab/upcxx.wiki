@@ -29,6 +29,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/gasnet-bugs>
 * <https://go.lbl.gov/gasnet-zoom>
 * <https://go.lbl.gov/hipmer>
+* <https://go.lbl.gov/katherine-yelick>
 * <https://go.lbl.gov/pagoda>
 * <https://go.lbl.gov/pagoda-cxx-dev>
 * <https://go.lbl.gov/pagoda-hpc-dev>
