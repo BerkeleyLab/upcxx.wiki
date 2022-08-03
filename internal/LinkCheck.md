@@ -6,6 +6,8 @@ This page exists to hold a list of links for regular scanning by our link checki
 
 ## go.lbl.gov redirections: 
 
+**Please keep this list sorted alphabetically for ease of audit**
+
 * <https://go.lbl.gov/amcr>
 * <https://go.lbl.gov/amcrd>
 * <https://go.lbl.gov/blcr>
@@ -19,6 +21,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/dan-bonachea>
 * <https://go.lbl.gov/dan.bonachea>
 * <https://go.lbl.gov/dobonachea>
+* <https://go.lbl.gov/erich-strohmaier>
 * <https://go.lbl.gov/flexflow>
 * <https://go.lbl.gov/gasnet>
 * <https://go.lbl.gov/gasnet-2021_9_0>
@@ -62,6 +65,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/sc23>
 * <https://go.lbl.gov/sc24>
 * <https://go.lbl.gov/sc25>
+* <https://go.lbl.gov/steven-hofmeyr>
 * <https://go.lbl.gov/upc>
 * <https://go.lbl.gov/upc-bugs>
 * <https://go.lbl.gov/upc++>
