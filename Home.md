@@ -90,7 +90,7 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 
 Notable applications/kernels/frameworks using UPC++:
 
-* [HipMer](https://go.lbl.gov/hipmer) and [MetaHipMer 2](https://go.lbl.gov/mhm2): Extreme-Scale De Novo Genome Assemblers, developed by the ECP [ExaBiome Project](https://sites.google.com/lbl.gov/exabiome/)
+* [HipMer](https://go.lbl.gov/hipmer) and [MetaHipMer 2](https://go.lbl.gov/mhm2): Extreme-Scale De Novo Genome Assemblers, developed by the ECP [ExaBiome Project](https://go.lbl.gov/exabiome/)
 * [SIMCoV](https://github.com/AdaptiveComputationLab/simcov): 3-D agent-based cellular-level model of COVID-19 viral progression in human lungs ([press release](https://cs.lbl.gov/news-media/news/2022/simcov-models-cell-by-cell-spread-of-respiratory-infections/))
 * [NWChemEx](https://www.exascaleproject.org/research-project/nwchemex/): The [exascale successor to the widely used NWChem computational chemistry library](https://www.hpcwire.com/2021/04/29/nwchemex-computational-chemistry-code-for-the-exascale-era/) now includes support for UPC++-based communication in their critical Tensor Algebra for Many-body Methods (TAMM) module.
 * [symPACK](https://upcxx.lbl.gov/symPACK): A sparse symmetric matrix direct linear solver
