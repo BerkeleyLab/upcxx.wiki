@@ -132,5 +132,5 @@ These are **only** DOIs we manage which are **not** known to be linked from web 
 * <https://doi.org/10.25344/S4D012> Cori KNL Top 500
 * <https://doi.org/10.25344/S4859K> Cori Haswell
 * <https://doi.org/10.25344/S48C7W> AM2 Spec
-* <>
+* <https://doi.org/10.25344/S4N30W> NERSC-10 Workload Analysis
 * <>
