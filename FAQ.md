@@ -412,6 +412,30 @@ For more details about job spawning see [this guide section](https://upcxx.lbl.g
 
 
 ---
+ 
+### How do I solve run-time errors about missing shared libraries?
+
+Sometimes job startup can fail with shared library loading errors of the form:
+
+```text
+/lib64/libstdc++.so.6: version `GLIBCXX_3.4.26' not found
+```
+
+These are especially likely to crop up in multi-node runs, where a job spawning program is starting processes across remote nodes on your behalf, but those processes might not see appropriate `LD_LIBRARY_PATH`/`LD_RUN_PATH` environment variables. There are many different possible causes for such errors, and the identity of the missing shared library is usually the best clue of how to proceed.
+
+One common case of the error above is configuring UPC++ with a GNU C++ compiler that is not the default compiler for the Linux distro, meaning the supporting shared libraries are not present in the loader's default shared library search path (e.g. `/lib64`). Please [see this document](docs/local-gcc) for tips on using UPC++ with a non-default GCC compiler on Linux.
+
+Similar issues can arise from configuring UPC++ to use a non-GNU compiler that is not fully integrated with the system programming environment. Please [see this document](docs/alt-compilers) for tips on using UPC++ with a non-GNU compilers on Linux.
+
+Another common failure mode in multi-node runs is failures to find networking or GPU libraries, eg:
+
+```text
+error while loading shared libraries: libfabric.so.1: cannot open shared object file: No such file or directory
+```
+
+This particular failure can often be solved by configuring with `--enable-rpath`, which requests GASNet to add the link-time shared library locations to the executable RPATH. Alternatively most of the same solutions suggested for the C++ shared library in [this document](docs/local-gcc) can also be applied to other missing shared libraries.
+
+---
 # Teams and Collectives
 
 ### I ran the following program on my cluster and the output arrived in an unexpected order. Does this mean barrier is broken?
