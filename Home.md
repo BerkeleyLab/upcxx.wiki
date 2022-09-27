@@ -2,7 +2,7 @@
 
 ### NEWS:
 
-**Jun 4, 2022 [NWChemEx](https://www.hpcwire.com/2021/04/29/nwchemex-computational-chemistry-code-for-the-exascale-era/) Integration**: The exascale successor to the widely used NWChem computational chemistry library now includes [support for UPC++-based communication](https://github.com/NWChemEx-Project/TAMM/pull/94) in their critical Tensor Algebra for Many-body Methods (TAMM) module!
+**Jun 4, 2022 [NWChemEx](https://www.hpcwire.com/2021/04/29/nwchemex-computational-chemistry-code-for-the-exascale-era/) Integration**: The exascale successor to the widely used NWChem computational chemistry library now includes [support for UPC++-based communication](https://go.lbl.gov/tamm-upcxx) in their critical Tensor Algebra for Many-body Methods (TAMM) module!
 
 : [![2022-06-UPCXX-in-NWChemEX-TAMM-trim.png](https://bitbucket.org/repo/8gEKp8/images/3517566346-2022-06-UPCXX-in-NWChemEX-TAMM-trim.png)](https://github.com/NWChemEx-Project/TAMM/pull/94)
 
