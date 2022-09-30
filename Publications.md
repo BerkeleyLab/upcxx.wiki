@@ -161,6 +161,12 @@ International Conference on Computational Science (ICCS 2022).
 Lecture Notes in Computer Science vol. 13350. pp. 761–774, June 2022.     
 http://dx.doi.org/10.1007/978-3-031-08751-6_55
 
+* M. G. Awan, S. Hofmeyr, R. Egan, N. Ding, A. Buluc, J. Deslippe, L. Oliker, K. Yelick.     
+"[**Accelerating large scale de novo metagenome assembly using GPUs**](https://dl.acm.org/doi/pdf/10.1145/3458817.3476212)". 
+*Best paper finalist*    
+International Conference for High Performance Computing, Networking, Storage and Analysis (SC21), Nov 2021.    
+https://doi.org/10.1145/3458817.3476212
+
 * M. Moses, S. Hofmeyr, J. Cannon, A. Andrews, R. Gridley, M. Hinga, K. Leyba, A. Pribisova, V. Surjadidjaja, H. Tasnim, S. Forrest    
 "[**Spatially distributed infection increases viral load in a computational model of SARS-CoV-2 lung infection**](https://www.biorxiv.org/content/10.1101/2021.05.19.444569)"    
 PLOS Computational Biology 17(12) (2021)    
