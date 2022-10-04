@@ -2,6 +2,7 @@ The following table documents the version of GASNet-EX that is default-embedded 
 
 | Runtime version | GASNet-EX version |
 |--------|---------|
+| [UPC++ 2022.9.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2022.9.0.tar.gz) | 2022.9.0 |
 | [UPCR 2022.5.0](https://bitbucket.org/berkeleylab/upc-runtime/downloads/berkeley_upc-2022.5.0.tar.gz) | 2022.3.0 |
 | [UPC++ 2022.3.0](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2022.3.0.tar.gz) | 2022.3.0 |
 | [UPCR 2021.12.0](https://bitbucket.org/berkeleylab/upc-runtime/downloads/berkeley_upc-2021.12.0.tar.gz) | 2021.9.0 |
