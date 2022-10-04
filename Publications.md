@@ -25,14 +25,14 @@ https://doi.org/10.25344/S4QW26
 
 * Dan Bonachea, Amir Kamil.  
 "[**Optimization of Asynchronous Communication Operations through Eager Notifications**](pubs/PAW-ATM21-upcxx-eager.pdf)",  
-In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)*, St. Louis, MO, Nov 2021. 10 pages.   
+In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'21)](https://go.lbl.gov/paw-atm21)*, St. Louis, MO, Nov 2021. 10 pages.   
 Paper: https://doi.org/10.25344/S42C71     
 [Video presentation](https://doi.org/10.25344/S4JC7C)    
 [Talk slides](pubs/PAW-ATM21-upcxx-eager_slides.pdf)
 
 * Daniel Waters, Colin A. MacLean, Dan Bonachea, Paul H. Hargrove.  
-"[**Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation (Extended Abstract)**](pubs/PAW-ATM21-upcxx-kokkos.pdf)",  
-In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm21)* St. Louis, MO, Nov 2021. 5 pages.    
+"[**Demonstrating UPC++/Kokkos Interoperability in a Heat Conduction Simulation**](pubs/PAW-ATM21-upcxx-kokkos.pdf)",  
+In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'21)](https://go.lbl.gov/paw-atm21)* St. Louis, MO, Nov 2021. 5 pages.    
 Paper: https://doi.org/10.25344/S4630V      
 [Video presentation](https://doi.org/10.25344/S4DK5F)    
 [Talk slides](pubs/PAW-ATM21-upcxx-kokkos_slides.pdf)
@@ -116,15 +116,19 @@ https://doi.org/10.25344/S4QP4W
 [Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
 
 * Hargrove P, Bonachea D.  
-"[**Efficient Active Message RMA in GASNet Using a Target-Side Reassembly Protocol (Extended Abstract)**](pubs/GASNet_PAW-ATM19.pdf)"    
-Lawrence Berkeley National Laboratory Technical Report (LBNL-2001238).  
-In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm19)*, November 2019.   
+"**GASNet-EX RMA Communication Performance on Recent Supercomputing Systems**"    
+To appear in *[2022 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'22)](https://go.lbl.gov/paw-atm22)*, November 2022.   
+https://doi.org/10.25344/S40C7D
+
+* Hargrove P, Bonachea D.  
+"[**Efficient Active Message RMA in GASNet Using a Target-Side Reassembly Protocol**](pubs/GASNet_PAW-ATM19.pdf)"    
+In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'19)](https://go.lbl.gov/paw-atm19)*, November 2019.   
 https://doi.org/10.25344/S4PC7M    
 [Talk Slides](pubs/GASNet_PAW-ATM19_Slides.pdf)
 
 * Hargrove P, Bonachea D.  
 "[**GASNet-EX Performance Improvements Due to Specialization for the Cray Aries Network**](pubs/PAW-ATM18_GASNet-EX.pdf)"  
-In *[2018 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)](https://go.lbl.gov/paw-atm18)*, November 2018.  
+In *[2018 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM'18)](https://go.lbl.gov/paw-atm18)*, November 2018.  
 https://doi.org/10.1109/PAW-ATM.2018.00008  
 [Talk Slides](pubs/PAW-ATM18_GASNet-EX_Slides.pdf)
 
@@ -174,7 +178,7 @@ https://doi.org/10.1371/journal.pcbi.1009735
 
 * M. Bogusz, P. Samfass, A. Pöppl, J. Klinkenberg, M. Bader    
 "[**Evaluation of Multiple HPC Parallelization Frameworks in a Shallow Water Proxy Application with Multi-Rate Local Time Stepping**](https://ieeexplore.ieee.org/abstract/document/9307099)"    
-In *[2020 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm20)*.    
+In *[2020 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'20)](https://go.lbl.gov/paw-atm20)*.    
 https://doi.org/10.1109/PAWATM51920.2020.00008
 
 * August 2020 [**UPC++ User Webinar BoF Slides**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
@@ -185,7 +189,7 @@ https://doi.org/10.1038/s41598-020-67416-5
 
 * A. Pöppl, M. Bader and S. Baden    
 "[**A UPC++ Actor Library and Its Evaluation on a Shallow Water Proxy Application**](pubs/poppl-upcxx-actor-paw19.pdf)",  
-In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)](https://go.lbl.gov/paw-atm19)*, November 2019.   
+In *[2019 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'19)](https://go.lbl.gov/paw-atm19)*, November 2019.   
 https://doi.org/10.25344/S43G60    
 [Talk Slides](pubs/poppl-upcxx-actor-paw19-slides.pdf)
 
