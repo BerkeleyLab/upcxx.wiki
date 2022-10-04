@@ -10,14 +10,14 @@ https://doi.org/10.25344/S4V88H
 [Talk slides](pubs/ipdps19-upcxx-slides.pdf)
 
 * Dan Bonachea, Amir Kamil.  
-"[**UPC++ v1.0 Specification, Revision 2022.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2022.3.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001452). 31 Mar 2022. 193 pages.      
-https://doi.org/10.25344/S4530J
+"[**UPC++ v1.0 Specification, Revision 2022.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2022.9.0.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001480). 30 Sep 2022.         
+https://doi.org/10.25344/S4M59P
 
-* John Bachan, Scott B. Baden, Dan Bonachea, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Daniel Waters.    
-"[**UPC++ v1.0 Programmer's Guide, Revision 2022.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2022.3.0.pdf)",  
-Lawrence Berkeley National Laboratory Tech Report (LBNL-2001453). 31 Mar 2022. 55 pages.      
-https://doi.org/10.25344/S41C7Q
+* John Bachan, Scott B. Baden, Dan Bonachea, Johnny Corbino, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Daniel Waters.    
+"[**UPC++ v1.0 Programmer's Guide, Revision 2022.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2022.9.0.pdf)",  
+Lawrence Berkeley National Laboratory Tech Report (LBNL-2001479). 30 Sep 2022.         
+https://doi.org/10.25344/S4QW26
 
 * [Older revisions of the UPC++ v1.0 Specification and Programmer's Guide](https://bitbucket.org/berkeleylab/upcxx/downloads/)
 
