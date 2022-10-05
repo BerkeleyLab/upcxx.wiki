@@ -3,14 +3,15 @@
 ### NEWS:
 
 **Sept 30, 2022**: A new UPC++ 2022.9.0 release is now available for download!
-: 
 
-**Jun 4, 2022 [NWChemEx](https://www.hpcwire.com/2021/04/29/nwchemex-computational-chemistry-code-for-the-exascale-era/) Integration**: The exascale successor to the widely used NWChem computational chemistry library now includes [support for UPC++-based communication](https://go.lbl.gov/tamm-upcxx) in their critical Tensor Algebra for Many-body Methods (TAMM) module!
+* Adds support for accelerated RMA transfers of GPU memory on HPE Cray EX systems (both Slingshot-10 and Slingshot-11 networks; both Nvidia and AMD GPUs)
 
-: [![2022-06-UPCXX-in-NWChemEX-TAMM-trim.png](https://bitbucket.org/repo/8gEKp8/images/3517566346-2022-06-UPCXX-in-NWChemEX-TAMM-trim.png)](https://github.com/NWChemEx-Project/TAMM/pull/94)
+**Jun 4, 2022**: [NWChemEx](https://www.hpcwire.com/2021/04/29/nwchemex-computational-chemistry-code-for-the-exascale-era/) Integration
+
+* The exascale successor to the widely used NWChem computational chemistry library now includes [support for UPC++-based communication](https://go.lbl.gov/tamm-upcxx) in their critical Tensor Algebra for Many-body Methods (TAMM) module!
 
 **Nov 15, 2021**: [UPC++ Tutorial at SC21](https://go.lbl.gov/sc21) - now available on-demand!
-: 
+
 
 A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
 
@@ -47,7 +48,7 @@ A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, includ
 
 ### Overview
 
-UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, CUDA, ROCm HIP and other HPC frameworks. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC). 
+UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, C++/POSIX threads, CUDA, ROCm/HIP and other HPC frameworks. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC). 
 
 ### Design Philosophy
 
