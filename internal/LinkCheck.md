@@ -26,6 +26,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/gasnet>
 * <https://go.lbl.gov/gasnet-2021_9_0>
 * <https://go.lbl.gov/gasnet-2022_3_0>
+* <https://go.lbl.gov/gasnet-2022_9_0>
 * <https://go.lbl.gov/gasnet-bugs>
 * <https://go.lbl.gov/gasnet-zoom>
 * <https://go.lbl.gov/hipmer>
@@ -74,6 +75,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/upcxx>
 * <https://go.lbl.gov/upcxx-2021_9_0>
 * <https://go.lbl.gov/upcxx-2022_3_0>
+* <https://go.lbl.gov/upcxx-2022_9_0>
 * <https://go.lbl.gov/upcxx-bugs>
 * <>
 * <>
