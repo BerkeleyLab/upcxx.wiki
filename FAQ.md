@@ -453,6 +453,24 @@ The only way to reliably workaround this issue is to perform all console output 
 
 ---
 
+### How can I optimize for node-level locality?
+
+UPC++ supports several orthogonal optimizations for systems with hierarchical locality. Most modern systems have multi-core CPUs, and it's common (although not required) to layout distributed UPC++ jobs with multiple processes sharing a physical node. In such a layout, processes sharing a physical node (and hence a coherent physical memory domain) are "closer" to each other (both in terms of wire distance and access time) than processes running on different physical nodes connected by a network.
+
+By default, UPC++/GASNet-EX will optimize communication between processes sharing a physical node to use a fast shared-memory transport, bypassing the network adapter. This optimization is automatic (no code changes required) and can result in orders-of-magnitude improvement in communication latency and bandwidth for peers sharing a physical node, relative to processes communicating over a network.
+
+UPC++ provides a special team called `upcxx::local_team()` that contains all the processes co-located on a physical node. Processes sharing a `local_team()` additionally have direct load/store access to each other's UPC++ shared segment, via virtual memory cross-mappings established at job creation.
+
+UPC++ applications can leverage `upcxx::local_team()` to explicitly optimize their performance in several ways:
+
+1. Because processes sharing a `local_team()` (a physical node) communicate much more efficiently than those which do not, application data distribution decisions can sometime be made to favor communication between `local_team()` peers.
+2. Processes sharing a `local_team()` can create raw C++ pointers and references directly to objects in each other's shared segments, allowing for direct load/store access without the need for explicit UPC++ RMA calls. This technique eliminates overheads associated with library calls, and potentially eliminates the overhead of an in-memory copy for the accessed data (i.e. instead moving data directly between a peer's shared memory and local CPU registers).
+3. Processes sharing a `local_team()` can arrange to maintain a single node-wide copy of any replicated data, potentially improving memory scalability by a factor of `local_team().rank_n()`.
+
+See [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#local-team) for further details and an example of optimization using `local_team()`.
+
+---
+
 ### Is there a UPC++ equivalent to MPI_COMM_SELF?
 
 UPC++ provides built-in teams for the entire job (`upcxx::world()`) and for the processes co-located on the same physical node (`upcxx::local_team()`). There is no built-in singleton team for the calling process, but it's easy to construct one using `team::create()` -- see example below. 
