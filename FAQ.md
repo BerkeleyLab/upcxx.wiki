@@ -516,6 +516,14 @@ The UPC++ model is fully thread-aware, and even provides LPC messaging queues be
 
 ---
 
+### Can I mix UPC++ with OpenMP?
+
+Absolutely! You'll usually need to build using the thread-safe version of UPC++, which just means compiling with `upcxx -threadmode=par` (or with envvar `UPCXX_THREADMODE=par`). The other main caveat is you may need to be careful with blocking synchronization operations (such as the implicit thread barrier at the end of an OpenMP parallel region). Specifically, blocking OpenMP operations don't advance UPC++ progress, so incautious mixing of OpenMP and UPC++ synchronization can sometimes lead to deadlock.
+
+For details, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#openmp-interoperability).
+
+---
+
 ### My program has multiple threads, but only one of them makes UPC++ calls. Can I use the default threadmode=seq UPC++ library?
 
 If exactly one thread per process ever makes UPC++ calls over the lifetime of the program, then yes. This is analogous to `MPI_THREAD_FUNNELED`, and is permitted under UPC++ threadmode=seq. However threadmode=seq does NOT allow UPC++ communication calls from multiple threads per process, *even* if those calls are serialized by the caller to avoid concurrency (the analog of `MPI_THREAD_SERIALIZED`).
