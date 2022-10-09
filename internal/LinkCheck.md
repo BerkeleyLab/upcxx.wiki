@@ -10,6 +10,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 
 * <https://go.lbl.gov/amcr>
 * <https://go.lbl.gov/amcrd>
+* <https://go.lbl.gov/berkeley-llvm>
 * <https://go.lbl.gov/blcr>
 * <https://go.lbl.gov/bonachea>
 * <https://go.lbl.gov/caffeine>
@@ -17,11 +18,17 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/costin-iancu>
 * <https://go.lbl.gov/crd>
 * <https://go.lbl.gov/cs>
+* <https://go.lbl.gov/damian-calendar>
 * <https://go.lbl.gov/damian-rouson>
 * <https://go.lbl.gov/dan-bonachea>
 * <https://go.lbl.gov/dan.bonachea>
 * <https://go.lbl.gov/dobonachea>
+* <https://go.lbl.gov/dzakr2>
 * <https://go.lbl.gov/erich-strohmaier>
+* <https://go.lbl.gov/exabiome>
+* <https://go.lbl.gov/fortran-2018>
+* <https://go.lbl.gov/flang-new-experimental>
+* <https://go.lbl.gov/flang-testing>
 * <https://go.lbl.gov/flexflow>
 * <https://go.lbl.gov/gasnet>
 * <https://go.lbl.gov/gasnet-2021_9_0>
@@ -31,6 +38,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/gasnet-zoom>
 * <https://go.lbl.gov/hipmer>
 * <https://go.lbl.gov/katherine-yelick>
+* <https://go.lbl.gov/matcha>
 * <https://go.lbl.gov/pagoda>
 * <https://go.lbl.gov/pagoda-cxx-dev>
 * <https://go.lbl.gov/pagoda-hpc-dev>
@@ -77,6 +85,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/upcxx-2022_3_0>
 * <https://go.lbl.gov/upcxx-2022_9_0>
 * <https://go.lbl.gov/upcxx-bugs>
+* <https://go.lbl.gov/where-is-everybody>
 * <>
 * <>
 * <>
