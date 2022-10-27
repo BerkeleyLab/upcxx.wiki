@@ -103,7 +103,7 @@ cori$ module load upcxx
 cori$ module switch craype-haswell craype-mic-knl # both work
 
 cori$ upcxx --version
-UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
 Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
@@ -189,12 +189,6 @@ You can optionally specify this explicitly on the compile line with
 
 ### Caveats
 
-Support in UPC++ for the HPE Cray EX platform utilizes GASNet-EX's
-`ofi-conduit` which is currently considered "experimental".  While support is
-believed to be complete and correct, performance has not yet been tuned.  Every
-run of a UPC++ application on Perlmutter will issue a warning message to remind
-you of this.
-
 The installs provided on Perlmutter utilize the Cray Programming Environment,
 and the `cc` and `CC` compiler wrappers in particular.  It is possible to use
 `upcxx` (or `CC` and `upcxx-meta`) to link code compiled with the "native
@@ -250,7 +244,7 @@ perlmutter$ module use /global/common/software/m2878/perlmutter/modulefiles
 perlmutter$ module load upcxx
 
 perlmutter$ upcxx --version
-UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
 Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
@@ -268,7 +262,6 @@ salloc: Waiting for resource configuration
 salloc: Nodes nid[002700-002701] are ready for job
 
 nid002700$ upcxx-run -n 4 -N 2 ./hello-world.x
-[... an expected WARNING ...]
 Hello world from process 0 out of 4 processes
 Hello world from process 1 out of 4 processes
 Hello world from process 2 out of 4 processes
@@ -347,7 +340,7 @@ The `MODULEPATH` may change each time one loads a `gcc` module, among others.
 This could silently give the E4S SDK installs precedence over the ones intended
 by the `module use` command above.  Consequently, it is advisable to check
 prior to loading a `upcxx` environment module, as follows.  A command such as
-`module --loc show upcxx/2022.3.0` will show the full path which would be
+`module --loc show upcxx/2022.9.0` will show the full path which would be
 loaded (*without* making changes to ones environment).  If the result does
 *not* begin with `/gpfs/alpine/world-shared/csc296`, then one should repeat the
 `module use` command above to restore the precedence of the installs provided
@@ -530,7 +523,7 @@ summit$ module load gcc   # since default `xl` is not supported
 summit$ module load upcxx-cuda
 
 summit$ upcxx -V
-UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
 Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
@@ -733,12 +726,6 @@ You can optionally specify this explicitly on the compile line with
 
 ### Caveats
 
-Support in UPC++ for the HPE Cray EX platform utilizes GASNet-EX's
-`ofi-conduit` which is currently considered "experimental".  While support is
-believed to be complete and correct, performance has not yet been tuned.  Every
-run of a UPC++ application on Crusher will issue a warning message to remind
-you of this.
-
 The installs provided on Crusher utilize the Cray Programming Environment, and
 the `cc` and `CC` compiler wrappers in particular.  It is possible to use
 `upcxx` (or `CC` and `upcxx-meta`) to link code compiled with the "native
@@ -793,7 +780,7 @@ crusher$ module use /gpfs/alpine/world-shared/csc296/crusher/modulefiles
 crusher$ module load upcxx
 
 crusher$ upcxx --version
-UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
 Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
@@ -811,9 +798,6 @@ salloc: Granted job allocation 96088
 salloc: Waiting for resource configuration
 salloc: Nodes crusher[083-084] are ready for job
 crusher083$ upcxx-run -n 4 -N 2 ./hello-world.x
- WARNING: ofi-conduit is experimental and should not be used for
-          performance measurements.
-          Please see `ofi-conduit/README` for more details.
 Hello from 0 of 4
 Hello from 1 of 4
 Hello from 2 of 4
@@ -929,7 +913,7 @@ theta$ module use /projects/CSC250STPM17/modulefiles
 theta$ module load upcxx
 
 theta$ upcxx --version
-UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
 Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
@@ -1061,7 +1045,7 @@ cgpu02$ module load intel
 cgpu02$ module load upcxx-gpu
 
 cgpu02$ upcxx --version
-UPC++ version 2022.3.0  / gex-2022.3.0-0-gd509b6a
+UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
 Copyright (c) 2022, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
