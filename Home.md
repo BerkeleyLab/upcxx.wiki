@@ -2,6 +2,10 @@
 
 ### NEWS:
 
+**Mon Nov 14 2:15p**: GASNet presentation @ SC22 ([PAW-ATM workshop](https://go.lbl.gov/paw-atm22)):    
+
+* Hargrove, Bonachea. "[GASNet-EX RMA Communication Performance on Recent Supercomputing Systems](https://sc22.supercomputing.org/presentation/?id=ws_pawatm102&sess=sess452)"
+
 **Sept 30, 2022**: A new UPC++ 2022.9.0 release is now available for download!
 
 * Adds support for accelerated RMA transfers of GPU memory on HPE Cray EX systems (both Slingshot-10 and Slingshot-11 networks; both Nvidia and AMD GPUs)
