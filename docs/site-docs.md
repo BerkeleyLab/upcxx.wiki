@@ -288,18 +288,15 @@ to the currently loaded compiler environment module.
 
 In order to access the UPC++ installation on Summit, one must run  
 ```bash
-$ module use /gpfs/alpine/world-shared/csc296/summit/modulefiles
+$ module load ums ums-ums014
 ```
 to add a non-default directory to the `MODULEPATH` before the UPC++ environment
 modules will be accessible.  We recommend this be done in ones shell startup
 files, such as `$HOME/.login` or `$HOME/.bash_profile`.  However, to ensure
-compatibility with other OLCF systems sharing the same `$HOME`, the following
-form should be used:  
-```bash
-$ module use /gpfs/alpine/world-shared/csc296/$LMOD_SYSTEM_NAME/modulefiles
-```
+compatibility with other OLCF systems sharing the same `$HOME`, care should be
+taken to do so only if `$LMOD_SYSTEM_NAME` equals `summit`.
 
-If not adding the command to ones shell startup files, the `module use ...`
+If not adding the command to ones shell startup files, the `module load ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
@@ -337,14 +334,14 @@ recommendation).  However, `module load upcxx/[version]` *may* resolve to
 something different than what one was expecting.
 
 The `MODULEPATH` may change each time one loads a `gcc` module, among others.
-This could silently give the E4S SDK installs precedence over the ones intended
-by the `module use` command above.  Consequently, it is advisable to check
-prior to loading a `upcxx` environment module, as follows.  A command such as
-`module --loc show upcxx/2022.9.0` will show the full path which would be
-loaded (*without* making changes to ones environment).  If the result does
-*not* begin with `/gpfs/alpine/world-shared/csc296`, then one should repeat the
-`module use` command above to restore the precedence of the installs provided
-by the maintainers of UPC++.
+This could silently give the E4S SDK installs precedence over the ones
+documented here.  Consequently, it is advisable to check prior to loading a
+`upcxx` environment module, as follows.  A command such as `module --loc show
+upcxx/2022.9.0` will show the full path which would be loaded (*without* making
+changes to ones environment).  If the result does *not* begin with
+`/sw/summit/modulefiles/ums/ums014`, then one should repeat `module load
+ums-ums014` (or simply `ml ums-ums014`) to restore the precedence of the
+installs provided by the maintainers of UPC++.
 
 Note that these changes to `MODULEPATH` are only relevant _until_ you have
 loaded a UPC++ environment module.
