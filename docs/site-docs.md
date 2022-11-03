@@ -205,19 +205,35 @@ these two PrgEnv's.
 ### Job launch
 
 The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
-which in the case of Perlmutter uses `srun`.  To have full control over process
-placement, thread pinning and GPU allocation, users are advised to consider
-launching their UPC++ applications directly with `srun`.  However, one should
-do so only with the `upcxx` or `upcxx-cuda` environment module loaded to ensure
-the appropriate environment variable settings.
+which in the case of Perlmutter uses `srun` via an additional wrapper
+`upcxx-srun` (see below).  To have full control over process placement, thread
+pinning and GPU allocation, users are advised to consider launching their UPC++
+applications directly with `upcxx-srun` or `srun`.  However, one should do so
+only with the `upcxx` or `upcxx-cuda` environment module loaded to ensure the
+appropriate environment variable settings.
 
-If you would normally have passed `-shared-heap` to `upcxx-run`, then you
-should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
-relevant environment variables set (or inherited) by `upcxx-run` can be listed
-by adding `-show` to your `upcxx-run` command.
-Additional information is available in the
-[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
-chapter of the UPC++ v1.0 Programmer's Guide.
+Whenever using `upcxx-srun` or `srun` in place of `upcxx-run`, if you would have
+passed `-shared-heap` to `upcxx-run`, then you should set the environment
+variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other relevant environment variables
+set (or inherited) by `upcxx-run` can be listed by adding `-show` to your
+`upcxx-run` command.  Additional information is available in the [Advanced Job
+Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch) chapter
+of the UPC++ v1.0 Programmer's Guide.
+
+### upcxx-srun
+
+The purpose of the `upcxx-srun` wrapper installed on Permutter is to dynamically
+set the `GASNET_OFI_DEVICE*` family of environment variables as appropriate for
+the current Perlmutter node type (e.g. GPU vs CPU), to enable use of all the
+Slingshot NICs.  This includes setting a suitable core binding if none has been
+requested by the environment or command line.  Subject to the following
+limitations, the use of `upcxx-srun` should be otherwise identical to `srun`:
+
+1.  One must use `--ntasks` or its short form `-n`.  Cases in which `srun` would
+    normally compute a task count from other arguments are not supported.
+2.  One is strongly advised to place `--` between the srun options and the
+    executable name, to prevent application options from being parsed by the
+    wrapper as if they were `srun` options.
 
 ### Single-node runs
 
