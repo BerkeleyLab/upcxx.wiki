@@ -2,11 +2,11 @@
 
 ### NEWS:
 
-**Mon Nov 14 2:15p**: GASNet presentation @ SC22 ([PAW-ATM workshop](https://go.lbl.gov/paw-atm22)):    
+**Mon Nov 14 2:15p CST**: GASNet presentation @ SC22 ([PAW-ATM workshop](https://go.lbl.gov/paw-atm22)):    
 
 * Hargrove, Bonachea. "[GASNet-EX RMA Communication Performance on Recent Supercomputing Systems](https://sc22.supercomputing.org/presentation/?id=ws_pawatm102&sess=sess452)"
 
-**Tue Nov 15 3:00p**: Roundtable discussion @ SC22 (DOE Booth #1600)
+**Tue Nov 15 2:00p CST**: Roundtable discussion @ SC22 (DOE Booth #1600)
 
 * Paul Hargrove (discussion leader), "Pagoda: UPC++ and GASNet-EX for Lightweight Communication and Global Address Space Support"
 
