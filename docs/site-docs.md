@@ -207,18 +207,18 @@ these two PrgEnv's.
 The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
 which in the case of Perlmutter uses `srun` via an additional wrapper
 `upcxx-srun` (see below).  To have full control over process placement, thread
-pinning and GPU allocation, users are advised to consider launching their UPC++
-applications directly with `upcxx-srun` or `srun`.  However, one should do so
-only with the `upcxx` or `upcxx-cuda` environment module loaded to ensure the
-appropriate environment variable settings.
+pinning and GPU allocation, users are advised to launch their UPC++
+applications using `upcxx-srun`, which works like `srun` with the addition of
+providing NIC binding.  One should do so with the `upcxx` or `upcxx-cuda`
+environment module loaded.
 
-Whenever using `upcxx-srun` or `srun` in place of `upcxx-run`, if you would have
-passed `-shared-heap` to `upcxx-run`, then you should set the environment
-variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other relevant environment variables
-set (or inherited) by `upcxx-run` can be listed by adding `-show` to your
-`upcxx-run` command.  Additional information is available in the [Advanced Job
-Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch) chapter
-of the UPC++ v1.0 Programmer's Guide.
+Whenever using `upcxx-srun` (or `srun`) in place of `upcxx-run`, if you would
+have passed `-shared-heap` to `upcxx-run`, then you should set the environment
+variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other relevant environment
+variables set (or inherited) by `upcxx-run` can be listed by adding `-show` to
+your `upcxx-run` command.  Additional information is available in the [Advanced
+Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the UPC++ v1.0 Programmer's Guide.
 
 ### upcxx-srun
 
