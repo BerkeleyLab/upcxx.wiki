@@ -222,12 +222,22 @@ chapter of the UPC++ v1.0 Programmer's Guide.
 
 ### upcxx-srun
 
-The purpose of the `upcxx-srun` wrapper installed on Permutter is to dynamically
-set the `GASNET_OFI_DEVICE*` family of environment variables as appropriate for
-the current Perlmutter node type (e.g. GPU vs CPU), to enable use of all the
-Slingshot NICs.  This includes setting a suitable core binding if none has been
-requested by the environment or command line.  Subject to the following
-limitations, the use of `upcxx-srun` should be otherwise identical to `srun`:
+Each [Perlmutter GPU node](https://docs.nersc.gov/systems/perlmutter/architecture/)
+contains 64 CPU cores and 4 Slingshot-11 NICs (and 4 GPUs). Currently each
+UPC++ process can use at most one Slingshot NIC. In order for a job to utilize
+all four NICs on a Perlmutter GPU node, it is necessary to: (1) run at least
+four processes per node, (2) ensure each process is bound to distinct CPU cores
+out of the 64 available, and (3) set environment variables directing each
+process to use the NIC most appropriate to its core binding.  The `upcxx-srun`
+launch wrapper helps to automate this process.
+
+The purpose of the `upcxx-srun` wrapper installed on Perlmutter is to
+_dynamically_ set the `GASNET_OFI_DEVICE*` family of environment variables as
+appropriate for the current Perlmutter node type (e.g. GPU vs CPU), since the
+correct settings are different for the two node types.  This includes requesting
+a suitable core binding if none has been requested by the environment or
+command line.  Subject to the following limitations, the use of `upcxx-srun`
+should be otherwise identical to `srun`:
 
 1.  One must use `--ntasks` or its short form `-n`.  Cases in which `srun` would
     normally compute a task count from other arguments are not supported.
