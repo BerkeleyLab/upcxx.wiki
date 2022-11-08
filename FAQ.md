@@ -218,7 +218,7 @@ upcxx::rput(lp_src, gp_dst, count,
             remote_cx::as_rpc([](t1 f1, t2 f2){ ... }, a1, a2));
 ```
 
-The RMA data payload transfer (from `lp_src` to `gp_dst`) remains fully one-sided and zero-copy using RDMA hardware on networks that provide that capability (eg. Cray Aries and InfiniBand).
+The RMA data payload transfer (from `lp_src` to `gp_dst`) remains fully one-sided and zero-copy using RDMA hardware on networks that provide that capability (eg. InfiniBand and Cray networks).
 
 The RPC arguments (`a1`, `a2` and the lambda itself) are subject to serialization semantics, so that part of the payload is not zero-copy; however in a well-written application this is typically small (under a few cache lines) so the extra copies are irrelevant to performance. Also as usual, the RPC callback will not execute until the target process enters UPC++ user-level progress.
 
