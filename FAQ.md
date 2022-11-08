@@ -100,6 +100,48 @@ No amount of chrono sleeping will flip a future *even if the transfer has actual
 
 ---
 
+### Are asynchronous RMA/RPC operations guaranteed to happen in the order they were initiated?
+
+No. There are no *implicit* ordering guarantees between any concurrent/overlapped communication operations. The only ordering guarantees are those *explicitly* enforced through the use of operation completions and synchronization. See ([this guide section for more details](https://upcxx.lbl.gov/docs/html/guide.html#completions)).
+
+In particular, there are no implicit point-to-point ordered delivery guarantees for overlapped RPC operations between the same pair of processes (in contrast to, for example, the message ordering semantics provided by `MPI_Isend/MPI_Recv`). Similarly, two concurrent RMA put operations issued by the same process are not guaranteed to update the target memory and complete in the order they were issued. 
+
+For example:
+
+```c++
+// UNORDERED puts:
+auto f1 = upcxx::rput(1, gptr1); // first put begins
+auto f2 = upcxx::rput(2, gptr2); // second put begins
+// both puts are *concurrently* "in-flight" 
+// They are not guaranteed to update memory or signal completion in any particular order
+f1.wait(); // returns when first put is completed
+f2.wait(); // returns when second put is completed
+```
+
+```c++
+// Explicitly ORDERED puts: (using operation completion and program order)
+auto f1 = upcxx::rput(1, gptr1); // first put begins
+f1.wait(); // returns when first put is completed
+auto f2 = upcxx::rput(2, gptr2); // second put begins
+f2.wait(); // returns when second put is completed 
+```
+
+```c++
+// Explicitly ORDERED puts: (using future continuations)
+auto f = upcxx::rput(1, gptr1) // first put begins
+   .then([=]() {
+     // completion runs after first put is completed
+     return upcxx::rput(2, gptr2); // second put begins
+  });
+f.wait(); // returns when both puts are completed 
+```
+
+These same examples also apply analogously to `upcxx::rpc()` operations.
+
+The lack of implicit ordering guarantees enables more efficient communication, because it helps ensure one only incurs synchronization overheads where explicitly required for program correctness.
+
+---
+
 ### When I conjoin futures using `when_all()`, in what order do the operations complete?  Is there a possibility of a race condition? 
 
 Futures progress sequentially *on their owning thread* and in unspecified
