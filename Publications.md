@@ -116,7 +116,7 @@ https://doi.org/10.25344/S4QP4W
 [Talk slides](pubs/GASNet-EX_LCPC18_Workshop_Slides.pdf)
 
 * Hargrove P, Bonachea D.  
-"**GASNet-EX RMA Communication Performance on Recent Supercomputing Systems**"    
+"[**GASNet-EX RMA Communication Performance on Recent Supercomputing Systems**](pubs/GASNet_PAW-ATM-22.pdf)"    
 To appear in *[2022 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'22)](https://go.lbl.gov/paw-atm22)*, November 2022.   
 https://doi.org/10.25344/S40C7D
 
