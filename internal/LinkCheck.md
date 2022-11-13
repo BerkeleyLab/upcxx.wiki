@@ -72,6 +72,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/sc21-poster-hubb>
 * <https://go.lbl.gov/sc21-poster-sess>
 * <https://go.lbl.gov/sc22>
+* <https://go.lbl.gov/pagoda-sc22-roundtable>
 * <https://go.lbl.gov/sc23>
 * <https://go.lbl.gov/sc24>
 * <https://go.lbl.gov/sc25>
