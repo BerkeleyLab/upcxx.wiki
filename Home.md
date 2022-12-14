@@ -6,6 +6,11 @@
 
 * Hargrove, Bonachea. "[GASNet-EX RMA Communication Performance on Recent Supercomputing Systems](https://sc22.supercomputing.org/presentation/?id=ws_pawatm102&sess=sess452)" : video available on-demand until Jan 1 (registration required)
 
+**Oct 2022**: [20th Anniversary of GASNet!](https://doi.org/10.25344/S4BP4G):
+
+* The GASNet communication layer that underpins UPC++ is proudly celebrating 20 years of providing high-quality/high-performance middleware for alternative HPC programming models. 
+For more information, see [this coverage in HPCWire](https://doi.org/10.25344/S4BP4G).
+
 **Sept 30, 2022**: A new UPC++ 2022.9.0 release is now available for download!
 
 * Adds support for accelerated RMA transfers of GPU memory on HPE Cray EX systems (both Slingshot-10 and Slingshot-11 networks; both Nvidia and AMD GPUs)
