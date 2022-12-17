@@ -173,7 +173,7 @@ Note your callbacks can safely refer to static/global variables by *name*, which
 
 ---
 
-## Do RPC callbacks incur concurrency or thread-safety issues?
+### Do RPC callbacks incur concurrency or thread-safety issues?
 
 No. 
 
