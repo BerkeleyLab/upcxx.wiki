@@ -201,6 +201,18 @@ So if the RPC arguments are large (e.g., a large `upcxx::view`) or otherwise exp
 
 ---
 
+### Is a `dist_object<T>` a shared object?
+
+In general NO - these concepts are orthogonal.
+
+The `upcxx::dist_object<T>` comprising a distributed object need not involve any storage in the shared memory segment. In fact, in many common use cases for `dist_object<T>` these objects live on the program stack, meaning both the `dist_object` and embedded `T` object reside entirely in private memory (and attempting to call `upcxx::try_global_pointer()` on the address of such an object would yield a null pointer). You can of course explicitly construct a `upcxx::dist_object<T>` object in the shared heap using `upcxx::new_<upcxx::dist_object<T>>(...)`, but this is probably not a very useful pattern.
+
+A more common and useful pattern is `dist_object<global_ptr<T>>`, where the `dist_object` and global pointer objects themselves usually live in private memory, but the contained global pointer references an object allocated in the shared heap. 
+
+It might be helpful to think of distributed objects as a collective abstraction which is mostly useful for RPC and `dist_object::fetch()`. This abstraction and is mostly orthogonal to object storage in the shared segment, which is mostly used for RMA operations (`rput`/`rget`/`copy`) or `local_team` shared-memory bypass.
+
+---
+
 # Serialization
 
 ### How should I handle serialization of user-defined classes?
