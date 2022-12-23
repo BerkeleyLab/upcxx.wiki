@@ -29,6 +29,7 @@
 1. Commit final guide PDF to docs/guide.pdf: 
     1. **iworld** is our canonical `pandoc` system for guide publication
     1. validate tech report number and version number on the cover and PDF metadata are correct
+    1. guide and spec publication date should NOT be identical, to avoid nondeterministic rendering in publication lists with unstable date sorts, report guide publication date one day earlier if needed.
     1. Post HTML version to a private location and run a [W3C link check](https://validator.w3.org/checklink) to validate internal linkage (ignore warnings about "data URIs")
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-guide-2017.9.0.pdf`
     1. TAG the guide repo
