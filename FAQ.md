@@ -156,6 +156,32 @@ the UPC++ specification.
 
 ---
 
+### Do some completion events imply other completion events?
+
+Yes. Here is the exact wording from the UPC++ Specification:
+
+> Operation completion implies both source and remote completion. However, it does not imply that notifications associated with source and remote completion have occurred. Similarly, remote completion implies source completion, but it does not imply that notifications associated with source completion have occurred.
+
+So for example in an RMA injection function call of the abstract form: 
+
+```c++
+upcxx::rput(psrc, pdst, sz, 
+            operation_cx::N1 | remote_cx::N2 | source_cx::N3)
+```
+
+The operation completion event implies the other two completion events have also occurred, and the remote completion event implies the source completion event has also occurred. However, all of these events reflect the state of rput's underlying RMA data transfer (i.e. the state of the memory referenced by `psrc` and `pdst`), and do NOT imply that any notifications (N1,N2,N3) associated with those events have been signaled yet. So for example if the actual call was:
+
+```c++
+upcxx::rput(psrc, pdst, sz, 
+            operation_cx::as_promise(p1) | remote_cx::as_rpc(C2) | source_cx::as_promise(p2))
+```
+
+Observing a signal on promise `p1` does not guarantee that callback `C2` has executed at the destination process, nor that promise `p2` has been signaled yet. It only implies that those event notifications are queued with the UPC++ runtime at the appropriate process and will eventually be delivered during a call with user-level progress. The order in which those notifications are actually delivered to the application is unspecified, and may depend on both system-dependent details and execution timing. The same remains true when the `as_promise()` notification is replaced by other notification mechanisms including `as_future()` or `as_lpc()`.
+
+The discussion above is focused on bulk `rput()`, because it is one of the few communication injection calls that supports all three types of completion event. Other put-like RMA calls are similar. The same properties also apply in the obvious way to communication functions that only support two types of completion event. However note the discussion above should not be misread with regards to round-trip RPC injection, e.g. `upcxx::rpc(tgtrank, operation_cx::N4, C4)`; in that particular case, operation completion event N4 *does* imply that remote callback C4 has completed execution at the target process and delivered its return value (if any) back to the initiator.
+
+---
+
 # Remote Procedure Call (RPC)
 
 ### When I send a lambda expression to RPC, can I safely use lambda captures?
