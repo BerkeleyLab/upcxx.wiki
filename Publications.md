@@ -52,6 +52,10 @@ https://doi.org/10.1145/3144779.3169108
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM22-Poster-Pagoda.pdf)",     
 Poster at Exascale Computing Project (ECP) Annual Meeting, May 2022.
 
+* "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](https://sc21.supercomputing.org/presentation/?id=tut113&sess=sess215)",    
+Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC21), Nov 15, 2021.    
+[More information](events/SC21)
+
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM21-Poster-Pagoda.pdf)",     
 Poster at Exascale Computing Project (ECP) Annual Meeting, April 2021.
 
