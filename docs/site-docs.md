@@ -599,6 +599,10 @@ upcxx-cuda` will show what it sets).
 
 ### Network ports on Summit
 
+![OLCF Summit Node Architecture](../img/summit-node-architecture.jpg)
+> Node Architecture of OLCF Summit, highlighting component connections    
+> Image credit: [OLCF Summit User Guide](https://docs.olcf.ornl.gov/systems/summit_user_guide.html)
+
 Each Summit compute node has two CPU sockets, each with its own I/O bus.  Each
 I/O bus has a connection to the single InfiniBand Host Channel Adapter (HCA).
 The HCA is connected to two "rails" (network ports).  This combination of two
