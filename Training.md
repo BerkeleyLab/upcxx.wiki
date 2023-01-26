@@ -1,5 +1,9 @@
 # [UPC++ v1.0](Home) Training Materials
 
+### NEWS:
+
+**Feb 16, 2023**: [UPC++ Users BOF](events/2023.1.BoF): All UPC++ users are invited to attend this virtual event!
+
 ## Training Documents
 
 

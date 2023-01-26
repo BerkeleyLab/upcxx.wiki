@@ -2,7 +2,10 @@
 
 ### NEWS:
 
-**Oct 2022**: [20th Anniversary of GASNet!](https://doi.org/10.25344/S4BP4G):
+
+**Feb 16, 2023**: [UPC++ Users BOF](events/2023.1.BoF): All UPC++ users are invited to attend this virtual event!
+
+**Oct 2022**: [20th Anniversary of GASNet!](https://doi.org/10.25344/S4BP4G)
 
 * The GASNet communication layer that underpins UPC++ is proudly celebrating 20 years of providing high-quality/high-performance middleware for alternative HPC programming models. 
 For more information, see [this coverage in HPCWire](https://doi.org/10.25344/S4BP4G).
