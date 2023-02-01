@@ -2,7 +2,7 @@
 
 ### NEWS:
 
-**Feb 16, 2023**: [UPC++ Users BOF](events/2023.2.BoF): All UPC++ users are invited to attend this virtual event!
+**Feb 16, 2023**: [UPC++ Users BOF](https://go.lbl.gov/upcxx-bof23): All UPC++ users are invited to attend this virtual event!
 
 ## Training Documents
 
