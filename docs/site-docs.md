@@ -834,7 +834,7 @@ item 3, one should ensure the following are set in ones environment:
 
 Those five variables are set by the `upcxx` and `upcxx-hip` environment
 modules, loading one of which is a "best practice" when running a UPC++
-application.  Care should should be taken to ensure they are set even if not
+application.  Care should be taken to ensure they are set even if not
 using the environment modules.
 
 ### Single-node runs
