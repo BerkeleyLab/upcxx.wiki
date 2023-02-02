@@ -826,11 +826,11 @@ necessary:
 Item 1 is up to the user, and item 2 is the default behavior on Crusher.  For
 item 3, one should ensure the following are set in ones environment:
 
-    * `GASNET_OFI_DEVICE_TYPE=Node`
-    * `GASNET_OFI_DEVICE_0=cxi2`
-    * `GASNET_OFI_DEVICE_1=cxi1`
-    * `GASNET_OFI_DEVICE_2=cxi3`
-    * `GASNET_OFI_DEVICE_3=cxi0`
++ `GASNET_OFI_DEVICE_TYPE=Node`
++ `GASNET_OFI_DEVICE_0=cxi2`
++ `GASNET_OFI_DEVICE_1=cxi1`
++ `GASNET_OFI_DEVICE_2=cxi3`
++ `GASNET_OFI_DEVICE_3=cxi0`
 
 Those five variables are set by the `upcxx` and `upcxx-hip` environment
 modules, loading one of which is a "best practice" when running a UPC++
