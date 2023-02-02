@@ -75,10 +75,12 @@ UPC++ applications directly with `srun`.  However, one should do so only with
 the `upcxx` environment module loaded to ensure the appropriate environment
 variable settings.
 
-If you would normally have passed `-shared-heap` to `upcxx-run`, then you
-should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
-relevant environment variables set (or inherited) by `upcxx-run` can be listed
-by adding `-show` to your `upcxx-run` command.
+If you would normally have passed `-shared-heap` to `upcxx-run`, then it is
+particularly important that both `UPCXX_SHARED_HEAP_SIZE` and
+`GASNET_MAX_SEGSIZE` be set accordingly.  The values of those and other
+potentially relevant environment variables set (or inherited) by `upcxx-run`
+can be listed by adding `-show` to your `upcxx-run` command (which will print
+useful information but not run anything).  
 Additional information is available in the
 [Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
 chapter of the UPC++ v1.0 Programmer's Guide.
@@ -223,11 +225,14 @@ providing NIC binding.  One should do so with the `upcxx` or `upcxx-cuda`
 environment module loaded.
 
 Whenever using `upcxx-srun` (or `srun`) in place of `upcxx-run`, if you would
-have passed `-shared-heap` to `upcxx-run`, then you should set the environment
-variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other relevant environment
+normally have passed `-shared-heap` to `upcxx-run`, then it is particularly
+important that both `UPCXX_SHARED_HEAP_SIZE` and `GASNET_MAX_SEGSIZE` be set
+accordingly.  The values of those and other potentially relevant environment
 variables set (or inherited) by `upcxx-run` can be listed by adding `-show` to
-your `upcxx-run` command.  Additional information is available in the [Advanced
-Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+your `upcxx-run` command (which will print useful information but not run
+anything).  
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
 chapter of the UPC++ v1.0 Programmer's Guide.
 
 ### upcxx-srun
@@ -795,10 +800,12 @@ launching their UPC++ applications directly with `srun`.  However, one should
 do so only with the `upcxx` or `upcxx-hip` environment module loaded to ensure
 the appropriate environment variable settings.
 
-If you would normally have passed `-shared-heap` to `upcxx-run`, then you
-should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
-relevant environment variables set (or inherited) by `upcxx-run` can be listed
-by adding `-show` to your `upcxx-run` command.
+If you would normally have passed `-shared-heap` to `upcxx-run`, then it is
+particularly important that both `UPCXX_SHARED_HEAP_SIZE` and
+`GASNET_MAX_SEGSIZE` be set accordingly.  The values of those and other
+potentially relevant environment variables set (or inherited) by `upcxx-run`
+can be listed by adding `-show` to your `upcxx-run` command (which will print
+useful information but not run anything).  
 Additional information is available in the
 [Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
 chapter of the UPC++ v1.0 Programmer's Guide.
@@ -957,10 +964,12 @@ UPC++ applications directly with `aprun`.  However, one should do so only with
 the `upcxx` environment module loaded to ensure the appropriate environment
 variable settings.
 
-If you would normally have passed `-shared-heap` to `upcxx-run`, then you
-should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
-relevant environment variables set (or inherited) by `upcxx-run` can be listed
-by adding `-show` to your `upcxx-run` command.
+If you would normally have passed `-shared-heap` to `upcxx-run`, then it is
+particularly important that both `UPCXX_SHARED_HEAP_SIZE` and
+`GASNET_MAX_SEGSIZE` be set accordingly.  The values of those and other
+potentially relevant environment variables set (or inherited) by `upcxx-run`
+can be listed by adding `-show` to your `upcxx-run` command (which will print
+useful information but not run anything).  
 Additional information is available in the
 [Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
 chapter of the UPC++ v1.0 Programmer's Guide.
@@ -1083,10 +1092,12 @@ However, one should do so only with the `upcxx-gpu` environment module loaded
 due to the importance of the environment variable settings for use of multiple
 InfiniBand ports, alluded to above.
 
-If you would normally have passed `-shared-heap` to `upcxx-run`, then you
-should set the environment variable `UPCXX_SHARED_HEAP_SIZE` instead.  Other
-relevant environment variables set (or inherited) by `upcxx-run` can be listed
-by adding `-show` to your `upcxx-run` command.
+If you would normally have passed `-shared-heap` to `upcxx-run`, then it is
+particularly important that both `UPCXX_SHARED_HEAP_SIZE` and
+`GASNET_MAX_SEGSIZE` be set accordingly.  The values of those and other
+potentially relevant environment variables set (or inherited) by `upcxx-run`
+can be listed by adding `-show` to your `upcxx-run` command (which will print
+useful information but not run anything).  
 Additional information is available in the
 [Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
 chapter of the UPC++ v1.0 Programmer's Guide.
