@@ -56,6 +56,11 @@ In order to access the UPC++ installation on Cori, is it sufficient to
 `module load upcxx`.  This environment module is located in the default
 `MODULEPATH`.
 
+By default the `upcxx` module will select the latest recommended version of the
+UPC++ library. One can see the installed versions with a command like `module
+avail upcxx` and optionally explicitly select a particular version with a
+command of the form: `module load upcxx/20XX.YY.ZZ`.
+
 On Cori, the UPC++ environment modules select a default network of `aries`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=aries ...`.
@@ -173,7 +178,7 @@ If not adding the command to ones shell startup files, the `module load contrib`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
-Environment modules provide two alternative installations of the UPC++ library:
+Environment modules provide two alternative configurations of the UPC++ library:
 
   + `upcxx-cuda`  
     This module supports "memory kinds", a UPC++ feature that enables
@@ -182,6 +187,11 @@ Environment modules provide two alternative installations of the UPC++ library:
     This omits support for `upcxx::device_allocator<upcxx::cuda_device>`,
     resulting in a small potential speed-up for applications which do not
     require this feature.
+
+By default each module above will select the latest recommended version of the
+UPC++ library. One can see the installed versions with a command like `module
+avail upcxx` and optionally explicitly select a particular version with a
+command of the form: `module load upcxx/20XX.YY.ZZ`.
 
 On Perlmutter, the UPC++ environment modules select a default network of `ofi`.
 You can optionally specify this explicitly on the compile line with
@@ -326,7 +336,7 @@ If not adding the command to ones shell startup files, the `module load ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
-Environment modules provide two alternative installations of the UPC++ library:
+Environment modules provide two alternative configurations of the UPC++ library:
 
   + `upcxx-cuda`  
     This module supports "memory kinds", a UPC++ feature that enables
@@ -338,6 +348,11 @@ Environment modules provide two alternative installations of the UPC++ library:
   + `upcxx`  
     This module supports the `gcc` and `pgi` compiler families, but lacks
     support for `upcxx::device_allocator<upcxx::cuda_device>`.
+
+By default each module above will select the latest recommended version of the
+UPC++ library. One can see the installed versions with a command like `module
+avail upcxx` and optionally explicitly select a particular version with a
+command of the form: `module load upcxx/20XX.YY.ZZ`.
 
 On Summit, the UPC++ environment modules select a default network of `ibv`.
 You can optionally specify this explicitly on the compile line with
@@ -737,7 +752,7 @@ If not adding the command to ones shell startup files, the `module use ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
-Environment modules provide two alternative installations of the UPC++ library:
+Environment modules provide two alternative configurations of the UPC++ library:
 
   + `upcxx-hip`  
     This module supports "memory kinds", a UPC++ feature that enables
@@ -746,6 +761,11 @@ Environment modules provide two alternative installations of the UPC++ library:
     This omits support for `upcxx::device_allocator<upcxx::hip>`,
     resulting in a small potential speed-up for applications which do not
     require this feature.
+
+By default each module above will select the latest recommended version of the
+UPC++ library. One can see the installed versions with a command like `module
+avail upcxx` and optionally explicitly select a particular version with a
+command of the form: `module load upcxx/20XX.YY.ZZ`.
 
 On Crusher, the UPC++ environment modules select a default network of `ofi`.
 You can optionally specify this explicitly on the compile line with
@@ -895,6 +915,11 @@ A complete `.modulerc` suitable for Theta:
 module use /projects/CSC250STPM17/modulefiles
 ```
 
+By default the `upcxx` module will select the latest recommended version of the
+UPC++ library. One can see the installed versions with a command like `module
+avail upcxx` and optionally explicitly select a particular version with a
+command of the form: `module load upcxx/20XX.YY.ZZ`.
+
 On Theta, the UPC++ environment modules select a default network of `aries`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=aries ...`.
@@ -1014,6 +1039,11 @@ compilation is typically done in an interactive session launched using `salloc`.
 Since the slurm configuration does change occasionally, one should consult
 NERSC's [online documentation](https://docs-dev.nersc.gov/cgpu/) for the proper
 command, and especially for the options related to allocation of GPUs.
+
+By default the `upcxx-gpu` module will select the latest recommended version of
+the UPC++ library. One can see the installed versions with a command like
+`module avail upcxx-gpu` and optionally explicitly select a particular version
+with a command of the form: `module load upcxx-gpu/20XX.YY.ZZ`.
 
 The `upcxx-gpu` environment module selects a default network of `ibv`.  You
 can optionally specify this explicitly on the compile line with `upcxx
