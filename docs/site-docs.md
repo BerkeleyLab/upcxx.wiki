@@ -265,7 +265,7 @@ or `salloc`.  So, no additional steps are needed to use `upcxx-run` if a
 
 ### Interactive example:  
 ```bash
-perlmutter$ module use /global/common/software/m2878/perlmutter/modulefiles
+perlmutter$ module load contrib
 
 perlmutter$ module load upcxx
 
