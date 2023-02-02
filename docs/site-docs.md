@@ -240,11 +240,14 @@ chapter of the UPC++ v1.0 Programmer's Guide.
 Each [Perlmutter GPU node](https://docs.nersc.gov/systems/perlmutter/architecture/)
 contains 64 CPU cores and 4 Slingshot-11 NICs (and 4 GPUs). Currently each
 UPC++ process can use at most one Slingshot NIC. In order for a job to utilize
-all four NICs on a Perlmutter GPU node, it is necessary to: (1) run at least
-four processes per node, (2) ensure each process is bound to distinct CPU cores
-out of the 64 available, and (3) set environment variables directing each
-process to use the NIC most appropriate to its core binding.  The `upcxx-srun`
-launch wrapper helps to automate this process.
+all four NICs on a Perlmutter GPU node, all of the following are necessary:
+
+1. run at least four processes per node
+2. ensure each process is bound to distinct CPU cores out of the 64 available
+3. set environment variables directing each process to use the NIC most
+   appropriate to its core binding
+
+The `upcxx-srun` launch wrapper helps to automate those three items.
 
 The purpose of the `upcxx-srun` wrapper installed on Perlmutter is to
 _dynamically_ set the `GASNET_OFI_DEVICE*` family of environment variables as
