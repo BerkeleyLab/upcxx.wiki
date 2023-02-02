@@ -803,6 +803,30 @@ Additional information is available in the
 [Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
 chapter of the UPC++ v1.0 Programmer's Guide.
 
+Each Crusher node contains 64 CPU cores and 4 Slingshot-11 NICs (and 8 GPUs).
+Currently each UPC++ process can use at most one Slingshot NIC. In order for a
+job to utilize all four NICs on a Crusher node, all of the following are
+necessary:
+
+1. run at least four processes per node
+2. ensure each process is bound to distinct CPU cores out of the 64 available
+3. set environment variables directing each process to use the NIC most
+   appropriate to its core binding
+
+Item 1 is up to the user, and item 2 is the default behavior on Crusher.  For
+item 3, one should ensure the following are set in ones environment:
+
+    * `GASNET_OFI_DEVICE_TYPE=Node`
+    * `GASNET_OFI_DEVICE_0=cxi2`
+    * `GASNET_OFI_DEVICE_1=cxi1`
+    * `GASNET_OFI_DEVICE_2=cxi3`
+    * `GASNET_OFI_DEVICE_3=cxi0`
+
+Those five variables are set by the `upcxx` and `upcxx-hip` environment
+modules, loading one of which is a "best practice" when running a UPC++
+application.  Care should should be taken to ensure they are set even if not
+using the environment modules.
+
 ### Single-node runs
 
 On a system like Crusher, there are multiple complications related to launch of
