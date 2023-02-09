@@ -167,11 +167,16 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 # UPC++ v1.0 Application Partners: Publications and Presentations #
 
+* Yakup Budanaz, Mario Wille, Michael Bader.    
+"[**Asynchronous Workload Balancing through Persistent Work-Stealing and Offloading for a Distributed Actor Model Library**](https://mediatum.ub.tum.de/doc/1695889/1695889.pdf)"    
+In *[2022 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'22)](https://go.lbl.gov/paw-atm22)*.    
+https://doi.org/10.1109/PAW-ATM56565.2022.00009
+
 * B. B. Fraguela, D. Andrade.    
 "[**The new UPC++ DepSpawn high performance library for data-flow computing with hybrid parallelism**](https://gac.udc.es/~basilio/papers/Fraguela22-UPCxxDepSpawn.pdf)".    
 International Conference on Computational Science (ICCS 2022).
 Lecture Notes in Computer Science vol. 13350. pp. 761–774, June 2022.     
-http://dx.doi.org/10.1007/978-3-031-08751-6_55
+http://doi.org/10.1007/978-3-031-08751-6_55
 
 * M. G. Awan, S. Hofmeyr, R. Egan, N. Ding, A. Buluc, J. Deslippe, L. Oliker, K. Yelick.     
 "[**Accelerating large scale de novo metagenome assembly using GPUs**](https://dl.acm.org/doi/pdf/10.1145/3458817.3476212)". 
