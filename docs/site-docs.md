@@ -918,6 +918,8 @@ $ module use /gpfs/alpine/world-shared/csc296/$LMOD_SYSTEM_NAME/modulefiles
 
 ## ALCF Polaris
 
+![ALCF Polaris](../img/system-polaris.jpg)
+
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate to
 the currently loaded `PrgEnv-{gnu,cray,nvidia}` and compiler (`gcc`,
