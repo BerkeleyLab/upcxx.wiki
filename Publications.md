@@ -49,6 +49,8 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ Posters and Presentations
 
+* "[**UPC++ Users Virtual Birds-of-a-Feather**](events/2023.2.BoF.md)", Feb 16, 2022.    
+
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM23-Poster-Pagoda.pdf)",     
 Poster at Exascale Computing Project (ECP) Annual Meeting, Jan 2023.
 
