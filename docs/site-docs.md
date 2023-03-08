@@ -260,7 +260,7 @@ should be otherwise identical to `srun`:
 
 1.  One must use `--ntasks` or its short form `-n`.  Cases in which `srun` would
     normally compute a task count from other arguments are not supported.
-2.  One is strongly advised to place `--` between the srun options and the
+2.  One is required to place `--` between the srun options and the
     executable name, to prevent application options from being parsed by the
     wrapper as if they were `srun` options.
 
