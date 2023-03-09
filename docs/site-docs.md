@@ -225,7 +225,7 @@ applications using `upcxx-srun`, which works like `srun` with the addition of
 providing NIC binding.  One should do so with the `upcxx` or `upcxx-cuda`
 environment module loaded.
 
-Whenever using `upcxx-srun` (or `srun`) in place of `upcxx-run`, if you would
+Whenever using `srun` in place of `upcxx-run`, if you would
 normally have passed `-shared-heap` to `upcxx-run`, then it is particularly
 important that both `UPCXX_SHARED_HEAP_SIZE` and `GASNET_MAX_SEGSIZE` be set
 accordingly.  The values of those and other potentially relevant environment
@@ -255,7 +255,7 @@ _dynamically_ set the `GASNET_OFI_DEVICE*` family of environment variables as
 appropriate for the current Perlmutter node type (e.g. GPU vs CPU), since the
 correct settings are different for the two node types.  This includes requesting
 a suitable core binding if none has been requested by the environment or
-command line.  Subject to the following limitations, the use of `upcxx-srun`
+command line.  Subject to the following differences, the use of `upcxx-srun`
 should be otherwise identical to `srun`:
 
 1.  One must use `--ntasks` or its short form `-n`.  Cases in which `srun` would
@@ -263,6 +263,8 @@ should be otherwise identical to `srun`:
 2.  One is required to place `--` between the srun options and the
     executable name, to prevent application options from being parsed by the
     wrapper as if they were `srun` options.
+3.  The `-shared-heap` and `-backtrace` options to `upcxx-run` are accepted,
+    but must appear before the required `--`.
 
 ### Single-node runs
 
