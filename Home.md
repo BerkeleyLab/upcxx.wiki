@@ -140,4 +140,5 @@ UPC++ is developed and maintained by the [Pagoda Project](https://go.lbl.gov/pag
 ### Contact Info
 * [UPC++ Support Forum](https://groups.google.com/g/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
 * [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
+    - NOTE: Issue tracker may be unavailable outside business hours due to an ongoing server problem
 * [Staff email](mailto:pagoda@lbl.gov) - for private communication or non-technical questions
