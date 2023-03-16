@@ -11,7 +11,8 @@
 1. Valgrind check for memory leaks in GPU tests on dirac CX5: (not covered by GitLab)
     * `configure --enable-valgrind --enable-cuda --enable-hip --with-hip-home=/opt/rocm --with-hip-platform=nvidia ` 
     * `env UPCXX_VERBOSE=1 UPCXX_OVERSUBSCRIBED=1 OMP_NUM_THREADS=1 TEST_ARGS_PERSONA_EXAMPLE=100 make -j16 dev-check-debug NETWORKS=smp RUN_WRAPPER='timeout -k 15m 10m $(VALGRIND_WRAPPER)' NO_TESTS=neg-`
-   * Any leaks should be triaged and fixed or annotated as known issues
+   * Any leaks should be triaged and fixed or annotated as known issues. Currently includes:
+         1. `test-issue478-*`: Issue #536 
 1. Update UPCXX_VERSION and UPCXX_SPEC_VERSION definitions in src/version.hpp 
     1. should be of the form: `YYYYMMPP` 
     1. Y and M represent numeric year and month of the release
