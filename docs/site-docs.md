@@ -385,6 +385,13 @@ You can optionally specify this explicitly on the compile line with
 Please note that UPC++ does not yet work with the IBM XL compilers (the default
 compiler family on Summit).
 
+#### GPU modes and process GPU sharing
+
+ORNL defaults summit GPUs to EXCLUSIVE mode, unlike most other sites. In this mode a given physical GPU can only be opened by one process at a time, and concurrent open attempts of the same GPU by other processes will lead to a runtime error. This policy can *sometimes* be helpful to enforce a job layout designed for a 1:1 mapping between processes and GPUs, but can be problematic for other layouts. 
+
+If you ever want to *deliberately* share GPUs between processes we recommend using `bsub -alloc_flags gpudefault` to restore NVIDIA's default behavior that allows multiple processes to share one GPU. Another possibility is `bsub -alloc_flags gpumps` which activates NVIDIA's MPS service that performs more fine-grained interleaving of kernels from multiple processes to improve GPU throughput, but beware the MPS service has occasionally been implicated in stability problems (e.g. leading to job hangs).
+
+
 #### Module name conflicts with E4S SDK
 
 Currently the default `MODULEPATH` on Summit includes center-provided E4S SDK
