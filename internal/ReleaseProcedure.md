@@ -39,7 +39,7 @@
     1. validate tech report version number on the cover is correct
     1. validate UPCXX_SPEC_VERSION and the matching version on the cover and PDF metadata 
     1. upload to berkeleylab/upcxx downloads area with name like `upcxx-spec-2017.9.0.pdf`
-    1. TAG the [spec repo](https://bitbucket.org/berkeleylab/upcxx-spec)
+    1. TAG the spec repo
     1. Advance draft number and append ".dev" suffix on spec master branch in upcxx-spec.tex
 1. Generate source release-candidate tarball (from git working dir)  
     1. Run the follow command in the git working directory:    
