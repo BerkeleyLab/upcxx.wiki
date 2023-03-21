@@ -225,15 +225,6 @@ applications using `upcxx-srun`, which works like `srun` with the addition of
 providing NIC binding.  One should do so with the `upcxx` or `upcxx-cuda`
 environment module loaded.
 
-*CRITICAL:*  
-There is a bug in the system software on Perlmutter, which may lead to crashes
-of GPU nodes when running applications compiled with the CUDA support provided
-by the `upcxx-cuda` environment module.  If running such an application without
-the `upcxx-cuda` environment module loaded at run time, you must set
-`FI_MR_CUDA_CACHE_MONITOR_ENABLED=0` in your environment to avoid this bug.
-This is a temporary measure until NERSC can install a proper fix from the
-vendor.
-
 Whenever using `srun` in place of `upcxx-run`, if you would
 normally have passed `-shared-heap` to `upcxx-run`, then it is particularly
 important that both `UPCXX_SHARED_HEAP_SIZE` and `GASNET_MAX_SEGSIZE` be set
