@@ -22,6 +22,7 @@
 1. Update feature macros to match specified value:
     1. UPCXX_KIND_CUDA
     1. UPCXX_KIND_HIP
+    1. UPCXX_KIND_ZE
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog 
 1. Update configure default URL to point at EX release tarball. This should look like: 
