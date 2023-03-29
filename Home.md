@@ -3,6 +3,10 @@
 ### NEWS:
 
 
+**March 31, 2023**: A new UPC++ 2023.3.0 release is now available for download!
+
+* Notably adds experimental support for a new `ze_device` memory kind for Intel GPUs using oneAPI Level Zero
+
 **Feb 16, 2023**: [UPC++ Users BOF](https://go.lbl.gov/upcxx-bof23): Slides are now available from this virtual event!
 
 **Oct 2022**: [20th Anniversary of GASNet!](https://doi.org/10.25344/S4BP4G)
@@ -10,16 +14,9 @@
 * The GASNet communication layer that underpins UPC++ is proudly celebrating 20 years of providing high-quality/high-performance middleware for alternative HPC programming models. 
 For more information, see [this coverage in HPCWire](https://doi.org/10.25344/S4BP4G).
 
-**Sept 30, 2022**: A new UPC++ 2022.9.0 release is now available for download!
-
-* Adds support for accelerated RMA transfers of GPU memory on HPE Cray EX systems (both Slingshot-10 and Slingshot-11 networks; both Nvidia and AMD GPUs)
-
 **Jun 4, 2022**: [NWChemEx](https://www.hpcwire.com/2021/04/29/nwchemex-computational-chemistry-code-for-the-exascale-era/) Integration
 
 * The exascale successor to the widely used NWChem computational chemistry library now includes [support for UPC++-based communication](https://go.lbl.gov/tamm-upcxx) in their critical Tensor Algebra for Many-body Methods (TAMM) module!
-
-**Nov 15, 2021**: [UPC++ Tutorial at SC21](https://go.lbl.gov/sc21) - now available on-demand!
-
 
 A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
 
@@ -27,19 +24,19 @@ A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, includ
 
 ### Latest Stable Downloads:
 
-* [**UPC++ Implementation 2022.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2022.9.0.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2023.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2023.3.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * **Note:** Usage information for public installs of UPC\+\+ at certain computing centers
        is available [online](https://upcxx.lbl.gov/wiki/docs/site-docs.md).
      * Includes all of the documentation
      * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
-* [**UPC++ Programmer's Guide**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2022.9.0.pdf) (PDF)
+* [**UPC++ Programmer's Guide**](https://upcxx.lbl.gov/docs/html/guide.html) (online)
      * A gentle introduction to UPC++ with examples and descriptions.
-     * Also available online as a [single HTML page](https://upcxx.lbl.gov/docs/html/guide.html)
-* [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2022.9.0.pdf) (PDF)
+     * Also available in [PDF format](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2023.3.0.pdf)
+* [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2023.3.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 * [**UPC++ Extras**](https://bitbucket.org/berkeleylab/upcxx-extras) (Repo)
-     * Optional extensions, including a new `dist_array` class template for scalable distributed arrays
+     * Optional extensions, including a `dist_array` class template for scalable distributed arrays
      * Extended example codes and tutorial materials
 
 ### [Training Materials](../wiki/Training)
@@ -56,7 +53,7 @@ A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, includ
 
 ### Overview
 
-UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, C++/POSIX threads, CUDA, ROCm/HIP and other HPC frameworks. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC). 
+UPC++ is a C++ library that supports Partitioned Global Address Space (PGAS) programming, and is designed to interoperate smoothly and efficiently with MPI, OpenMP, C++/POSIX threads, CUDA, ROCm/HIP, oneAPI and other HPC frameworks. It leverages [GASNet-EX](https://gasnet.lbl.gov/) to deliver low-overhead, fine-grained communication, including Remote Memory Access (RMA) and Remote Procedure Call (RPC). 
 
 ### Design Philosophy
 
@@ -123,6 +120,7 @@ UPC++ is developed and maintained by the [Pagoda Project](https://go.lbl.gov/pag
 
 ### Previous Releases:
 
+* **2022.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2022.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2022.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2022.9.0.pdf) [[Announcement]](https://go.lbl.gov/upcxx-2022_9_0)
 * **2022.3.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2022.3.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2022.3.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2022.3.0.pdf) [[Announcement]](https://go.lbl.gov/upcxx-2022_3_0)
 * **2021.9.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2021.9.0.tar.gz) [[Guide]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2021.9.0.pdf) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2021.9.0.pdf) [[Announcement]](https://go.lbl.gov/upcxx-2021_9_0)
 * **2021.3.0**: [[Implementation]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2021.3.0.tar.gz) [[Specification]](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2021.3.0.pdf) [[Announcement]](https://groups.google.com/a/lbl.gov/g/upcxx-announce/c/M2-YmvxC1yw)
