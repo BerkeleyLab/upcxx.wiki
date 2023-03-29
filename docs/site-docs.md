@@ -35,7 +35,6 @@ centers, and assumes general familiarity with the use of the systems.
 + [NERSC Perlmutter](#markdown-header-nersc-perlmutter)
 + [OLCF Summit](#markdown-header-olcf-summit)
 + [OLCF Crusher](#markdown-header-olcf-crusher)
-+ [OLCF Spock](#markdown-header-olcf-spock)
 + [ALCF Polaris](#markdown-header-alcf-polaris)
 + [ALCF Theta](#markdown-header-alcf-theta)
 + [NERSC Cori GPU Nodes](#markdown-header-nersc-cori-gpu-nodes)
@@ -900,28 +899,6 @@ Hello from 3 of 4
 A `UPCXX` CMake package is provided in the UPC++ install on Crusher, as
 described in [README.md](../README.md).  Thus with the `upcxx` environment
 module loaded, CMake should "just work".
-
-------------------------------
-
-## OLCF Spock
-
-![OLCF Spock](../img/system-spock.jpg)
-
-Spock at OLCF is very similar to Crusher, but with some differences in
-hardware and software versions.  Consequently, the `upcxx` environment modules
-for Spock differ from those for Crusher, and object files, libraries and
-executables for the two systems are *not* interchangeable.
-
-Despite those differences, *use* of `upcxx` is nearly identical.  Everything
-described immediately above for Crusher is true on Spock, so long as the
-correct environment modules are used:  
-```bash
-$ module use /gpfs/alpine/world-shared/csc296/spock/modulefiles
-```
-OR  
-```bash
-$ module use /gpfs/alpine/world-shared/csc296/$LMOD_SYSTEM_NAME/modulefiles
-```
 
 ------------------------------
 
