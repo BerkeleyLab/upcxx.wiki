@@ -25,6 +25,10 @@
     1. UPCXX_KIND_ZE
 1. Update GASNet-EX spec version floor in `src/backend/gasnet/runtime_internal.hpp` and corresponding error message
 1. Update ChangeLog 
+    1. Review list of commits looking for any user-facing bug-fixes, improvements or breaking changes not represented
+    1. Sort issue list by issue number
+    1. Ensure that document links for older release sections are updated
+    1. Insert excerpt of recent GASNet-EX improvements impacting UPC++
 1. Update configure default URL to point at EX release tarball. This should look like: 
      `https://gasnet.lbl.gov/EX/GASNet-YYYY.M.P.tar.gz`    
    Note the https and host
