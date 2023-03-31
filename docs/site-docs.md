@@ -37,6 +37,7 @@ centers, and assumes general familiarity with the use of the systems.
 + [OLCF Crusher](#markdown-header-olcf-crusher)
 + [ALCF Polaris](#markdown-header-alcf-polaris)
 + [ALCF Theta](#markdown-header-alcf-theta)
++ [ALCF Sunspot](#markdown-header-alcf-sunspot)
 
 ------------------------------
 
@@ -1154,3 +1155,20 @@ described in [README.md](../README.md).  While `/usr/bin/cmake` is too old,
 sufficiently new CMake versions are available on Theta via `module load cmake`.
 With the `upcxx` and `cmake` environment modules both loaded, CMake should
 "just work" on Theta.
+
+------------------------------
+
+## ALCF Sunspot
+
+![ALCF Sunspot](../img/system-sunspot.jpg)
+
+Environment modules for `upcxx` are installed in
+`/lus/gila/projects/CSC250STPM17_CNDA/sunspot/modulefiles`
+
+This installation includes experimental support for Intel GPUs using oneAPI
+Level Zero, via the `ze_device` memory kind added in UPC++ 2023.3.0.
+
+Usage is generally similar to the other HPE Cray EX systems in this document
+(Permultter, Crusher, and Polaris).  However, there are many differences in the
+details.  If you need any additional information regarding use on this
+early-access system, you may [email us](mailto:gasnet-staff@lbl.gov).
