@@ -51,7 +51,6 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/paw-atm19>
 * <https://go.lbl.gov/paw-atm20>
 * <https://go.lbl.gov/paw-atm21>
-* <https://go.lbl.gov/paw-atm21-hubb>
 * <https://go.lbl.gov/paw-atm22>
 * <https://go.lbl.gov/paw16>
 * <https://go.lbl.gov/paw17>
@@ -65,12 +64,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/rambutan>
 * <https://go.lbl.gov/sc20>
 * <https://go.lbl.gov/sc21>
-* <https://go.lbl.gov/sc21-awards-hubb>
-* <https://go.lbl.gov/sc21-hubb>
-* <https://go.lbl.gov/sc21-mhm-hubb>
 * <https://go.lbl.gov/sc21-pitch>
-* <https://go.lbl.gov/sc21-poster-hubb>
-* <https://go.lbl.gov/sc21-poster-sess>
 * <https://go.lbl.gov/sc22>
 * <https://go.lbl.gov/pagoda-sc22-roundtable>
 * <https://go.lbl.gov/sc23>
