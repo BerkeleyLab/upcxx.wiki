@@ -754,15 +754,15 @@ environment modules.
 
 In order to access the UPC++ installation on Crusher, one must run  
 ```bash
-$ module use /gpfs/alpine/world-shared/csc296/crusher/modulefiles
+$ module use /lustre/orion/world-shared/csc296/crusher/modulefiles
 ```
 to add a non-default directory to the `MODULEPATH` before the UPC++ environment
 modules will be accessible.  We recommend this be done in ones shell startup
 files, such as `$HOME/.login` or `$HOME/.bash_profile`.  However, to ensure
-compatibility with other OLCF systems sharing the same `$HOME`, the following
-form should be used:  
+compatibility with other OLCF systems sharing the same `$HOME`, command should
+either be conditional, or the following form should be used:  
 ```bash
-$ module use /gpfs/alpine/world-shared/csc296/$LMOD_SYSTEM_NAME/modulefiles
+$ module use $WORLDWORK/csc296/$LMOD_SYSTEM_NAME/modulefiles
 ```
 
 If not adding the command to ones shell startup files, the `module use ...`
@@ -866,7 +866,7 @@ or `salloc`.  So, no additional steps are needed to use `upcxx-run` if a
 
 ### Interactive example:  
 ```bash
-crusher$ module use /gpfs/alpine/world-shared/csc296/crusher/modulefiles
+crusher$ module use /lustre/orion/world-shared/csc296/crusher/modulefiles
 crusher$ module load upcxx
 
 crusher$ upcxx --version
