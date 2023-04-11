@@ -208,12 +208,6 @@ compliers" such as `g++` and `nvc++` (provided they match the `PrgEnv-*`
 module).  However, direct use of the native compilers to link UPC++ code is not
 supported with these installs.
 
-Currently, we have insufficient experience with `PrgEnv-nvidia` and
-`PrgEnv-aocc` to include them in our list of supported compilers.  However, we
-*are* providing corresponding builds on Perlmutter.  We encourage reporting (to
-our [issue tracker](https://upcxx-bugs.lbl.gov)) of difficulties specific to
-these two PrgEnv's.
-
 ### Job launch
 
 The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
@@ -797,12 +791,6 @@ compliers" such as `g++` and `amdclang++` (provided they match the `PrgEnv-*`
 module).  However, direct use of the native compilers to link UPC++ code is not
 supported with these installs.
 
-Currently, we have insufficient experience with `PrgEnv-amd` to include it in
-our list of supported compilers.  However, we *are* providing corresponding
-builds on Crusher.  We encourage reporting (to our
-[issue tracker](https://upcxx-bugs.lbl.gov)) of difficulties specific to this
-PrgEnv.
-
 ### Job launch
 
 The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
@@ -952,12 +940,6 @@ and the `cc` and `CC` compiler wrappers in particular.  It is possible to use
 compliers" such as `g++` and `nvc++` (provided they match the `PrgEnv-*`
 module).  However, direct use of the native compilers to link UPC++ code is not
 supported with these installs.
-
-Currently, we have insufficient experience with `PrgEnv-nvidia` /
-`PrgEnv-nvhpc` to include them in our list of supported compilers.  However, we
-*are* providing corresponding builds on Polaris.  We encourage reporting (to
-our [issue tracker](https://upcxx-bugs.lbl.gov)) of difficulties specific to
-these two (nearly equivalent) PrgEnv's.
 
 ### Job launch
 
