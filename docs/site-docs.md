@@ -1174,6 +1174,6 @@ This installation includes experimental support for Intel GPUs using oneAPI
 Level Zero, via the `ze_device` memory kind added in UPC++ 2023.3.0.
 
 Usage is generally similar to the other HPE Cray EX systems in this document
-(Permultter, Frontier, Crusher, and Polaris).  However, there are many differences in the
+(Perlmutter, Frontier, Crusher, and Polaris).  However, there are many differences in the
 details.  If you need any additional information regarding use on this
 early-access system, you may [email us](mailto:gasnet-staff@lbl.gov).
