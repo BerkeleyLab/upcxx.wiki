@@ -1,0 +1,173 @@
+# Using UPC++ on OLCF Frontier
+
+![OLCF Frontier](../../img/system-frontier.jpg)
+
+This document is a continuous work-in-progress, intended to provide up-to-date
+information on a public install maintained by (or in collaboration with) the
+UPC++ team.  However, systems are constantly changing.  So, please report any
+errors or omissions in the [issue tracker](https://upcxx-bugs.lbl.gov).
+
+Typically installs of UPC++ are maintained only for the current default
+versions of the system-provided environment modules such as for PrgEnv, ROCm
+and compiler.
+
+This document is not a replacement for the documentation provided by the
+centers, and assumes general familiarity with the use of the system.
+
+### General
+
+Stable installs are available through environment modules.  A wrapper is used
+to transparently dispatch commands such as `upcxx` to an install appropriate to
+the currently loaded `PrgEnv-{gnu,cray,amd}` and compiler (`gcc`, `cce`, `amd`)
+environment modules.
+
+### Environment Modules
+
+In order to access the UPC++ installation on Frontier, one must run  
+```bash
+$ module use /lustre/orion/world-shared/csc296/frontier/modulefiles
+```
+to add a non-default directory to the `MODULEPATH` before the UPC++ environment
+modules will be accessible.  We recommend this be done in ones shell startup
+files, such as `$HOME/.login` or `$HOME/.bash_profile`.  However, to ensure
+compatibility with other OLCF systems sharing the same `$HOME`, command should
+either be conditional, or the following form should be used:  
+```bash
+$ module use $WORLDWORK/csc296/$LMOD_SYSTEM_NAME/modulefiles
+```
+
+If not adding the command to ones shell startup files, the `module use ...`
+command will be required once per login shell in which you need a `upcxx`
+environment module.
+
+Environment modules provide two alternative configurations of the UPC++ library:
+
+  + `upcxx-hip`  
+    This module supports "memory kinds", a UPC++ feature that enables
+    communication to/from CUDA memory when utilizing `upcxx::device_allocator`.
+  + `upcxx`  
+    This omits support for `upcxx::device_allocator<upcxx::hip>`,
+    resulting in a small potential speed-up for applications which do not
+    require this feature.
+
+By default each module above will select the latest recommended version of the
+UPC++ library. One can see the installed versions with a command like `module
+avail upcxx` and optionally explicitly select a particular version with a
+command of the form: `module load upcxx/20XX.YY.ZZ`.
+
+On Frontier, the UPC++ environment modules select a default network of `ofi`.
+You can optionally specify this explicitly on the compile line with
+`upcxx -network=ofi ...`.
+
+### Caveats
+
+The installs provided on Frontier utilize the Cray Programming Environment, and
+the `cc` and `CC` compiler wrappers in particular.  It is possible to use
+`upcxx` (or `CC` and `upcxx-meta`) to link code compiled with the "native
+compliers" such as `g++` and `amdclang++` (provided they match the `PrgEnv-*`
+module).  However, direct use of the native compilers to link UPC++ code is not
+supported with these installs.
+
+### Job launch
+
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
+which in the case of Frontier uses `srun`.  To have full control over process
+placement, thread pinning and GPU allocation, users are advised to consider
+launching their UPC++ applications directly with `srun`.  However, one should
+do so only with the `upcxx` or `upcxx-hip` environment module loaded to ensure
+the appropriate environment variable settings.
+
+If you would normally have passed `-shared-heap` to `upcxx-run`, then it is
+particularly important that both `UPCXX_SHARED_HEAP_SIZE` and
+`GASNET_MAX_SEGSIZE` be set accordingly.  The values of those and other
+potentially relevant environment variables set (or inherited) by `upcxx-run`
+can be listed by adding `-show` to your `upcxx-run` command (which will print
+useful information but not run anything).  
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the UPC++ v1.0 Programmer's Guide.
+
+Each Frontier node contains 64 CPU cores and 4 Slingshot-11 NICs (and 8 GPUs).
+Currently each UPC++ process can use at most one Slingshot NIC. In order for a
+job to utilize all four NICs on a Frontier node, all of the following are
+necessary:
+
+1. run at least four processes per node
+2. ensure each process is bound to distinct CPU cores out of the 64 available
+3. set environment variables directing each process to use the NIC most
+   appropriate to its core binding
+
+Item 1 is up to the user, and item 2 is the default behavior on Frontier.  For
+item 3, one should ensure the following are set in ones environment:
+
++ `GASNET_OFI_DEVICE_TYPE=Node`
++ `GASNET_OFI_DEVICE_0=cxi2`
++ `GASNET_OFI_DEVICE_1=cxi1`
++ `GASNET_OFI_DEVICE_2=cxi3`
++ `GASNET_OFI_DEVICE_3=cxi0`
+
+Those five variables are set by the `upcxx` and `upcxx-hip` environment
+modules, loading one of which is a "best practice" when running a UPC++
+application.  Care should be taken to ensure they are set even if not
+using the environment modules.
+
+### Single-node runs
+
+On a system like Frontier, there are multiple complications related to launch of
+executables compiled for `-network=smp` such that no use of `srun` (or simple
+wrappers around it) can provide a satisfactory solution in general.  Therefore,
+we recommend that for single-node (shared memory) application runs on Frontier,
+one should compile for the default network (ofi).  It is also acceptable to use
+`-network=mpi`, such as may be required for some hybrid applications (UPC++ and
+MPI in the same executable).  However, note that in multi-node runs
+`-network=mpi` imposes a significant performance penalty.
+
+### Batch jobs
+
+By default, batch jobs on Frontier inherit both `$PATH` and the `$MODULEPATH`
+from the environment at the time the job is submitted/requested using `sbatch`
+or `salloc`.  So, no additional steps are needed to use `upcxx-run` if a
+`upcxx` environment module was loaded when `sbatch` or `salloc` ran.
+
+### Interactive example:  
+```bash
+frontier$ module use /lustre/orion/world-shared/csc296/frontier/modulefiles
+frontier$ module load upcxx
+
+frontier$ upcxx --version
+UPC++ version 2023.3.0  / gex-2023.3.0-0-g1675232
+Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
+Copyright (c) 2023, The Regents of the University of California,
+through Lawrence Berkeley National Laboratory.
+https://upcxx.lbl.gov
+
+Cray clang version 15.0.0  (324a8e7de6a18594c06a0ee5d8c0eda2109c6ac6)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /opt/cray/pe/cce/15.0.0/cce-clang/x86_64/share/../bin
+
+frontier$ upcxx -O hello-world.cpp -o hello-world.x
+
+frontier$ salloc -t 5 --nodes 2
+salloc: Granted job allocation 1296496
+salloc: Waiting for resource configuration
+salloc: Nodes frontier[01449-01450] are ready for job
+frontier$ upcxx-run -n 4 -N 2 ./hello-world.x
+Hello from 0 of 4
+Hello from 1 of 4
+Hello from 2 of 4
+Hello from 3 of 4
+```
+
+### CMake
+
+A `UPCXX` CMake package is provided in the UPC++ install on Frontier, as
+described in [README.md](../../README.md).  Thus with the `upcxx` environment
+module loaded, CMake should "just work".
+
+----
+
+[Information about UPC++ installs on other production systems](../site-docs.md)
+
+Please report any errors or omissions in the
+[issue tracker](https://upcxx-bugs.lbl.gov).
