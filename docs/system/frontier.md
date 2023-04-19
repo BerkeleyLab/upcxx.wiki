@@ -18,8 +18,8 @@ centers, and assumes general familiarity with the use of the system.
 
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate to
-the currently loaded `PrgEnv-{gnu,cray,amd}` and compiler (`gcc`, `cce`, `amd`)
-environment modules.
+the currently loaded `PrgEnv-{gnu,cray,amd,gnu-amd,cray-amd}` and compiler
+(`gcc`, `cce`, `amd`, `amd-mixed`) environment modules.
 
 ### Environment Modules
 
