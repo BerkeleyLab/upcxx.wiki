@@ -25,18 +25,15 @@ environment modules.
 
 In order to access the UPC++ installation on Frontier, one must run  
 ```bash
-$ module use /lustre/orion/world-shared/csc296/frontier/modulefiles
+$ module load ums ums014
 ```
 to add a non-default directory to the `MODULEPATH` before the UPC++ environment
-modules will be accessible.  We recommend this be done in ones shell startup
+modules will be accessible.  We recommend this be done in one's shell startup
 files, such as `$HOME/.login` or `$HOME/.bash_profile`.  However, to ensure
-compatibility with other OLCF systems sharing the same `$HOME`, command should
-either be conditional, or the following form should be used:  
-```bash
-$ module use $WORLDWORK/csc296/$LMOD_SYSTEM_NAME/modulefiles
-```
+compatibility with other OLCF systems sharing the same `$HOME`, care should be
+taken to do so only if `$LMOD_SYSTEM_NAME` equals `frontier`.
 
-If not adding the command to ones shell startup files, the `module use ...`
+If not adding the command to one's shell startup files, the `module use ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
@@ -67,6 +64,29 @@ the `cc` and `CC` compiler wrappers in particular.  It is possible to use
 compliers" such as `g++` and `amdclang++` (provided they match the `PrgEnv-*`
 module).  However, direct use of the native compilers to link UPC++ code is not
 supported with these installs.
+
+#### Module name conflicts with E4S SDK
+
+Currently the default `MODULEPATH` on Frontier includes center-provided E4S SDK
+installs of UPC++ which are not (yet) as well-integrated as the ones described
+here.  It is currently safe to load `upcxx` and `upcxx-hip` if one wishes to
+use the latest installs described here (the default, and our strong
+recommendation).  However, `module load upcxx/[version]` *may* resolve to
+something different than what one was expecting.
+
+The `MODULEPATH` may change each time one loads a `PrgEnv-*` module, among
+others.  This could silently give the E4S SDK installs precedence over the ones
+documented here.  Consequently, it is advisable to check prior to loading a
+`upcxx` or `upcxx-hip` environment module, as follows.  A command such as
+`module --redirect show upcxx/2023.3.0 | grep -m1 /sw/frontier`
+will show the full path of the modulefile which would be loaded (*without*
+making changes to ones environment).  If the output does *not* begin with
+`/sw/frontier/ums/ums014/modulefiles`, then one should repeat `module load
+ums014` (or simply `ml ums014`) to restore the precedence of the installs
+provided by the maintainers of UPC++.
+
+Note that these changes to `MODULEPATH` are only relevant _until_ you have
+loaded a UPC++ environment module.
 
 ### Job launch
 
@@ -130,8 +150,11 @@ or `salloc`.  So, no additional steps are needed to use `upcxx-run` if a
 `upcxx` environment module was loaded when `sbatch` or `salloc` ran.
 
 ### Interactive example:  
+
+NOTE: this example assumes `module load ums ums014` has been performed
+previously, such as in one's shell startup files.
+
 ```bash
-frontier$ module use /lustre/orion/world-shared/csc296/frontier/modulefiles
 frontier$ module load upcxx
 
 frontier$ upcxx --version
