@@ -75,7 +75,7 @@ If you ever want to *deliberately* share GPUs between processes we recommend usi
 #### Module name conflicts with E4S SDK
 
 Currently the default `MODULEPATH` on Summit includes center-provided E4S SDK
-installs of UPC++ which are not (yet) as well integrated as the ones described
+installs of UPC++ which are not (yet) as well-integrated as the ones described
 here.  It is currently safe to load `upcxx` and `upcxx-cuda` if one wishes to
 use the latest installs described here (the default, and our strong
 recommendation).  However, `module load upcxx/[version]` *may* resolve to
