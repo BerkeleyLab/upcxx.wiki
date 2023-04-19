@@ -28,12 +28,12 @@ In order to access the UPC++ installation on Frontier, one must run
 $ module load ums ums014
 ```
 to add a non-default directory to the `MODULEPATH` before the UPC++ environment
-modules will be accessible.  We recommend this be done in ones shell startup
+modules will be accessible.  We recommend this be done in one's shell startup
 files, such as `$HOME/.login` or `$HOME/.bash_profile`.  However, to ensure
 compatibility with other OLCF systems sharing the same `$HOME`, care should be
 taken to do so only if `$LMOD_SYSTEM_NAME` equals `frontier`.
 
-If not adding the command to ones shell startup files, the `module use ...`
+If not adding the command to one's shell startup files, the `module use ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 

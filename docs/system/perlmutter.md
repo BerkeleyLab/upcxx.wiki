@@ -28,10 +28,10 @@ In order to access the UPC++ installation on Perlmutter, one must run
 $ module load contrib
 ```
 to add a non-default directory to the `MODULEPATH` before the UPC++ environment
-modules will be accessible.  We recommend inclusion of this command in ones
+modules will be accessible.  We recommend inclusion of this command in one's
 shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
 
-If not adding the command to ones shell startup files, the `module load contrib`
+If not adding the command to one's shell startup files, the `module load contrib`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
