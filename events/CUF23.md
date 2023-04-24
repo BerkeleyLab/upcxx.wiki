@@ -20,8 +20,7 @@ In addition to example codes highlighting the features of each programming model
 
 An "sneak peek" of this example is available in the following repositories:
 
-* [**2d Heat Diffusion in Chapel**]
-(https://github.com/mstrout/ChapelForPythonProgrammersFeb2023/tree/main/heat_fd_solvers)
+* [**2d Heat Diffusion in Chapel**](https://github.com/mstrout/ChapelForPythonProgrammersFeb2023/tree/main/heat_fd_solvers)
 * [**2d Heat Diffusion in UPC++**](https://bitbucket.org/berkeleylab/upcxx-extras/src/tutorial-2023-07/examples/heat2d/)
 * [**2d Heat Diffusion in Fortran coarrays**](https://github.com/BerkeleyLab/matcha/tree/main/example)
 
