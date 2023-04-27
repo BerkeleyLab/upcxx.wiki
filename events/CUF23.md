@@ -1,8 +1,8 @@
 # Virtual Tutorial: **Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**
 
-The Pagoda project is pleased to announce a full-day tutorial, co-sponsored by the Oak Ridge Leadership Computing Facility (OLCF) and the Exascale Computing Project (ECP). This tutorial introduces HPC distributed computing using three alternative parallel programming models: [Chapel](https://chapel-lang.org/), [UPC++](https://upcxx.lbl.gov), and [Coarray Fortran](https://fortran-lang.org/). The goal is to demonstrate basic concepts of distributed programming, highlight the benefits of each model and provide experience in running examples with each.
+The Pagoda project is pleased to announce a two-day tutorial, co-sponsored by the Oak Ridge Leadership Computing Facility (OLCF) and the Exascale Computing Project (ECP). This tutorial introduces HPC distributed computing using three alternative parallel programming models: [Chapel](https://chapel-lang.org/), [UPC++](https://upcxx.lbl.gov), and [Coarray Fortran](https://fortran-lang.org/). The goal is to demonstrate basic concepts of distributed programming, highlight the benefits of each model and provide experience in running examples with each.
 
-**When**: Wed July 19th, 2023 10am - 5pm Eastern time (*tentative*)    
+**When**: Wed July 26-27, 2023 | noon - 3:15pm Eastern time (*tentative*)    
 **Where**: An interactive virtual tutorial held online    
 **Cost**: Free!! Registration details coming soon!
 
