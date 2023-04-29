@@ -4,6 +4,17 @@ Below are some testimonials from users of the [UPC++ library](https://upcxx.lbl.
 
 -------------------
 
+> "We found UPC++ to be a very powerful and flexible tool for the development
+> of parallel applications in distributed memory environments that enabled us
+> to reach the high level of performance required by our DepSpawn project, so
+> that we could outperform the state-of-the-art approaches. It is also
+> particularly important in our opinion that, while supporting a really wide
+> range of mechanisms, it is very well documented and supported."
+> 
+> -- Basilio Bernardo Fraguela Rodríguez, Universidade da Coruña, Spain.
+
+-------------------
+
 > "UPC++ exposes a powerful and intuitive model for communication and
 > computation, making what can otherwise be challenging concepts (one-sided
 > memory operations, async execution, etc.) approachable for application
@@ -32,7 +43,7 @@ Below are some testimonials from users of the [UPC++ library](https://upcxx.lbl.
 > performance. Other features (such as one-sided RMAs and asynchrony) enable
 > fine-tuning to get really great performance."    
 > 
-> -- Steven Hofmeyr, Lawrence Berkeley National Lab
+> -- Steven Hofmeyr, Lawrence Berkeley National Laboratory
 
 -------------------
 
@@ -41,7 +52,7 @@ Below are some testimonials from users of the [UPC++ library](https://upcxx.lbl.
 > minutes to convert MPI RMA functions in my application to UPC++ RMA, and I am
 > getting similar performance to MPI RMA at scale."
 > 
-> -- Sayan Ghosh, Pacific Northwest National Lab
+> -- Sayan Ghosh, Pacific Northwest National Laboratory
 
 -------------------
 
@@ -51,7 +62,7 @@ Below are some testimonials from users of the [UPC++ library](https://upcxx.lbl.
 > also offered such scalable communication performance over our MPI application
 > code base, that we plan to migrate the code to UPC++."
 > 
-> -- Marquita Ellis, UC Berkeley & Lawrence Berkeley National Lab
+> -- Marquita Ellis, UC Berkeley & Lawrence Berkeley National Laboratory
 
 -------------------
 
