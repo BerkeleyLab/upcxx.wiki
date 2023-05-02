@@ -2,6 +2,9 @@
 
 ### NEWS:
 
+**July 26-27, 2023**: [Interactive online PGAS tutorial](https://go.lbl.gov/cuf23)
+
+* Register now to join us for this free online introduction to Chapel, UPC++ and Coarray Fortran!
 
 **March 31, 2023**: A new UPC++ 2023.3.0 release is now available for download!
 

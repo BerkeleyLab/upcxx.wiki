@@ -1,5 +1,11 @@
 # [UPC++ v1.0](Home) Training Materials
 
+### NEWS:
+
+**July 26-27, 2023**: [Interactive online PGAS tutorial](https://go.lbl.gov/cuf23)
+
+* Register now to join us for this free online introduction to Chapel, UPC++ and Coarray Fortran!
+
 ## Training Documents
 
 
