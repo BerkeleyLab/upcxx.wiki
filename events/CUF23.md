@@ -1,10 +1,10 @@
 # Virtual Tutorial: **Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**
 
-The Pagoda project is pleased to announce a two-day tutorial, co-sponsored by the Oak Ridge Leadership Computing Facility (OLCF) and the Exascale Computing Project (ECP). This tutorial introduces HPC distributed computing using three alternative parallel programming models: [Chapel](https://chapel-lang.org/), [UPC++](https://upcxx.lbl.gov), and [Coarray Fortran](https://fortran-lang.org/). The goal is to demonstrate basic concepts of distributed programming, highlight the benefits of each model and provide experience in running examples with each.
+The Pagoda project is pleased to announce a two-day tutorial, co-sponsored by the Oak Ridge Leadership Computing Facility (OLCF) and the [Exascale Computing Project (ECP)](https://www.exascaleproject.org/event/pgas-2023/). This tutorial introduces HPC distributed computing using three alternative parallel programming models: [Chapel](https://chapel-lang.org/), [UPC++](https://upcxx.lbl.gov), and [Coarray Fortran](https://fortran-lang.org/). The goal is to demonstrate basic concepts of distributed programming, highlight the benefits of each model and provide experience in running examples with each.
 
-**When**: Wed July 26-27, 2023 | noon - 3:15pm Eastern time (*tentative*)    
+**When**: Wed/Thu July 26-27, 2023 | noon - 3:15pm Eastern time    
 **Where**: An interactive virtual tutorial held online    
-**Cost**: Free!! Registration details coming soon!
+**Registration**: [**Click here to register for free!**](https://exascaleproject.zoomgov.com/meeting/register/vJIsc-GtqDorG1ZsNcaxUa8c7BYpSKkIP48)
 
 ## Abstract:
 
@@ -56,5 +56,8 @@ Dr. Damian Rouson is the Group Lead for the Computer Languages and Systems Softw
 Dr. Amir Kamil is a Lecturer in Electrical Engineering and Computer Science at the University of Michigan and Visiting Faculty at Lawrence Berkeley National Laboratory. He earned his Ph.D in Computer Science from UC Berkeley. Prior to joining the University of Michigan faculty, Dr. Kamil was a postdoctoral scholar and lecturer at UC Berkeley and a postdoctoral researcher at Lawrence Berkeley National Laboratory. He remains affiliated with the Computer Languages and Systems Software group at LBNL. His research interests include compiler analysis, optimization, and programming models for high-performance computing, diversity and inclusion in computing, and software tools for computer-science education.
 
 ----
+
+[**Click here to register for free!**](https://exascaleproject.zoomgov.com/meeting/register/vJIsc-GtqDorG1ZsNcaxUa8c7BYpSKkIP48)
+
 
 **More information coming soon!!**
