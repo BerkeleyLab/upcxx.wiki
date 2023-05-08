@@ -102,7 +102,7 @@ A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
 Notable applications/kernels/frameworks using UPC++:
 
 * [HipMer](https://go.lbl.gov/hipmer) and [MetaHipMer 2](https://go.lbl.gov/mhm2): Extreme-Scale De Novo Genome Assemblers, developed by the ECP [ExaBiome Project](https://go.lbl.gov/exabiome/)
-* [SIMCoV](https://github.com/AdaptiveComputationLab/simcov): 3-D agent-based cellular-level model of COVID-19 viral progression in human lungs ([press release](https://cs.lbl.gov/news-media/news/2022/simcov-models-cell-by-cell-spread-of-respiratory-infections/))
+* [SIMCoV](https://github.com/AdaptiveComputationLab/simcov): 3-D agent-based cellular-level model of COVID-19 viral progression in human lungs ([press release](https://doi.org/10.25344/S4PW2W))
 * [NWChemEx](https://www.exascaleproject.org/research-project/nwchemex/): The [exascale successor to the widely used NWChem computational chemistry library](https://www.hpcwire.com/2021/04/29/nwchemex-computational-chemistry-code-for-the-exascale-era/) now includes support for [support for UPC++-based communication](https://go.lbl.gov/tamm-upcxx) in their critical Tensor Algebra for Many-body Methods (TAMM) module.
 * [symPACK](https://go.lbl.gov/symPACK): A sparse symmetric matrix direct linear solver
 * [mel-upx](https://github.com/Exa-Graph/mel-upx): Implements half-approximate graph matching ([BoF slides](https://drive.google.com/file/d/19Qza3HKdh-svkrJBZOKUuiPh9lmfVEqT)), developed by the ECP [ExaGraph Co-Design Center](https://sites.google.com/lbl.gov/exagraph/). 
