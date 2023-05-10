@@ -169,6 +169,11 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 # UPC++ v1.0 Application Partners: Publications and Presentations #
 
+* H.N. Phan, S.VU. Ha, P.H. Ha,    
+"[**Towards Communication-Efficient Distributed Background Subtraction**](https://doi.org/10.1007/978-981-19-8234-7_38)"    
+In: Recent Challenges in Intelligent Information and Database Systems ([ACIIDS 2022](https://aciids.pwr.edu.pl/2022/forauthors-papers.php)). Communications in Computer and Information Science, vol 1716. Springer, Singapore.     
+https://doi.org/10.1007/978-981-19-8234-7_38
+
 * Yakup Budanaz, Mario Wille, Michael Bader.    
 "[**Asynchronous Workload Balancing through Persistent Work-Stealing and Offloading for a Distributed Actor Model Library**](https://mediatum.ub.tum.de/doc/1695889/1695889.pdf)"    
 In *[2022 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'22)](https://go.lbl.gov/paw-atm22)*.    
