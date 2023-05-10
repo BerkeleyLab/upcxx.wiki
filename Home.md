@@ -111,6 +111,7 @@ Notable applications/kernels/frameworks using UPC++:
 * [UPC++ DepSpawn](https://github.com/UDC-GAC/upcxx_depspawn): A data-driven tasking library for distributed-memory systems following a PGAS approach
 * [ConvergentMatrix](https://github.com/swfrench/convergent-matrix): A dense matrix abstraction for distributed-memory HPC platforms, used to implement the SEMUCB-WM1 tomographic model.
 * [D-MoSeg](https://github.com/hungnphan/D-MoSeg): Communication-efficient Distributed Motion Segmentation ([paper](https://doi.org/10.1007/978-981-19-8234-7_38))
+* [NOMAD-UPC](https://github.com/hungnphan/UPC-NOMAD): Nonlocking, stOchastic Multi-machine algorithm for Asynchronous and Decentralized matrix completion
 
 Other related software:
 
