@@ -10,7 +10,7 @@
 
 * Notably adds experimental support for a new `ze_device` memory kind for Intel GPUs using oneAPI Level Zero
 
-**Oct 2022**: [20th Anniversary of GASNet!](https://doi.org/10.25344/S4BP4G)
+**Oct 2022**: [20th Anniversary of GASNet!](https://go.lbl.gov/gasnet20)
 
 * The GASNet communication layer that underpins UPC++ is proudly celebrating 20 years of providing high-quality/high-performance middleware for alternative HPC programming models. 
 For more information, see [this coverage in HPCWire](https://doi.org/10.25344/S4BP4G).
