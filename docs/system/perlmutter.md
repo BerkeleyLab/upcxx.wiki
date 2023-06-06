@@ -98,12 +98,14 @@ all four NICs on a Perlmutter GPU node, all of the following are necessary:
 
 The `upcxx-srun` launch wrapper helps to automate those three items.
 
-The purpose of the `upcxx-srun` wrapper installed on Perlmutter is to
-_dynamically_ set the `GASNET_OFI_DEVICE*` family of environment variables as
-appropriate for the current Perlmutter node type (e.g. GPU vs CPU), since the
-correct settings are different for the two node types.  This includes requesting
-a suitable core binding if none has been requested by the environment or
-command line.  Subject to the following differences, the use of `upcxx-srun`
+The first purpose of the `upcxx-srun` wrapper installed on Perlmutter is to
+set the `GASNET_OFI_DEVICE*` family of environment variables as
+appropriate for the current Perlmutter partition (i.e. GPU nodes vs CPU nodes), 
+satisfying requirement 3 above.
+The second purpose of the script is to ensure the job launch command requests
+a suitable core binding, unless one has already been requested by the environment or
+command line, thus satisfying requirement 2 above.  
+Subject to the following differences, the use of `upcxx-srun`
 should be otherwise identical to `srun`:
 
 1.  One must use `--ntasks` or its short form `-n`.  Cases in which `srun` would
