@@ -515,6 +515,7 @@ error while loading shared libraries: libfabric.so.1: cannot open shared object 
 This particular failure can often be solved by configuring with `--enable-rpath`, which requests GASNet to add the link-time shared library locations to the executable RPATH. Alternatively most of the same solutions suggested for the C++ shared library in [this document](docs/local-gcc) can also be applied to other missing shared libraries.
 
 ---
+
 # Teams and Collectives
 
 ### I ran the following program on my cluster and the output arrived in an unexpected order. Does this mean barrier is broken?
@@ -585,6 +586,7 @@ For more info on teams, see [this guide section](https://upcxx.lbl.gov/docs/html
 
 
 ---
+
 # Interoperability
 
 ### Can I mix UPC++ with C++ threads and/or POSIX threads?
