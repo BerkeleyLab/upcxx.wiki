@@ -329,12 +329,11 @@ currently supports:
 
 * CUDA-compatible devices, including all recent NVIDIA-branded GPUs
 * ROCm/HIP-compatible devices, including all recent AMD-branded GPUs
+* oneAPI Level Zero compatible devices, including all recent Intel-branded GPUs
 
-On systems with Mellanox-branded InfiniBand network hardware, this additionally
-includes native RMA support implemented using offload technologies
-such as GPUDirect RDMA and ROCmRDMA. 
-Forthcoming releases will add memory kinds supporting GPUs manufactured by Intel,
-and native RMA support for GPU memory on additional networks.
+On systems with Mellanox-branded InfiniBand or HPE Slingshot network hardware, this additionally
+includes native RMA acceleration for GPU memory implemented using technologies such as GPUDirect RDMA and ROCmRDMA. 
+Forthcoming releases will add native RMA acceleration for GPU memory on additional platforms.
 
 ---
 
@@ -381,7 +380,7 @@ segment. In both cases the entire device segment must be resident in GPU
 memory. When native Memory Kinds are active (enabled by default for supported
 networks) the pages comprising the `cuda_device` memory segment are
 pinned/locked in physical memory and registered with the network adapter as a
-prerequisite to enabling offloaded RDMA access (e.g. GPUDirect RDMA) on behalf
+prerequisite to enabling accelerated RDMA access (e.g. GPUDirect RDMA) on behalf
 of remote processes. This currently precludes Managed Memory on device
 segments, as it prevents migration of pages in the memory kinds segment
 (prohibiting direct/implicit access from the host processor). The host
