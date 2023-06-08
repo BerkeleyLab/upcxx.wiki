@@ -26,7 +26,6 @@ centers, and assumes general familiarity with the use of the systems.
 
 ## Systems:
 
-+ [NERSC Cori](system/cori.md)
 + [NERSC Perlmutter](system/perlmutter.md)
 + [OLCF Summit](system/summit.md)
 + [OLCF Frontier](system/frontier.md)
