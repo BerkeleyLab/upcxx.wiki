@@ -137,7 +137,12 @@ On a system like Frontier, there are multiple complications related to launch of
 executables compiled for `-network=smp` such that no use of `srun` (or simple
 wrappers around it) can provide a satisfactory solution in general.  Therefore,
 we recommend that for single-node (shared memory) application runs on Frontier,
-one should compile for the default network (ofi).  It is also acceptable to use
+one should compile for the default network (ofi).  Note that due to an oddity in
+the SLURM configuration, single-node runs on Frontier (and Crusher)  need to
+include the non-default option `srun --network=single_node_vni` when launching
+single-node jobs.
+
+It is alternatively acceptable to use
 `-network=mpi`, such as may be required for some hybrid applications (UPC++ and
 MPI in the same executable).  However, note that in multi-node runs
 `-network=mpi` imposes a significant performance penalty.
