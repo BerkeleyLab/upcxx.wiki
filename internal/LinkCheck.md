@@ -141,6 +141,6 @@ These are **only** DOIs we manage which are **not** known to be linked from web 
 * <https://doi.org/10.25344/S48C7W> AM2 Spec
 * <https://doi.org/10.25344/S4N30W> NERSC-10 Workload Analysis
 * <https://doi.org/10.25344/S4VP44> PAW-ATM22 Artifact Archive
-* <>
+* <https://doi.org/10.25344/S4PW2W> SIMCoV UPC++ story in CS comms
 * <>
 * <>
