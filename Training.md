@@ -39,7 +39,8 @@
     - [**UPC++: A High-Performance Communication Framework for Asynchronous Computation**](pubs/ipdps19-upcxx.pdf)
         * [**Talk slides**](pubs/ipdps19-upcxx-slides.pdf)
 
-For citation info and other publications, please see [**Publications**](Publications)
+For citation info and other publications, please see [**Publications**](Publications)    
+For user support, please see [**Contact Info**](Home#markdown-header-contact-info)
 
 ## Video Tutorials from the [UPC++ YouTube Channel](https://upcxx.lbl.gov/youtube) (please subscribe!)
 
