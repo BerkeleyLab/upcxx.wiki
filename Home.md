@@ -15,11 +15,7 @@
 * The GASNet communication layer that underpins UPC++ is proudly celebrating 20 years of providing high-quality/high-performance middleware for alternative HPC programming models. 
 For more information, see [this coverage in HPCWire](https://doi.org/10.25344/S4BP4G).
 
-**Jun 4, 2022**: [NWChemEx](https://www.hpcwire.com/2021/04/29/nwchemex-computational-chemistry-code-for-the-exascale-era/) Integration
-
-* The exascale successor to the widely used NWChem computational chemistry library now includes [support for UPC++-based communication](https://go.lbl.gov/tamm-upcxx) in their critical Tensor Algebra for Many-body Methods (TAMM) module!
-
-A [UPC++ Training site](https://upcxx.lbl.gov/training) is now available, including video tutorials!
+A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
 ------------
 
@@ -127,6 +123,6 @@ UPC++ is developed and maintained by the [Pagoda Project](https://go.lbl.gov/pag
 
 ### Contact Info
 * [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
-* [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) - Real-time support discussions (email staff if you need a workspace invite)
+* [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) - Real-time support discussions ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)
 * [UPC++ Support Forum](https://groups.google.com/g/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Email-based forum where you may ask questions or browse prior discussions
 * [Staff email](mailto:pagoda@lbl.gov) - for private communication or non-technical questions
