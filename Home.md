@@ -126,6 +126,7 @@ Other related software:
 UPC++ is developed and maintained by the [Pagoda Project](https://go.lbl.gov/pagoda) in the [CLaSS Group](https://go.lbl.gov/class) at Lawrence Berkeley National Laboratory (LBNL), and is funded primarily by the [Exascale Computing Project](https://www.exascaleproject.org/research-project/pagoda-upc-gasnet/) (17-SC-20-SC), a collaborative effort of the U.S. Department of Energy Office of Science and the National Nuclear Security Administration.
 
 ### Contact Info
-* [UPC++ Support Forum](https://groups.google.com/g/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Best place to ask questions or browse prior discussions
 * [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
+* [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) - Real-time support discussions (email staff if you need a workspace invite)
+* [UPC++ Support Forum](https://groups.google.com/g/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Email-based forum where you may ask questions or browse prior discussions
 * [Staff email](mailto:pagoda@lbl.gov) - for private communication or non-technical questions
