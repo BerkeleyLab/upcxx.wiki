@@ -15,12 +15,7 @@ The UPC++ project currently has two separate issue trackers:
     * Suggestions or proposals regarding the formal [UPC++ Library Specification](https://bitbucket.org/berkeleylab/upcxx/wiki/docs/spec.pdf) document.
     * Feedback regarding specification working group drafts.
   
-**NOTE:** *Due to an ongoing server problem, new users may require a one-time setup
-before they are permitted to create or update issues.    
-For unlimited authenticated access, please [email a request](mailto:gasnet-staff@lbl.gov).*
-
 ----
 
 If you are looking for automated testing results, 
 the [nightly test system is here](https://upcxx-bugs.lbl.gov/tests)
-
