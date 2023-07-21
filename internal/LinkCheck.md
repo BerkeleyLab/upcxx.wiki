@@ -104,8 +104,9 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://upcxx.lbl.gov/third-party/hipmer/upcxx-latest.tar.gz>
 * <https://upcxx.lbl.gov/third-party/hipmer/berkeley_upc-latest.tar.gz>
 * <https://upcxx.lbl.gov/third-party/GASNet-2019.3.tar.gz>
-* <>
-* <>
+* <https://upcxx.lbl.gov/sites>
+* <https://upcxx.lbl.gov/site/perlmutter>
+* <https://upcxx.lbl.gov/site/frontier>
 * <>
 * <>
 
