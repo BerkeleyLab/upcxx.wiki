@@ -150,6 +150,9 @@ However, we strongly recommend use of `bash` for this training event.
     * UPC++ \[PDF to appear\]
     * Fortran \[PDF to appear\]
     * All of the above in one deck \[PDF to appear\]
+* Video recordings
+    * Day 1 \[to appear\]
+    * Day 2 \[to appear\]
 * Tutorial code examples:
     + [cuf23.tar.gz](https://go.lbl.gov/cuf23.tar.gz) (gzip-compressed tar archive)
     + [cuf23.zip](https://go.lbl.gov/cuf23.zip) (Zip archive)
