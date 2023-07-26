@@ -133,7 +133,7 @@ However, we strongly recommend use of `bash` for this training event.
 ## Resources
 
 * Slides
-    * Introduction Session \[PDF to appear\]
+    * [Introduction Session PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-intro.pdf)
     * Chapel \[PDF to appear\]
     * UPC++ \[PDF to appear\]
     * Fortran \[PDF to appear\]
