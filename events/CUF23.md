@@ -134,7 +134,7 @@ However, we strongly recommend use of `bash` for this training event.
 
 * Slides
     * [Introduction Session PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-intro.pdf)
-    * Chapel \[PDF to appear\]
+    * [Chapel PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-chapel.pdf)
     * UPC++ \[PDF to appear\]
     * Fortran \[PDF to appear\]
 * Tutorial code examples:
