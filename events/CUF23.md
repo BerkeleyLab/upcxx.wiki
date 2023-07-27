@@ -147,8 +147,8 @@ However, we strongly recommend use of `bash` for this training event.
 * Slides
     * [Introduction Session PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-intro.pdf)
     * [Chapel PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-chapel.pdf)
-    * UPC++ \[PDF to appear\]
-    * Fortran \[PDF to appear\]
+    * [UPC++ PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-upcxx.pdf)
+    * [Fortran PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-fortran.pdf)
     * All of the above in one deck \[PDF to appear\]
 * Tutorial code examples:
     + [cuf23.tar.gz](https://go.lbl.gov/cuf23.tar.gz) (gzip-compressed tar archive)
