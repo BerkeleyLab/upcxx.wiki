@@ -89,6 +89,9 @@ Visit the sign-up page [https://e4s.io/tutorial](https://e4s.io/tutorial)
 and follow the instructions there to allocate an instance and login using
 `ssh` or your browser.
 
+You must visit the link above (not simply reload in your browser) on day 2,
+because there is a *new* sign-up sheet for a new set of instances.
+
 ##### Perlmutter training accounts
 
 You should `ssh` to perlmutter.nersc.gov using the credentials provided to you
