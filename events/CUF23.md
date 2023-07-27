@@ -145,11 +145,15 @@ However, we strongly recommend use of `bash` for this training event.
 ## Resources
 
 * Slides
-    * [Introduction Session PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-intro.pdf)
-    * [Chapel PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-chapel.pdf)
-    * [UPC++ PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-upcxx.pdf)
-    * [Fortran PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-fortran.pdf)
-    * All of the above in one deck \[PDF to appear\]
+    * [Introduction Session PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-intro.pdf)  
+      Includes the 30-minute overview and all three 20-minute per-model intros
+    * [Chapel PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-chapel.pdf)  
+      Includes *both* the 20-minute per-model intro and the 90-minute presentation
+    * [UPC++ PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-upcxx.pdf)  
+      Includes *both* the 20-minute per-model intro and the 90-minute presentation
+    * [Fortran PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-fortran.pdf)  
+      Includes *both* the 20-minute per-model intro and the 90-minute presentation
+    * All slides in one deck \[PDF to appear\]
 * Tutorial code examples:
     + [cuf23.tar.gz](https://go.lbl.gov/cuf23.tar.gz) (gzip-compressed tar archive)
     + [cuf23.zip](https://go.lbl.gov/cuf23.zip) (Zip archive)
