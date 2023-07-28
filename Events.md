@@ -2,10 +2,6 @@
 
 ## Upcoming Events:
 
-**July 26-27, 2023**: [Interactive online PGAS tutorial](https://go.lbl.gov/cuf23)
-
-* Register now to join us for this free online introduction to Chapel, UPC++ and Coarray Fortran!
-
 **Now!**: [UPC++ Training materials](Training)
 
 * Includes streaming video tutorials, written documentation and much more, available right now!
@@ -13,6 +9,10 @@
 ---
 
 ## Past Events:
+
+**July 26-27, 2023**: [Interactive online PGAS tutorial](https://go.lbl.gov/cuf23)
+
+* Slides and exercises are now available from this virtual event!
 
 **Feb 16, 2023**: [UPC++ Users BoF 2023](https://go.lbl.gov/upcxx-bof23)
 

@@ -2,9 +2,7 @@
 
 ### NEWS:
 
-**July 26-27, 2023**: [Interactive online PGAS tutorial](https://go.lbl.gov/cuf23)
-
-* Register now to join us for this free online introduction to Chapel, UPC++ and Coarray Fortran!
+A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
 **March 31, 2023**: A new UPC++ 2023.3.0 release is now available for download!
 
@@ -14,8 +12,6 @@
 
 * The GASNet communication layer that underpins UPC++ is proudly celebrating 20 years of providing high-quality/high-performance middleware for alternative HPC programming models. 
 For more information, see [this coverage in HPCWire](https://doi.org/10.25344/S4BP4G).
-
-A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
 ------------
 
