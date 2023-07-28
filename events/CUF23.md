@@ -37,7 +37,7 @@ A majority of HPC system users utilize scripting languages such as Python to pro
 
 Due to the number of participant registered for this training, use of Zoom chat
 for user support is impractical.  We strongly urge all participants to join a
-[Slack workspace](https://go.lbl.gov/cuf23-slack) where we have multiple
+[Slack workspace](https://upcxx.slack.com/) where we have multiple
 channels available:
 
 + `#cuf23` to ask the current speaker a question
@@ -161,7 +161,7 @@ However, we strongly recommend use of `bash` for this training event.
     + [cuf23.tar.gz](https://go.lbl.gov/cuf23.tar.gz) (gzip-compressed tar archive)
     + [cuf23.zip](https://go.lbl.gov/cuf23.zip) (Zip archive)
     + Browsable [git repository](https://go.lbl.gov/cuf23-repo)
-* [Slack workspace](https://go.lbl.gov/cuf23-slack) for discussion and support
+* [Slack workspace](https://upcxx.slack.com/) for discussion and support
 * [Post-event survey](https://go.lbl.gov/cuf23-survey)
 
 ### Chapel Resources
