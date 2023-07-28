@@ -179,8 +179,8 @@ However, we strongly recommend use of `bash` for this training event.
 
 ### Fortran resources
 
-* [_Parallel Programming with Co-arrays_](https://isbnsearch.org/isbn/0367571099) by Robert Numrich.
-* [_Modern Fortran Explained: Incorporating Fortran 2018 (Numerical Mathematics and Scientific Computation)_](https://isbnsearch.org/isbn/0198811888)
+* [_Parallel Programming with Co-arrays_](https://doi.org/10.1201/9780429437182) by Robert Numrich.
+* [_Modern Fortran Explained: Incorporating Fortran 2018 (Numerical Mathematics and Scientific Computation)_](https://doi.org/10.1093/oso/9780198811893.001.0001)
   by Metcalf, Reid and Cohen.
 * [fortran-lang.org](https://fortran-lang.org)
 * [Fortran Discourse](https://fortran-lang.discourse.group)
