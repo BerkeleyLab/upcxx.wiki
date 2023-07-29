@@ -85,7 +85,7 @@ Instructions for each platform follow.
 
 ##### AWS
 
-Visit the sign-up page [https://e4s.io/tutorial](https://e4s.io/tutorial)
+Visit the sign-up page \[no longer available\]
 and follow the instructions there to allocate an instance and login using
 `ssh` or your browser.
 
