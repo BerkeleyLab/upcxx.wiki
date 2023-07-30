@@ -156,7 +156,8 @@ However, we strongly recommend use of `bash` for this training event.
       Includes *both* the 20-minute per-model intro and the 90-minute presentation
     * [Fortran PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-fortran.pdf)  
       Includes *both* the 20-minute per-model intro and the 90-minute presentation
-    * All slides in one deck \[PDF to appear\]
+    * [All slides in one deck PDF](https://bitbucket.org/berkeleylab/cuf23/downloads/cuf23-all.pdf)
+      Includes all presentations in agenda order
 * Tutorial code examples:
     + [cuf23.tar.gz](https://go.lbl.gov/cuf23.tar.gz) (gzip-compressed tar archive)
     + [cuf23.zip](https://go.lbl.gov/cuf23.zip) (Zip archive)
