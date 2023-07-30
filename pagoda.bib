@@ -2,6 +2,10 @@
 # UPC++: Selected papers and specifications
 # For a complete list, see: https://upcxx.lbl.gov
 
+
+# *************************************************************************
+# ****         THIS IS THE PREFERRED GENERAL CITATION FOR UPC++        ****
+# *************************************************************************
 @inproceedings{upcxx-ipdps19,
   author =       {John Bachan and Scott B. Baden and Steven Hofmeyr and Mathias Jacquelin and Amir Kamil and Dan Bonachea and Paul H. Hargrove and Hadia Ahmed},
   title =        "{UPC++: A High-Performance Communication Framework for Asynchronous Computation}",
@@ -15,11 +19,12 @@
   doi =          {10.25344/S4V88H},
   url =          {https://escholarship.org/uc/item/1gd059hj},
 } 
+# *************************************************************************
 
 @inproceedings{upcxx-paw17,
   author =       {John Bachan and Dan Bonachea and Paul H. Hargrove and Steve Hofmeyr and Mathias Jacquelin and Amir Kamil and Brian van Straalen and Scott B. Baden},
   title =        {The {UPC++} {PGAS} Library for Exascale Computing},
-  booktitle =    {Proceedings of the Second Annual PGAS Applications Workshop},
+  booktitle =    {Proceedings of the Second Annual PGAS Applications Workshop (PAW)},
   series =       {PAW17},
   year =         {2017},
   isbn =         {978-1-4503-5123-2},
@@ -62,10 +67,26 @@
   url =          {https://escholarship.org/uc/item/5c7729r0},
 }
 
+@inproceedings{upcxx-paw21-kokkos,
+  author =       {Daniel Waters and Colin A. MacLean and Dan Bonachea and Paul H. Hargrove},
+  title =        {Demonstrating {UPC++/Kokkos} Interoperability in a Heat Conduction Simulation},
+  booktitle =    {Proceedings of the IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)},
+  series =       {PAW-ATM},
+  year =         {2021},
+  location =     {St. Louis, MO, USA},
+  numpages =     {5},
+  keywords =     {PGAS, RMA, CUDA, Exascale Computing, Performance Portability, Productivity},
+  doi =          {10.25344/S4630V},
+  url =          {https://doi.org/10.25344/S4630V},
+} 
+
 # -----------------------------------------------------------------------------------
 # GASNet-EX: Selected papers and specifications
 # For a complete list, see: https://gasnet.lbl.gov
 
+# *************************************************************************
+# ****   THIS IS THE PREFERRED GENERAL CITATION FOR GASNet/GASNet-EX   ****
+# *************************************************************************
 @inproceedings{gasnet-lcpc18,
   author =       "Dan Bonachea and Paul H. Hargrove",
   title =        "{GASNet-EX: A High-Performance, Portable Communication Library for Exascale}",
@@ -80,11 +101,12 @@
   note =         {Lawrence Berkeley National Laboratory Technical Report (LBNL-2001174)},
   doi =          {10.25344/S4QP4W},
 }
+# *************************************************************************
 
 @inproceedings{gasnet-pawatm22,
   author =       "Paul H. Hargrove and Dan Bonachea",
   title =        "{GASNet-EX} {RMA} Communication Performance on Recent Supercomputing Systems",
-  booktitle =    {2022 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)},
+  booktitle =    {Proceedings of the IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM)},
   volume =       {},
   number =       {},
   month =        "November",
@@ -92,10 +114,22 @@
   doi =          {10.25344/S40C7D},
 }
 
+@inproceedings{gasnet-sc21-kinds,
+  author =       "Paul H. Hargrove and Dan Bonachea and Colin Maclean and Daniel Waters",
+  title =        "{GASNet-EX} Memory Kinds: Support for Device Memory in {PGAS} Programming Models",
+  booktitle =    {International Conference for High Performance Computing, Networking, Storage, and Analysis},
+  series =       {SC},
+  volume =       {},
+  number =       {},
+  month =        "November",
+  year =         2021,
+  doi =          {10.25344/S4P306},
+}
+
 @inproceedings{gasnet-aries,
   author =       "Paul H. Hargrove and Dan Bonachea",
   title =        "{GASNet-EX} Performance Improvements Due to Specialization for the {C}ray {A}ries Network",
-  booktitle =    {2018 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)},
+  booktitle =    {Proceedings of the IEEE/ACM Parallel Applications Workshop, Alternatives To MPI (PAW-ATM)},
   volume =       {},
   number =       {},
   pages =        {23-33}, 
