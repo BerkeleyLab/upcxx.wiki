@@ -6,6 +6,10 @@
 
 * Includes streaming video tutorials, written documentation and much more, available right now!
 
+**Sun Nov 12, 2023**: [SC23 Tutorial: Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran](https://go.lbl.gov/sc23)
+
+* An in-person tutorial to be held at SC23 in Denver, CO
+
 ---
 
 ## Past Events:
