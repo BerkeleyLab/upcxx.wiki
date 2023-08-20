@@ -108,6 +108,7 @@ Notable applications/kernels/frameworks using UPC++:
 * [ConvergentMatrix](https://github.com/swfrench/convergent-matrix): A dense matrix abstraction for distributed-memory HPC platforms, used to implement the SEMUCB-WM1 tomographic model.
 * [D-MoSeg](https://github.com/hungnphan/D-MoSeg): Communication-efficient Distributed Motion Segmentation ([paper](https://doi.org/10.1007/978-981-19-8234-7_38))
 * [NOMAD-UPC](https://github.com/hungnphan/UPC-NOMAD): Nonlocking, stOchastic Multi-machine algorithm for Asynchronous and Decentralized matrix completion
+* [GraphFlow](https://github.com/lnikon/graphflow): Library that provides distributed graph algorithms and data structures ([paper](https://doi.org/10.22364/bjmc.2023.11.2.02))
 
 Other related software:
 
