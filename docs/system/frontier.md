@@ -33,7 +33,7 @@ files, such as `$HOME/.login` or `$HOME/.bash_profile`.  However, to ensure
 compatibility with other OLCF systems sharing the same `$HOME`, care should be
 taken to do so only if `$LMOD_SYSTEM_NAME` equals `frontier`.
 
-If not adding the command to one's shell startup files, the `module use ...`
+If not adding the command to one's shell startup files, the `module load ...`
 command will be required once per login shell in which you need a `upcxx`
 environment module.
 
