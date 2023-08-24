@@ -2,9 +2,11 @@
 
 ### NEWS:
 
-**July 26-27, 2023**: [Interactive online PGAS tutorial](https://go.lbl.gov/cuf23)
+A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
-* Register now to join us for this free online introduction to Chapel, UPC++ and Coarray Fortran!
+**Sun Nov 12, 2023**: [SC23 Tutorial: Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran](https://go.lbl.gov/sc23)
+
+* An in-person tutorial to be held at SC23 in Denver, CO
 
 ## Training Documents
 
