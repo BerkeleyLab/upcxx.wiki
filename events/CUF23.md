@@ -188,5 +188,4 @@ However, we strongly recommend use of `bash` for this training event.
 
 ----
 
-This tutorial is co-sponsored by the [Oak Ridge Leadership Computing Facility (OLCF)](https://www.olcf.ornl.gov/calendar/introduction-to-high-performance-parallel-distributed-computing-using-chapel-upc-and-coarray-fortran/), the [National Energy Research Scientific Computing Center (NERSC)](https://www.nersc.gov/users/training/events/hpc-pgas-chapel-upc-coarray-fortran-jul2023/) and the [Exascale Computing Project (ECP)](https://www.exascaleproject.org/event/pgas-2023/).
-
+This tutorial is co-sponsored by the [Oak Ridge Leadership Computing Facility (OLCF)](https://www.olcf.ornl.gov/calendar/introduction-to-high-performance-parallel-distributed-computing-using-chapel-upc-and-coarray-fortran/), the [National Energy Research Scientific Computing Center (NERSC)](https://www.nersc.gov/users/training/past-training-events/2023/hpc-pgas-chapel-upc-coarray-fortran-jul2023/) and the [Exascale Computing Project (ECP)](https://www.exascaleproject.org/event/pgas-2023/).
