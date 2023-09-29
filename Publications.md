@@ -169,6 +169,11 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 # UPC++ v1.0 Application Partners: Publications and Presentations #
 
+* Julian Bellavita, Mathias Jacquelin, Esmond G. Ng, Dan Bonachea, Johnny Corbino, Paul H. Hargrove. 
+"**symPACK: A GPU-Capable Fan-Out Sparse Cholesky Solver**",     
+In *[2023 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'23)](https://go.lbl.gov/paw-atm23) (to appear)*.   
+https://doi.org/10.25344/S49P45
+
 * H.N. Phan, S.VU. Ha, P.H. Ha,    
 "[**Towards Communication-Efficient Distributed Background Subtraction**](https://doi.org/10.1007/978-981-19-8234-7_38)"    
 In: Recent Challenges in Intelligent Information and Database Systems ([ACIIDS 2022](https://aciids.pwr.edu.pl/2022/forauthors-papers.php)). Communications in Computer and Information Science, vol 1716. Springer, Singapore.     
