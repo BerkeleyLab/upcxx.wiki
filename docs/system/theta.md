@@ -25,7 +25,7 @@ to the currently loaded `PrgEnv-{intel,gnu,cray}` and compiler (`intel`,
 
 In order to access the UPC++ installation on Theta, one must run  
 ```bash
-$ module use /projects/CSC250STPM17/modulefiles
+$ module use /lus/eagle/projects/CSC250STPM17/theta/modulefiles
 ```
 to add a non-default directory to the `MODULEPATH` before the UPC++ environment
 modules will be accessible.  We recommend inclusion of this command in one's
@@ -43,7 +43,7 @@ is not needed in a batch job (though `module load upcxx` still is).
 A complete `.modulerc` suitable for Theta:
 ```
 #%Module
-module use /projects/CSC250STPM17/modulefiles
+module use /lus/eagle/projects/CSC250STPM17/theta/modulefiles
 ```
 
 By default the `upcxx` module will select the latest recommended version of the
@@ -94,7 +94,7 @@ This is shown in the example below.
 
 ### Interactive example
 ```bash
-theta$ module use /projects/CSC250STPM17/modulefiles
+theta$ module use /lus/eagle/projects/CSC250STPM17/theta/modulefiles
 theta$ module load upcxx
 
 theta$ upcxx --version
@@ -116,7 +116,7 @@ Memory mode set to cache quad for queue debug-cache-quad
 Wait for job 418194 to start...
 Opening interactive session to 3833,3836
 thetamom3$ # Note that modules have reset to defaults
-thetamom3$ module use /projects/CSC250STPM17/modulefiles
+thetamom3$ module use /lus/eagle/projects/CSC250STPM17/theta/modulefiles
 thetamom3$ module load upcxx
 thetamom3$ upcxx-run -n 4 -N 2 ./a.out
 Hello from 0 of 4
