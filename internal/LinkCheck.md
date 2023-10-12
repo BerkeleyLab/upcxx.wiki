@@ -10,6 +10,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 
 * <https://go.lbl.gov/amcr>
 * <https://go.lbl.gov/amcrd>
+* <https://go.lbl.gov/amcrd-pubs>
 * <https://go.lbl.gov/berkeley-llvm>
 * <https://go.lbl.gov/blcr>
 * <https://go.lbl.gov/bonachea>
