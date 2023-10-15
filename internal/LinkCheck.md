@@ -32,6 +32,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/dan-bonachea>
 * <https://go.lbl.gov/dan.bonachea>
 * <https://go.lbl.gov/dobonachea>
+* <https://go.lbl.gov/devastator>
 * <https://go.lbl.gov/dzakr2>
 * <https://go.lbl.gov/erich-strohmaier>
 * <https://go.lbl.gov/exabiome>
@@ -48,6 +49,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/gasnet-bugs>
 * <https://go.lbl.gov/gasnet-zoom>
 * <https://go.lbl.gov/hipmer>
+* <https://go.lbl.gov/johnny-corbino>
 * <https://go.lbl.gov/katherine-yelick>
 * <https://go.lbl.gov/matcha>
 * <https://go.lbl.gov/pagoda>
@@ -163,4 +165,9 @@ These are **only** DOIs we manage which are **not** known to be linked from web 
 * <https://doi.org/10.25344/S4VP44> PAW-ATM22 Artifact Archive
 * <https://doi.org/10.25344/S4PW2W> SIMCoV UPC++ story in CS comms
 * <https://doi.org/10.25344/S4PAWATM23_SYMPACK.TAR.GZ> PAW-ATM23 Artifact Archive
+* <https://doi.org/10.25344/S46016> Mobiliti
+* <https://doi.org/10.25344/S4XG6F> UPC++ BoF23 Corbino
+* <https://doi.org/10.25344/S4259Q> UPC++ BoF23 Ghosh
+* <>
+* <>
 * <>
