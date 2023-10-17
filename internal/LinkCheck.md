@@ -168,6 +168,6 @@ These are **only** DOIs we manage which are **not** known to be linked from web 
 * <https://doi.org/10.25344/S46016> Mobiliti
 * <https://doi.org/10.25344/S4XG6F> UPC++ BoF23 Corbino
 * <https://doi.org/10.25344/S4259Q> UPC++ BoF23 Ghosh
-* <>
+* <https://doi.org/10.25344/S4SP4H> Pagoda Aug 2023 ECP News
 * <>
 * <>
