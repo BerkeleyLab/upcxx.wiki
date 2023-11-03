@@ -49,6 +49,13 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ Posters and Presentations
 
+* "[**Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**](https://sc23.supercomputing.org/presentation/?id=tut156&sess=sess235)",     
+Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC23), November 12, 2023.    
+[More information](events/SC23)
+
+* "[**Virtual Tutorial: Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**](https://go.lbl.gov/cuf23)",     
+ECP/OLCF/NERSC Tutorial, July 26-27, 2023.
+
 * "[**UPC++ Users Virtual Birds-of-a-Feather**](events/2023.2.BoF.md)", Feb 16, 2023.    
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM23-Poster-Pagoda.pdf)",     
