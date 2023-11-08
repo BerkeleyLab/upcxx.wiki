@@ -49,7 +49,7 @@ https://doi.org/10.1145/3144779.3169108
 
 ## UPC++ Posters and Presentations
 
-* "[**Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**](https://sc23.supercomputing.org/presentation/?id=tut156&sess=sess235)",     
+* "[**Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**](https://sc23.conference-program.com/presentation/?id=tut156&sess=sess235)",     
 Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC23), November 12, 2023.    
 [More information](events/SC23)
 
