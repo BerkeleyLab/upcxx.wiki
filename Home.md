@@ -4,18 +4,13 @@
 
 A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
-**Sun Nov 12, 2023**: [SC23 Tutorial: Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran](https://go.lbl.gov/sc23)
+**Nov 12, 2023**: [SC23 Tutorial: Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran](https://go.lbl.gov/sc23)
 
-* An in-person tutorial to be held at SC23 in Denver, CO
+* An in-person tutorial held at SC23, on-demand video now available! (registration required)
 
 **March 31, 2023**: A new UPC++ 2023.3.0 release is now available for download!
 
 * Notably adds experimental support for a new `ze_device` memory kind for Intel GPUs using oneAPI Level Zero
-
-**Oct 2022**: [20th Anniversary of GASNet!](https://go.lbl.gov/gasnet20)
-
-* The GASNet communication layer that underpins UPC++ is proudly celebrating 20 years of providing high-quality/high-performance middleware for alternative HPC programming models. 
-For more information, see [this coverage in HPCWire](https://doi.org/10.25344/S4BP4G).
 
 ------------
 
