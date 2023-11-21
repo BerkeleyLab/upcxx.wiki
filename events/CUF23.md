@@ -1,7 +1,8 @@
 # Virtual Tutorial: **Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**
 
 **When**: Wed/Thu July 26-27, 2023 | noon - 3:15pm Eastern time    
-**Where**: An interactive virtual tutorial [held online](https://exascaleproject.zoomgov.com/meeting/register/vJIsc-GtqDorG1ZsNcaxUa8c7BYpSKkIP48)
+**Where**: An interactive virtual tutorial held online
+   **On-demand video now available below!**
 
 ## Speakers
 
@@ -19,32 +20,10 @@
 
 A majority of HPC system users utilize scripting languages such as Python to prototype their computations, coordinate their large executions, and analyze the data resulting from their computations.  Python is great for these many uses, but it frequently falls short when significantly scaling up the amount of data and computation, as required to fully leverage HPC system resources.  In this tutorial, we show how example computations such as heat diffusion, k-mer counting, file processing, and distributed maps can be written to efficiently leverage distributed computing resources in the Chapel, UPC++, and Fortran parallel programming models. This tutorial should be accessible to users with little-to-no parallel programming experience, and everyone is welcome.  A partial differential equation example will be demonstrated in all three programming models along with performance and scaling results on big machines.  That example and others will be provided in a cloud instance and Docker container.  Attendees will be shown how to compile and run these programming examples, and provided opportunities to experiment with different parameters and code alternatives while being able to ask questions and share their own observations.  Come join us to learn about some productive and performant parallel programming models!
 
-## Agenda (**all times US Eastern**)
+## Tutorial Videos 
 
-* Wed July 26, noon - 3:15pm
-    + noon - 1:30: Tutorial Overview  
-      including a 20-minute intro to each programming model
-    + 1:30 - 1:45: Coffee Break
-    + 1:45 - 3:15: Parallel programming in Chapel
-* Thu July 27, noon - 3:15pm
-    + noon - 1:30: Parallel programming with UPC++
-    + 1:30 - 1:45: Coffee Break
-    + 1:45 - 3:15: Parallel programming with Fortran Coarrays
+[![CUF23 Tutorial Videos](../img/tutorial-cuf23.png)](https://www.youtube.com/watch?v=yjpJwTOIppw&list=PLnnjACv-CMkEfWj9Os-t1ARCw8ooSGgLX&index=1 "Play CUF23 Tutorial Videos")
 
-----
-
-## Support
-
-Due to the number of participant registered for this training, use of Zoom chat
-for user support is impractical.  We strongly urge all participants to join a
-[Slack workspace](https://upcxx.slack.com/) where we have multiple
-channels available:
-
-+ `#cuf23` to ask the current speaker a question
-+ `#cuf23-chapel` for Chapel code examples and discussions
-+ `#cuf23-upcxx` for UPC++ code examples and discussions
-+ `#cuf23-fortran` for Fortran code examples and discussions
-+ `#cuf23-tech-support` for technical support compiling and running examples
 
 ----
 
@@ -163,7 +142,6 @@ However, we strongly recommend use of `bash` for this training event.
     + [cuf23.zip](https://go.lbl.gov/cuf23.zip) (Zip archive)
     + Browsable [git repository](https://go.lbl.gov/cuf23-repo)
 * [Slack workspace](https://upcxx.slack.com/) for discussion and support
-* [Post-event survey](https://go.lbl.gov/cuf23-survey)
 
 ### Chapel Resources
 
