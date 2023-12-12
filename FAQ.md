@@ -7,7 +7,7 @@ which are available at the [UPC++ home page](https://upcxx.lbl.gov).
 
 ---
  
-# General
+## General
 
 ### What's the best way to get started learning UPC++?
 
@@ -79,7 +79,7 @@ We're especially interested to hear about work-in-progress publications using UP
 
 ---
 
-# Futures and completion 
+## Futures and completion 
 
 ### Are UPC++ futures thread-safe?
 
@@ -182,7 +182,7 @@ The discussion above is focused on bulk `rput()`, because it is one of the few c
 
 ---
 
-# Remote Procedure Call (RPC)
+## Remote Procedure Call (RPC)
 
 ### When I send a lambda expression to RPC, can I safely use lambda captures?
 
@@ -239,7 +239,7 @@ It might be helpful to think of distributed objects as a collective abstraction 
 
 ---
 
-# Serialization
+## Serialization
 
 ### How should I handle serialization of user-defined classes?
 
@@ -273,7 +273,7 @@ If your alternative is to send each element as an individual unboxed RPC argumen
 
 ---
 
-# Remote Memory Access (RMA)
+## Remote Memory Access (RMA)
 
 ### What are the benefits of using `upcxx::rput` and `upcxx::rget` RMA communication?
 
@@ -312,7 +312,7 @@ UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/g
 
 ---
  
-# Memory Kinds and GPU support
+## Memory Kinds and GPU support
 
 ### How does UPC++ support GPU accelerators?
 
@@ -392,7 +392,7 @@ Nothing prevents use of CUDA Managed Memory for objects outside a UPC++ device s
 
 ---
 
-# Building and Running UPC++ Programs
+## Building and Running UPC++ Programs
 
 ### How should I compile and link my program that uses UPC++?
 
@@ -516,7 +516,7 @@ This particular failure can often be solved by configuring with `--enable-rpath`
 
 ---
 
-# Teams and Collectives
+## Teams and Collectives
 
 ### I ran the following program on my cluster and the output arrived in an unexpected order. Does this mean barrier is broken?
 ```C++
@@ -587,7 +587,7 @@ For more info on teams, see [this guide section](https://upcxx.lbl.gov/docs/html
 
 ---
 
-# Interoperability
+## Interoperability
 
 ### Can I mix UPC++ with C++ threads and/or POSIX threads?
 
@@ -619,7 +619,7 @@ Yes! The communication facilities provided by UPC++ nicely complement the on-nod
 
 ---
 
-# Troubleshooting
+## Troubleshooting
 
 ### How do I report a problem or suspected bug in UPC++?
 
