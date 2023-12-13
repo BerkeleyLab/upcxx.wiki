@@ -83,13 +83,13 @@ We're especially interested to hear about work-in-progress publications using UP
 
 ### Are UPC++ futures thread-safe?
 
-No. See [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#personas) for more details.
+No. See [the guide section on Personas](https://upcxx.lbl.gov/docs/html/guide.html#personas) for more details.
 
 ---
 
 ### Does a barrier synchronize RMA operations (rput/rget)?
 
-No. UPC++ provides per-operation completions to this end. See [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#interaction-of-collectives-and-operation-completion)
+No. UPC++ provides per-operation completions to this end. See [the guide section on the Interaction of Collectives and Operation Completion](https://upcxx.lbl.gov/docs/html/guide.html#interaction-of-collectives-and-operation-completion)
 
 ---
 
@@ -102,7 +102,7 @@ No amount of chrono sleeping will flip a future *even if the transfer has actual
 
 ### Are asynchronous RMA/RPC operations guaranteed to happen in the order they were initiated?
 
-No. There are no *implicit* ordering guarantees between any concurrent/overlapped communication operations. The only ordering guarantees are those *explicitly* enforced through the use of operation completions and synchronization. See ([this guide section for more details](https://upcxx.lbl.gov/docs/html/guide.html#completions)).
+No. There are no *implicit* ordering guarantees between any concurrent/overlapped communication operations. The only ordering guarantees are those *explicitly* enforced through the use of operation completions and synchronization. See ([the guide section on Completions](https://upcxx.lbl.gov/docs/html/guide.html#completions) for more details).
 
 In particular, there are no implicit point-to-point ordered delivery guarantees for overlapped RPC operations between the same pair of processes (in contrast to, for example, the message ordering semantics provided by `MPI_Isend/MPI_Recv`). Similarly, two concurrent RMA put operations issued by the same process are not guaranteed to update the target memory and complete in the order they were issued. 
 
@@ -187,7 +187,7 @@ The discussion above is focused on bulk `rput()`, because it is one of the few c
 ### When I send a lambda expression to RPC, can I safely use lambda captures?
 
 The short answer is: NEVER use by-reference lambda captures for RPC, and by-value captures are ONLY safe if the types are TriviallySerializable (TriviallyCopyable). 
-See [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#rpc-and-lambda-captures) for more details.
+See [the guide section on RPC and Lambda Captures](https://upcxx.lbl.gov/docs/html/guide.html#rpc-and-lambda-captures) for more details.
 
 ---
 
@@ -205,7 +205,7 @@ No.
 
 Remote Procedure Call (RPC) callbacks always execute sequentially and synchronously inside user-level progress for the thread holding the unique "master persona" (a special persona that is initially granted to the thread calling `upcxx::init()` on each process). User-level progress only occurs inside a handful of explicit UPC++ library calls (e.g. `upcxx::progress()` and `upcxx::future::wait()`).
 
-For more details, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#master-persona).
+For more details, see [the guide section on the Master Persona](https://upcxx.lbl.gov/docs/html/guide.html#master-persona).
 
 ---
 
@@ -243,7 +243,7 @@ It might be helpful to think of distributed objects as a collective abstraction 
 
 ### How should I handle serialization of user-defined classes?
 
-Several of the STL container types are automatically serialized, as are TriviallyCopyable types. For more complicated types there are several mechanisms for customizing serialization - see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#serialization).
+Several of the STL container types are automatically serialized, as are TriviallyCopyable types. For more complicated types there are several mechanisms for customizing serialization - see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.html#serialization).
 Note that if you are transferring a container of data elements "consumed" by the callback, you should consider using view-based serialization to transfer those elements to reduce extraneous data copies (see spec for details).
 
 ---
@@ -257,8 +257,8 @@ as rput, rget) can only move flat byte sequences, hence we assert the type
 given can be meaningfully moved that way. RPC's are not restricted in the types
 they transmit since the CPU is always involved, and we do indeed accept and
 serialize most std containers when given as RPC arguments. There are also now
-interfaces for defining custom serialization on your own types for use with RPC -
-see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#serialization).
+interfaces for defining custom serialization on your own types for use with RPC:
+see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.html#serialization).
 
 ---
 
@@ -288,7 +288,7 @@ These same benefits also apply to `upcxx::copy` when applied to host memory or d
 
 ### Are data transfers still one-sided when using RMA with remote completion?
 
-Yes, with a caveat. UPC++ allows RMA transfers (`rput` and `copy`) to request target-side remote completion notification, sometimes known as "signaling put". This feature is described in [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#remote-completions).
+Yes, with a caveat. UPC++ allows RMA transfers (`rput` and `copy`) to request target-side remote completion notification, sometimes known as "signaling put". This feature is described in [the guide section on Remote Completions](https://upcxx.lbl.gov/docs/html/guide.html#remote-completions).
 
 Here's a simple example:
 ```c++
@@ -318,7 +318,7 @@ UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/g
 
 UPC++ provides the [Memory Kinds interface](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds) which enables RMA communication between GPU memories and host memories anywhere in the system, all within a convenient and uniform abstraction. UPC++ `global_ptr`'s can reference memory in host or GPU memory, local or remote, and the `upcxx::copy()` function moves data between them.
 
-For more details see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds)
+For more details see [the guide section on Memory Kinds](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds)
 
 ---
 
@@ -343,7 +343,7 @@ UPC++ provides several options for constructing a device segment, which is
 managed by a `upcxx::device_allocator` object. The simplest way to construct
 a device segment is the `upcxx::make_gpu_allocator()` factory function,
 which is discussed in
-[this guide section](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds).
+[the guide section on Memory Kinds](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds).
 
 By default, device segment creation allocates a segment of the requested size
 on the device (i.e. UPC++ performs the allocation). 
@@ -398,7 +398,7 @@ Nothing prevents use of CUDA Managed Memory for objects outside a UPC++ device s
 
 The `upcxx` compiler wrapper is the best and recommended way to compile most programs using UPC++ from the command line or Makefiles. It's a script that works analogously to the familiar `mpicxx` wrapper, in that it invokes the underlying C++ compiler with the provided options, and automatically prepends the options necessary for including/linking the UPC++ library. 
 
-For details on `upcxx`, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#compiling-upc-programs)
+For details on `upcxx`, see [the guide section on Compiling UPC++ Programs](https://upcxx.lbl.gov/docs/html/guide.html#compiling-upc-programs)
 
 For CMake projects, a UPCXX CMake package is provided in the installation directory. To use it in a CMake project, append the UPC++ installation directory to the `CMAKE_PREFIX_PATH` variable (`cmake ... -DCMAKE_PREFIX_PATH=/path/to/upcxx/install/prefix ...`), then use `find_package(UPCXX)` in the
 CMakeLists.txt file of the project.
@@ -417,7 +417,7 @@ Like MPI, a UPC++ rank is a process. How they are created is platform dependent,
 
 The shared heap segment size for each process is determined at job creation and remains fixed for the lifetime of the job. The easiest way to control the shared segment size is the `upcxx-run -shared-heap=HEAPSZ` argument, where `HEAPSZ` can be either an absolute per-process size (e.g., `-shared-heap=512MB`, `-shared-heap=2GB`, etc) or a percentage of physical memory (e.g., `-shared-heap=50%`, which devotes half of compute-node physical memory to shared heap, divided evenly between co-located processes).
 
-For details on `upcxx-run` see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#running-upc-programs)
+For details on `upcxx-run` see [the guide section on Running UPC++ Programs](https://upcxx.lbl.gov/docs/html/guide.html#running-upc-programs)
 
 ---
 
@@ -472,7 +472,7 @@ You have 3 options:
 
  c. PMI spawning.
 
-For more details about job spawning see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+For more details about job spawning see [the guide section on Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
 
 ---
  
@@ -487,7 +487,7 @@ Either way on a system with the `hwloc` package installed, you can programmatica
   system(s.c_str());
 ```
 
-For more details about job spawning see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+For more details about job spawning see [the guide section on Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
 
 
 ---
@@ -547,7 +547,7 @@ UPC++ applications can leverage `upcxx::local_team()` to explicitly optimize the
 2. Processes sharing a `local_team()` can create raw C++ pointers and references directly to objects in each other's shared segments, allowing for direct load/store access without the need for explicit UPC++ RMA calls. This technique eliminates overheads associated with library calls, and potentially eliminates the overhead of an in-memory copy for the accessed data (i.e. instead moving data directly between a peer's shared memory and local CPU registers).
 3. Processes sharing a `local_team()` can arrange to maintain a single node-wide copy of any replicated data, potentially improving memory scalability by a factor of `local_team().rank_n()`.
 
-See [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#local-team) for further details and an example of optimization using `local_team()`.
+See [the guide section on local_team](https://upcxx.lbl.gov/docs/html/guide.html#local-team) for further details and an example of optimization using `local_team()`.
 
 ---
 
@@ -582,7 +582,7 @@ int main() {
 }
 ```
 
-For more info on teams, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#teams).
+For more info on teams, see [the guide section on Teams](https://upcxx.lbl.gov/docs/html/guide.html#teams).
 
 
 ---
@@ -593,7 +593,7 @@ For more info on teams, see [this guide section](https://upcxx.lbl.gov/docs/html
 
 Absolutely! The main caveat is that if more than one thread will make UPC++ calls then you need to build using the thread-safe version of UPC++. This usually just means compiling with `upcxx -threadmode=par` (or with envvar `UPCXX_THREADMODE=par`). 
 
-The UPC++ model is fully thread-aware, and even provides LPC messaging queues between threads as a convenience. For details, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#personas).
+The UPC++ model is fully thread-aware, and even provides LPC messaging queues between threads as a convenience. For details, see [the guide section on Personas](https://upcxx.lbl.gov/docs/html/guide.html#personas).
 
 ---
 
@@ -601,7 +601,7 @@ The UPC++ model is fully thread-aware, and even provides LPC messaging queues be
 
 Absolutely! You'll usually need to build using the thread-safe version of UPC++, which just means compiling with `upcxx -threadmode=par` (or with envvar `UPCXX_THREADMODE=par`). The other main caveat is you may need to be careful with blocking synchronization operations (such as the implicit thread barrier at the end of an OpenMP parallel region). Specifically, blocking OpenMP operations don't advance UPC++ progress, so incautious mixing of OpenMP and UPC++ synchronization can sometimes lead to deadlock.
 
-For details, see [this guide section](https://upcxx.lbl.gov/docs/html/guide.html#openmp-interoperability).
+For details, see [the guide section on OpenMP Interoperability](https://upcxx.lbl.gov/docs/html/guide.html#openmp-interoperability).
 
 ---
 
