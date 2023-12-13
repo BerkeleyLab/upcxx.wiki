@@ -89,7 +89,7 @@ No. See [the guide section on Personas](https://upcxx.lbl.gov/docs/html/guide.ht
 
 ### Does a barrier synchronize RMA operations (rput/rget)?
 
-No. UPC++ provides per-operation completions to this end. See [the guide section on the Interaction of Collectives and Operation Completion](https://upcxx.lbl.gov/docs/html/guide.html#interaction-of-collectives-and-operation-completion)
+No. UPC++ provides per-operation completions to this end. See [the guide section on the Interaction of Collectives and Operation Completion](https://upcxx.lbl.gov/docs/html/guide.html#interaction-of-collectives-and-operation-completion) for more details.
 
 ---
 
@@ -102,7 +102,7 @@ No amount of chrono sleeping will flip a future *even if the transfer has actual
 
 ### Are asynchronous RMA/RPC operations guaranteed to happen in the order they were initiated?
 
-No. There are no *implicit* ordering guarantees between any concurrent/overlapped communication operations. The only ordering guarantees are those *explicitly* enforced through the use of operation completions and synchronization. See ([the guide section on Completions](https://upcxx.lbl.gov/docs/html/guide.html#completions) for more details).
+No. There are no *implicit* ordering guarantees between any concurrent/overlapped communication operations. The only ordering guarantees are those *explicitly* enforced through the use of operation completions and synchronization. See [the guide section on Completions](https://upcxx.lbl.gov/docs/html/guide.html#completions) for more details.
 
 In particular, there are no implicit point-to-point ordered delivery guarantees for overlapped RPC operations between the same pair of processes (in contrast to, for example, the message ordering semantics provided by `MPI_Isend/MPI_Recv`). Similarly, two concurrent RMA put operations issued by the same process are not guaranteed to update the target memory and complete in the order they were issued. 
 
@@ -213,7 +213,7 @@ For more details, see [the guide section on the Master Persona](https://upcxx.lb
 
 You can absolutely launch RPC, RMA or other communication from within an RPC callback. However you cannot *wait* on the completion of communication from within the RPC callback. If you run in debug mode you'll get an error message explaining that, e.g.: "You have attempted to wait() on a non-ready future within upcxx progress, this is prohibited because it will never complete."
 
-So if you launch communication from RPC callback context you need to use UPC++'s other completion and asynchrony features to synchronize completion instead of calling `future::wait()`. There are many different ways to do this, and the best choice depends on the details of what the code is doing. For example, one could request future-based completion on that op and either stash the resulting future in storage outside the callback's stack frame, or better yet schedule a completion callback on the future using `future::then()` with a continuation of whatever you would have done after wait ([more details](https://upcxx.lbl.gov/docs/html/guide.html#asynchronous-computation)). There are also operations (like `rpc_ff`) and completion types (`remote_cx::as_rpc`) that signal completion at the remote side ([more details](https://upcxx.lbl.gov/docs/html/guide.html#remote-completions)), so you perform synchronization at the target instead of the initiator.
+So if you launch communication from RPC callback context you need to use UPC++'s other completion and asynchrony features to synchronize completion instead of calling `future::wait()`. There are many different ways to do this, and the best choice depends on the details of what the code is doing. For example, one could request future-based completion on that op and either stash the resulting future in storage outside the callback's stack frame, or better yet schedule a completion callback on the future using `future::then()` with a continuation of whatever you would have done after wait ([see the guide section on Asynchronous Computation](https://upcxx.lbl.gov/docs/html/guide.html#asynchronous-computation) for more details.). There are also operations (like `rpc_ff`) and completion types (`remote_cx::as_rpc`) that signal completion at the remote side ([see the guide section on Remote Completions](https://upcxx.lbl.gov/docs/html/guide.html#remote-completions) for more details), so you perform synchronization at the target instead of the initiator.
 
 ---
 
@@ -235,7 +235,7 @@ The `upcxx::dist_object<T>` comprising a distributed object need not involve any
 
 A more common and useful pattern is `dist_object<global_ptr<T>>`, where the `dist_object` and global pointer objects themselves usually live in private memory, but the contained global pointer references an object allocated in the shared heap. 
 
-It might be helpful to think of distributed objects as a collective abstraction which is mostly useful for RPC and `dist_object::fetch()`. This abstraction and is mostly orthogonal to object storage in the shared segment, which is mostly used for RMA operations (`rput`/`rget`/`copy`) or `local_team` shared-memory bypass.
+It might be helpful to think of distributed objects as a collective abstraction which is mostly useful for RPC and `dist_object::fetch()`. This abstraction is mostly orthogonal to object storage in the shared segment, which is mostly used for RMA operations (`rput`/`rget`/`copy`) or `local_team` shared-memory bypass.
 
 ---
 
@@ -243,8 +243,8 @@ It might be helpful to think of distributed objects as a collective abstraction 
 
 ### How should I handle serialization of user-defined classes?
 
-Several of the STL container types are automatically serialized, as are TriviallyCopyable types. For more complicated types there are several mechanisms for customizing serialization - see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.html#serialization).
-Note that if you are transferring a container of data elements "consumed" by the callback, you should consider using view-based serialization to transfer those elements to reduce extraneous data copies (see spec for details).
+Many of the STL container types are automatically serialized, as are TriviallyCopyable types. For more complicated types there are several mechanisms for customizing serialization: see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.html#serialization) for more details.
+Note that if you are transferring a container of data elements "consumed" by the callback, you should consider using view-based serialization for transferring those elements to reduce extraneous data copies: see [the guide section on View-Based Serialization](https://upcxx.lbl.gov/docs/html/guide.html#view-based-serialization) for details.
 
 ---
 
@@ -256,9 +256,9 @@ Operations which are intended to be accelerated by network RMA hardware (such
 as rput, rget) can only move flat byte sequences, hence we assert the type
 given can be meaningfully moved that way. RPC's are not restricted in the types
 they transmit since the CPU is always involved, and we do indeed accept and
-serialize most std containers when given as RPC arguments. There are also now
+serialize most `std::` containers when given as RPC arguments. There are also now
 interfaces for defining custom serialization on your own types for use with RPC:
-see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.html#serialization).
+see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.html#serialization) for more details.
 
 ---
 
@@ -282,7 +282,7 @@ The main benefits are:
 1. The data transfer is performed in a **zero-copy** manner on most HPC-relevant hardware (e.g. Cray networks or InfiniBand). Fewer payload copies means less CPU overheads tied up in communication, and these costs are especially relevant when the payload is large.
 2. On HPC-relevant hardware, the transfer is **one-sided** down to the hardware level. Specifically, the data transfer is offloaded to the network hardware on the remote end, meaning there are no communication delays associated with involvement of the remote CPU.
 
-These same benefits also apply to `upcxx::copy` when applied to host memory or device memory with native memory kinds support.
+These same benefits also apply to `upcxx::copy` when applied to host memory, or to device memory with native memory kinds support.
 
 ---
 
@@ -300,7 +300,7 @@ upcxx::rput(lp_src, gp_dst, count,
 
 The RMA data payload transfer (from `lp_src` to `gp_dst`) remains fully one-sided and zero-copy using RDMA hardware on networks that provide that capability (eg. InfiniBand and Cray networks).
 
-The RPC arguments (`a1`, `a2` and the lambda itself) are subject to serialization semantics, so that part of the payload is not zero-copy; however in a well-written application this is typically small (under a few cache lines) so the extra copies are irrelevant to performance. Also as usual, the RPC callback will not execute until the target process enters UPC++ user-level progress.
+The RPC arguments (`a1`, `a2` and the lambda itself) are subject to serialization semantics, so that part of the payload is not zero-copy; however in a well-written application this is typically small (under a few cache lines) so the extra copies are usually irrelevant to performance. Also as usual, the RPC callback will not execute until the target process enters UPC++ user-level progress.
 
 ---
 
@@ -308,7 +308,7 @@ The RPC arguments (`a1`, `a2` and the lambda itself) are subject to serializatio
 
 If two or more non-atomic RMA operations concurrently access the same shared memory location with no intervening synchronization and at least one of them is a write/put, that constitutes a data race, just like in thread-style programming. This property holds whether the accesses are performed via RMA function calls (e.g. `upcxx::rput`) or via deference operations on raw C++ pointers by a process local to the shared memory. An RMA data race is not immediately fatal, but any values returned and/or deposited in memory will be indeterminate, i.e. potentially garbage. Well-written programs should use synchronization to avoid data races.
 
-UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/guide.html#atomics) that guarantee atomicity in the presence of conflicting RMAs to locations in shared memory. These can be used in ways analogous to atomic operations in thread-style programming to ensure deterministically correct behavior.
+UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/guide.html#atomics) that guarantee atomicity and data coherence in the presence of conflicting RMAs to locations in shared memory. These can be used in ways analogous to atomic operations in thread-style programming to ensure deterministically correct behavior.
 
 ---
  
@@ -318,7 +318,7 @@ UPC++ also provides [remote atomic operations](https://upcxx.lbl.gov/docs/html/g
 
 UPC++ provides the [Memory Kinds interface](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds) which enables RMA communication between GPU memories and host memories anywhere in the system, all within a convenient and uniform abstraction. UPC++ `global_ptr`'s can reference memory in host or GPU memory, local or remote, and the `upcxx::copy()` function moves data between them.
 
-For more details see [the guide section on Memory Kinds](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds)
+For more details see [the guide section on Memory Kinds](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds).
 
 ---
 
@@ -331,7 +331,7 @@ currently supports:
 * ROCm/HIP-compatible devices, including all recent AMD-branded GPUs
 * oneAPI Level Zero compatible devices, including all recent Intel-branded GPUs
 
-On systems with Mellanox-branded InfiniBand or HPE Slingshot network hardware, this additionally
+On systems with Mellanox/NVIDIA-branded InfiniBand or HPE Slingshot network hardware, this additionally
 includes native RMA acceleration for GPU memory implemented using technologies such as GPUDirect RDMA and ROCmRDMA. 
 Forthcoming releases will add native RMA acceleration for GPU memory on additional platforms.
 
@@ -346,7 +346,7 @@ which is discussed in
 [the guide section on Memory Kinds](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds).
 
 By default, device segment creation allocates a segment of the requested size
-on the device (i.e. UPC++ performs the allocation). 
+on the device (i.e. the UPC++ library performs the allocation). 
 However there is also an argument that optionally accepts a pointer to
 previously allocated device memory (e.g. allocated using `cudaMalloc` or some other
 GPU-enabled library). 
@@ -398,7 +398,7 @@ Nothing prevents use of CUDA Managed Memory for objects outside a UPC++ device s
 
 The `upcxx` compiler wrapper is the best and recommended way to compile most programs using UPC++ from the command line or Makefiles. It's a script that works analogously to the familiar `mpicxx` wrapper, in that it invokes the underlying C++ compiler with the provided options, and automatically prepends the options necessary for including/linking the UPC++ library. 
 
-For details on `upcxx`, see [the guide section on Compiling UPC++ Programs](https://upcxx.lbl.gov/docs/html/guide.html#compiling-upc-programs)
+For details on `upcxx`, see [the guide section on Compiling UPC++ Programs](https://upcxx.lbl.gov/docs/html/guide.html#compiling-upc-programs).
 
 For CMake projects, a UPCXX CMake package is provided in the installation directory. To use it in a CMake project, append the UPC++ installation directory to the `CMAKE_PREFIX_PATH` variable (`cmake ... -DCMAKE_PREFIX_PATH=/path/to/upcxx/install/prefix ...`), then use `find_package(UPCXX)` in the
 CMakeLists.txt file of the project.
@@ -417,7 +417,7 @@ Like MPI, a UPC++ rank is a process. How they are created is platform dependent,
 
 The shared heap segment size for each process is determined at job creation and remains fixed for the lifetime of the job. The easiest way to control the shared segment size is the `upcxx-run -shared-heap=HEAPSZ` argument, where `HEAPSZ` can be either an absolute per-process size (e.g., `-shared-heap=512MB`, `-shared-heap=2GB`, etc) or a percentage of physical memory (e.g., `-shared-heap=50%`, which devotes half of compute-node physical memory to shared heap, divided evenly between co-located processes).
 
-For details on `upcxx-run` see [the guide section on Running UPC++ Programs](https://upcxx.lbl.gov/docs/html/guide.html#running-upc-programs)
+For details on `upcxx-run` see [the guide section on Running UPC++ Programs](https://upcxx.lbl.gov/docs/html/guide.html#running-upc-programs).
 
 ---
 
@@ -435,7 +435,7 @@ See [docs/debugging](docs/debugging.md) for information about using the Valgrind
 
 ### Can a UPC++ program dynamically add more processes?
 
-Like MPI and other SPMD models, the maximum amount of potential parallelism has to be specified at job launch. Dynamically asking for more processes to join the job is not possible, but asking for more than you need up front and "waking" them dynamically is doable. Consider having all but rank=0 spinning in a loop on `upcxx::progress().` When rank 0 wants to offload work to rank 1, it can send an rpc which could kick it out of its spin loop to do real work.
+Like MPI and other SPMD models, the maximum amount of potential parallelism has to be specified at job launch. Dynamically asking for more processes to join the job is not possible, but asking for more than you need up front and "waking" them dynamically is doable. Consider having all but rank=0 spinning in a loop on `upcxx::progress().` When rank 0 wants to offload work to rank 1, it can send an RPC which could kick it out of its spin loop to do real work.
 
 ---
 
@@ -460,8 +460,7 @@ You have 3 options:
    * This option requires you to correctly setup password-less SSH authentication from at least your head node to all the compute nodes - [this document](https://upc.lbl.gov/docs/user/sshagent.shtml) describes how to do that in the context of BUPC (which also uses GASNet) and the information is analogous for UPC++
    * It additionally requires that you pass the host names into the environment, e.g. `GASNET_SSH_SERVERS="host1 host2 host3...`
    * The `gasnetrun_ibv -v` option is often useful for troubleshooting site-specific problems that may arise here.
-   * You can see more details of what upcxx-run is doing by passing the `-v` option or setting `UPCXX_VERBOSE=1` in the environment, and even more using `upcxx-run -vv`, which passes `-v` to the underlying `gasnetrun_ibv` command.
-
+   * You can see more details of what upcxx-run is doing by passing the `-v` option one or more times (for increasing levels of verbosity).
 
  b. *mpirun* (possibly invoked from *upcxx-run*) - uses MPI for job spawn ONLY, then IBV for communication
 
@@ -472,13 +471,15 @@ You have 3 options:
 
  c. PMI spawning.
 
-For more details about job spawning see [the guide section on Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+For more details about job spawning see [the guide section on Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch).
 
 ---
  
-### How to I bind processes to cores and ensure the binding is correct to maximize NUMA hardware resources?
+### How can I bind processes to cores and ensure the binding is correct to maximize NUMA hardware resources?
 
-The best means of core-binding is system-specific. Parallel job spawners such as SLURM `srun` and IBM `jsrun` have options to control core binding as part of parallel process launch, and on systems with those spawners that's usually the best place to start. This might mean a trial run with `upcxx-run -show` to get the necessary "starting point" for envvars and spawner command, before manually adding some core-binding options. Failing those, tools like hwloc's `hwloc-bind` can be invoked as a wrapper around your application to achieve specific binding, although it might require some scripting trickery to bind different ranks to distinct resources.
+Appropriate binding of processes to CPU cores can be crucial to maximizing computational performance on dedicated computational resources. Core binding helps to prevent performance loss stemming from executing processes periodically migrating between cores, sacrificing cache state and sharing CPU core resources in other undesirable ways. Process binding can also help ensure processes acquire and maintain affinity to physical memory pages that are "nearest" to the cores executing the process; this can be especially important on modern many-core/multi-socket systems that often exhibit highly non-uniform memory access (NUMA) performance characteristics.
+
+The best means of core-binding is system-specific, and documentation from your system administrator may provide the most accurate resource. Parallel job spawners such as SLURM `srun` and IBM `jsrun` have options to control core binding as part of parallel process launch, and on systems with those spawners that's often the best place to start. This might mean a trial run with `upcxx-run -show` to get the necessary "starting point" for envvars and spawner command, before manually adding some core-binding options. Failing those, tools like hwloc's `hwloc-bind` can be invoked as a wrapper around your application to achieve specific binding, although it might require some scripting trickery to bind different ranks to distinct resources.
 
 Either way on a system with the `hwloc` package installed, you can programmatically verify cores were bound as expected using code like the following, which prints the current core binding to stdout:
 ```C++
@@ -487,7 +488,7 @@ Either way on a system with the `hwloc` package installed, you can programmatica
   system(s.c_str());
 ```
 
-For more details about job spawning see [the guide section on Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+For more details about job spawning see [the guide section on Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch).
 
 
 ---
@@ -502,9 +503,9 @@ Sometimes job startup can fail with shared library loading errors of the form:
 
 These are especially likely to crop up in multi-node runs, where a job spawning program is starting processes across remote nodes on your behalf, but those processes might not see appropriate `LD_LIBRARY_PATH`/`LD_RUN_PATH` environment variables. There are many different possible causes for such errors, and the identity of the missing shared library is usually the best clue of how to proceed.
 
-One common case of the error above is configuring UPC++ with a GNU C++ compiler that is not the default compiler for the Linux distro, meaning the supporting shared libraries are not present in the loader's default shared library search path (e.g. `/lib64`). Please [see this document](docs/local-gcc) for tips on using UPC++ with a non-default GCC compiler on Linux.
+One common case of the error above is configuring UPC++ with a GNU C++ compiler that is not the default compiler for the Linux distro, meaning the supporting shared libraries are not present in the loader's default shared library search path (e.g. `/lib64`). Please [see docs/local-gcc](docs/local-gcc) for tips on using UPC++ with a non-default GCC compiler on Linux.
 
-Similar issues can arise from configuring UPC++ to use a non-GNU compiler that is not fully integrated with the system programming environment. Please [see this document](docs/alt-compilers) for tips on using UPC++ with a non-GNU compilers on Linux.
+Similar issues can arise from configuring UPC++ to use a non-GNU compiler that is not fully integrated with the system programming environment. Please [see docs/alt-compilers](docs/alt-compilers) for tips on using UPC++ with non-GNU compilers on Linux.
 
 Another common failure mode in multi-node runs is failures to find networking or GPU libraries, eg:
 
@@ -512,7 +513,7 @@ Another common failure mode in multi-node runs is failures to find networking or
 error while loading shared libraries: libfabric.so.1: cannot open shared object file: No such file or directory
 ```
 
-This particular failure can often be solved by configuring with `--enable-rpath`, which requests GASNet to add the link-time shared library locations to the executable RPATH. Alternatively most of the same solutions suggested for the C++ shared library in [this document](docs/local-gcc) can also be applied to other missing shared libraries.
+This particular failure can often be solved by configuring with `--enable-rpath`, which requests GASNet to add the link-time shared library locations to the executable RPATH. Alternatively most of the same solutions suggested for the C++ shared library in [docs/local-gcc](docs/local-gcc) can also be applied to other missing shared libraries.
 
 ---
 
@@ -591,7 +592,7 @@ For more info on teams, see [the guide section on Teams](https://upcxx.lbl.gov/d
 
 ### Can I mix UPC++ with C++ threads and/or POSIX threads?
 
-Absolutely! The main caveat is that if more than one thread will make UPC++ calls then you need to build using the thread-safe version of UPC++. This usually just means compiling with `upcxx -threadmode=par` (or with envvar `UPCXX_THREADMODE=par`). 
+Absolutely! The main caveat is that if more than one thread will make UPC++ calls then you probably need to build using the thread-safe version of UPC++. This usually just means compiling with `upcxx -threadmode=par` (or with envvar `UPCXX_THREADMODE=par`). 
 
 The UPC++ model is fully thread-aware, and even provides LPC messaging queues between threads as a convenience. For details, see [the guide section on Personas](https://upcxx.lbl.gov/docs/html/guide.html#personas).
 
@@ -609,7 +610,7 @@ For details, see [the guide section on OpenMP Interoperability](https://upcxx.lb
 
 If exactly one thread per process ever makes UPC++ calls over the lifetime of the program, then yes. This is analogous to `MPI_THREAD_FUNNELED`, and is permitted under UPC++ threadmode=seq. However threadmode=seq does NOT allow UPC++ communication calls from multiple threads per process, *even* if those calls are serialized by the caller to avoid concurrency (the analog of `MPI_THREAD_SERIALIZED`).
 
-For more details on what is permitted in threadmode=seq [see this document](https://bitbucket.org/berkeleylab/upcxx/wiki/docs/implementation-defined.md#markdown-header-upcxx_threadmodeseq-restrictions).
+For more details on what is permitted in threadmode=seq [see docs/implementation-defined](https://bitbucket.org/berkeleylab/upcxx/wiki/docs/implementation-defined.md#markdown-header-upcxx_threadmodeseq-restrictions).
 
 ---
 
@@ -640,7 +641,7 @@ You may also contact us via the [staff email](mailto:pagoda@lbl.gov) for private
 The [GASNet website](https://gasnet.lbl.gov/) includes links to documentation relevant to the networking layer inside UPC++. This includes:
 
 1. The [GASNet README](https://gasnet.lbl.gov/dist-ex/README) provides detailed information on running jobs using GASNet (every UPC++ program is also a GASNet program). This notably includes documentation on environment variables that influence the operation of UPC++/GASNet jobs.
-2. The [GASNet ChangeLog](https://gasnet.lbl.gov/dist-ex/ChangeLog) documents detailed changes deployed at the network level in each release (GASNet-EX releases are generally synchronized with UPC++ releases).
+2. The [GASNet ChangeLog](https://gasnet.lbl.gov/dist-ex/ChangeLog) documents detailed changes deployed at the network level in each release (GASNet-EX releases are often synchronized with UPC++ releases).
 3. GASNet conduit READMEs provide detailed network-specific documentation regarding UPC++ jobs using that particular network backend. These notably include network-specific environment variables that influence the operation of UPC++/GASNet jobs.  For example:
     * [aries-conduit README](https://gasnet.lbl.gov/dist-ex/aries-conduit/README)
     * [ibv-conduit README](https://gasnet.lbl.gov/dist-ex/ibv-conduit/README)
