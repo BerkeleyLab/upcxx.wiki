@@ -17,7 +17,7 @@ For training materials to get started using UPC++, see the [UPC++ Training Page]
 
 ### What systems support UPC++?
 
-UPC++ runs on a variety of systems, ranging from laptops to custom supercomputers. The complete list of officially supported platforms (and C++ compilers) appears in the [UPC++ INSTALL document](INSTALL.md). This currently includes systems with x86-64, ARM64 and PowerPC64 architectures running Linux, macOS or Windows (with WSL). It's also been successfully used on other POSIX-like systems, despite not being officially supported.
+UPC++ runs on a variety of systems, ranging from laptops to custom supercomputers. The complete list of officially supported platforms (and C++ compilers) appears in the [UPC++ INSTALL document](INSTALL.md). This currently includes systems with x86_64, ARM64 and PowerPC64 architectures running Linux, macOS or Windows (with WSL). It's also been successfully used on other POSIX-like systems, despite not being officially supported.
 
 ---
 
@@ -72,7 +72,7 @@ The [E4S project](https://e4s-project.github.io/download.html) provides a variet
 
 ### How should I cite UPC++ in publications?
 
-The [UPC++ publications page](https://upcxx.lbl.gov/publications) provides the recommended general citations for citing UPC++ and/or GASNet-EX, along with a BibTex file you can import directly to make it easy. 
+The [UPC++ publications page](https://upcxx.lbl.gov/publications) provides the recommended general citations for citing UPC++ and/or GASNet-EX, along with a BibTeX file you can import directly to make it easy. 
 
 We're especially interested to hear about work-in-progress publications using UPC++, please contact us to start a discussion!
 
@@ -96,7 +96,7 @@ No. UPC++ provides per-operation completions to this end. See [the guide section
 ### Will calling `sleep()` flip a future to the ready state?
 
 No. Futures returned  by communication operations will only become readied during `upcxx::progress()` or other library calls with user-level progress such as `future::wait()`.
-No amount of chrono sleeping will flip a future *even if the transfer has actually completed*.
+No amount of sleeping (`sleep()`, `usleep()`, `std::this_thread::sleep_for()` etc.) will flip a future *even if the transfer has actually completed*.
 
 ---
 
@@ -243,7 +243,7 @@ It might be helpful to think of distributed objects as a collective abstraction 
 
 ### How should I handle serialization of user-defined classes?
 
-Many of the STL container types are automatically serialized, as are TriviallyCopyable types. For more complicated types there are several mechanisms for customizing serialization: see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.html#serialization) for more details.
+Many of the standard library container types are automatically serialized, as are TriviallyCopyable types. For more complicated types there are several mechanisms for customizing serialization: see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.html#serialization) for more details.
 Note that if you are transferring a container of data elements "consumed" by the callback, you should consider using view-based serialization for transferring those elements to reduce extraneous data copies: see [the guide section on View-Based Serialization](https://upcxx.lbl.gov/docs/html/guide.html#view-based-serialization) for details.
 
 ---
@@ -298,7 +298,7 @@ upcxx::rput(lp_src, gp_dst, count,
             remote_cx::as_rpc([](t1 f1, t2 f2){ ... }, a1, a2));
 ```
 
-The RMA data payload transfer (from `lp_src` to `gp_dst`) remains fully one-sided and zero-copy using RDMA hardware on networks that provide that capability (eg. InfiniBand and Cray networks).
+The RMA data payload transfer (from `lp_src` to `gp_dst`) remains fully one-sided and zero-copy using RDMA hardware on networks that provide that capability (e.g., InfiniBand and Cray networks).
 
 The RPC arguments (`a1`, `a2` and the lambda itself) are subject to serialization semantics, so that part of the payload is not zero-copy; however in a well-written application this is typically small (under a few cache lines) so the extra copies are usually irrelevant to performance. Also as usual, the RPC callback will not execute until the target process enters UPC++ user-level progress.
 
@@ -441,7 +441,7 @@ Like MPI and other SPMD models, the maximum amount of potential parallelism has 
 
 ### How do I launch a UPC++ program on multiple nodes, and particularly in the case when the nodes are connected by IB?
 
-The UPC++ configure script should autodetect the availability of InfiniBand (done during a step called "configuring gasnet"). To build a program to run over InfiniBand, make sure that:
+The UPC++ configure script should auto-detect the availability of InfiniBand (done during a step called "configuring gasnet"). To build a program to run over InfiniBand, make sure that:
 
  -  `CXX=mpicxx` is in your environment when calling the configure script.
  - Compile your program using `upcxx -network=ibv`
@@ -451,7 +451,7 @@ Then to launch just use the `upcxx-run` script.
 
 ---
 
-### How do I launch distributed UPC++ jobs with Infiniband?
+### How do I launch distributed UPC++ jobs with InfiniBand?
 
 You have 3 options:
 
