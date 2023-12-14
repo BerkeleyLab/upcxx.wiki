@@ -248,7 +248,7 @@ Note that if you are transferring a container of data elements "consumed" by the
 
 ---
 
-### I have defined some types that are not trivially copyable and thus need to be serialized. When I try to RMA an instance of my class, static_assert for TriviallySerializable concept fails.
+### Why does RMA on a non-trivially-copyable class generate a compile error about TriviallySerializable?
 
 The error you are getting refers to TriviallySerializable because the RMA
 operation you are attempting does not support the serialization you seek.
@@ -262,7 +262,7 @@ see [the guide section on Serialization](https://upcxx.lbl.gov/docs/html/guide.h
 
 ---
 
-### How does the efficiency of passing a `upcxx::view<T>` argument to RPC compare to other mechanisms for passing the same TriviallySerializable `T` elements to an RPC callback?
+### How does the efficiency a `upcxx::view<T>` argument compare to other mechanisms for passing the same TriviallySerializable `T` elements to an RPC?
 
 [Background info on view-based serialization](https://upcxx.lbl.gov/docs/html/guide.html#view-based-serialization). 
 A `view` argument over a TriviallySerializable type adds 8 bytes of serialized data payload to store the number of elements. Aside from that there are no additional overheads to using a `view`. There are no incremental costs associated with direct access to the network buffer from the RPC callback at the target.
@@ -370,7 +370,7 @@ kernels and other GPU-aware libraries.
 
 ---
 
-### Are UPC++ Memory Kinds compatible with CUDA Managed Memory (aka Unified Memory)?
+### Is UPC++ compatible with CUDA Managed Memory (aka Unified Memory)?
 
 [CUDA Managed Memory](https://developer.nvidia.com/blog/unified-memory-cuda-beginners/) (sometimes referred to as "Unified Memory") is a feature that allows memory allocated in a special way to transparently migrate back-and-forth between physical pages resident in GPU memory and system DRAM, based on accesses. This migration uses page fault hardware to detect accesses and perform page migration on-demand, which can have a substantial performance cost. 
 
@@ -409,7 +409,7 @@ Some advanced use cases (notably when composing a hybrid of UPC++ with certain o
 
 ### Is a UPC++ rank a thread or a process? How does UPC++ allow one rank to directly access the memory of another rank? 
 
-Like MPI, a UPC++ rank is a process. How they are created is platform dependent, but you can count on fork() being a popular case for non-supercomputers. Typically, UPC++ processes use process shared memory (POSIX shm_***) to communicate within a node. Several other OS-level shared memory bypass mechanisms are also supported - see [GASNet documentation on "GASNet inter-Process SHared Memory (PSHM)"](https://gasnet.lbl.gov/dist/README) for details.
+Like MPI, a UPC++ rank is a process. How they are created is platform dependent, but you can count on fork() being a popular case for non-supercomputers. Typically, UPC++ processes use process shared memory (POSIX `shm_*`) to communicate within a node. Several other OS-level shared memory bypass mechanisms are also supported: see [GASNet documentation on "GASNet inter-Process SHared Memory (PSHM)"](https://gasnet.lbl.gov/dist/README) for details.
 
 ---
 
@@ -421,7 +421,7 @@ For details on `upcxx-run` see [the guide section on Running UPC++ Programs](htt
 
 ---
 
-### What is the strategy for using a debugger with UPC++?
+### What is the best way to debug UPC++ programs?
 
 See [docs/debugging](docs/debugging.md) for tips on debugging UPC++ codes.
 
@@ -439,7 +439,7 @@ Like MPI and other SPMD models, the maximum amount of potential parallelism has 
 
 ---
 
-### How do I launch a UPC++ program on multiple nodes, and particularly in the case when the nodes are connected by IB?
+### How do I launch a UPC++ program on multiple nodes, and particularly in the case when the nodes are connected by InfiniBand?
 
 The UPC++ configure script should auto-detect the availability of InfiniBand (done during a step called "configuring gasnet"). To build a program to run over InfiniBand, make sure that:
 
@@ -519,7 +519,9 @@ This particular failure can often be solved by configuring with `--enable-rpath`
 
 ## Teams and Collectives
 
-### I ran the following program on my cluster and the output arrived in an unexpected order. Does this mean barrier is broken?
+### The console output from different processes in my UPC++ program exhibits unexpected order. Does this mean barrier is broken?
+
+Example program:
 ```C++
 printf("Hello world from rank %d\n", upcxx::rank_me());
 fflush(stdout);
@@ -527,8 +529,16 @@ upcxx::barrier();
 printf("Goodbye world from rank %d\n", upcxx::rank_me());
 fflush(stdout);
 ```
+Possible output from a 2-node job, as seen on the console:
+```text
+$ upcxx-run -n 2 -N 2 ./a.out
+Hello world from rank 1
+Goodbye world from rank 1
+Hello world from rank 0
+Goodbye world from rank 0
+```
 
-The issue here is that while `upcxx::barrier()` DOES synchronize the execution of all the processes, it does NOT necessarily flush all their stdout/stderr output all the way back to the central console on a cluster. The call to `fflush(stdout)` ensures that each process has flushed output from its private buffers to the file descriptor owned by each local kernel, however in a distributed-memory run this output stream still needs to travel over the network (eg via a socket connection) from the kernel of each node back to the login/batch node running the `upcxx-run` command before it reaches the console and is multiplexed with output from the other compute nodes to appear on your screen. `upcxx::barrier()` does not synchronize any part of that output-forwarding channel, so it's common to see such output "races" on distributed-memory systems. The same is true of `MPI_Barrier()` for the same reasons. 
+The issue here is that while `upcxx::barrier()` DOES synchronize the execution of all the processes, it does NOT necessarily flush all their stdout/stderr output all the way back to the central console on a multi-node system. The call to `fflush(stdout)` ensures that each process has flushed output from its private buffers to the file descriptor owned by each local kernel, however in a distributed-memory run this output stream still needs to travel over the network (e.g., via a socket connection) from the kernel of each node back to the login/batch node running the `upcxx-run` command before it reaches the console and is multiplexed with output from the other compute nodes to appear on your screen. `upcxx::barrier()` does not synchronize any part of that output-forwarding channel, so it's common to see such output "races" on distributed-memory systems. The same is true of `MPI_Barrier()` for the same reasons. 
 
 The only way to reliably workaround this issue is to perform all console output from a single process (conventionally rank 0). This is also a good idea for scalability reasons, as generally nobody wants to scroll through 100k copies of "hello world" ;-). It's also worth noting that console output usually vastly underperforms file system I/O with a good parallel file system, so the latter should always be preferred for large-volume I/O.
 
