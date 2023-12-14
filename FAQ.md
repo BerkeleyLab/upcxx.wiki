@@ -340,9 +340,8 @@ Forthcoming releases will add native RMA acceleration for GPU memory on addition
 ### How can I share GPU device memory between UPC++ and other libraries?
 
 UPC++ provides several options for constructing a device segment, which is
-managed by a `upcxx::device_allocator` object. The simplest way to construct
-a device segment is the `upcxx::make_gpu_allocator()` factory function,
-which is discussed in
+managed by a `upcxx::device_allocator` object. The `upcxx::make_gpu_allocator()` factory function
+is usually the most convenient way to construct a device segment, and is discussed in
 [the guide section on Memory Kinds](https://upcxx.lbl.gov/docs/html/guide.html#memory-kinds).
 
 By default, device segment creation allocates a segment of the requested size
@@ -453,23 +452,23 @@ Then to launch just use the `upcxx-run` script.
 
 ### How do I launch distributed UPC++ jobs with InfiniBand?
 
-You have 3 options:
+You have three options:
 
-  a. *upcxx-run* (which internally invokes `gasnetrun_ibv`) to perform ssh-based spawning.
+  1. *upcxx-run* (which internally invokes `gasnetrun_ibv`) to perform ssh-based spawning.
   
    * This option requires you to correctly setup password-less SSH authentication from at least your head node to all the compute nodes - [this document](https://upc.lbl.gov/docs/user/sshagent.shtml) describes how to do that in the context of BUPC (which also uses GASNet) and the information is analogous for UPC++
    * It additionally requires that you pass the host names into the environment, e.g. `GASNET_SSH_SERVERS="host1 host2 host3...`
    * The `gasnetrun_ibv -v` option is often useful for troubleshooting site-specific problems that may arise here.
    * You can see more details of what upcxx-run is doing by passing the `-v` option one or more times (for increasing levels of verbosity).
 
- b. *mpirun* (possibly invoked from *upcxx-run*) - uses MPI for job spawn ONLY, then IBV for communication
+ 2. *mpirun* (possibly invoked from *upcxx-run*) - uses MPI for job spawn ONLY, then IBV for communication
 
    * This requires UPC++/GASNet was configured, built and installed with MPI support (usually by setting `CXX=mpicxx`)
    * Also requires that (non-GASNet) MPI programs spawn correctly via *mpirun* (and any MPI-implementation-specific tweaking required to make that work)
    * It's also best to use TCP-based MPI if possible for this purpose, to prevent the MPI library from consuming IBV resources that won't be used by the app. There is more info on that topic in this document: [https://gasnet.lbl.gov/dist/other/mpi-spawner/README](https://gasnet.lbl.gov/dist/other/mpi-spawner/README)
    * *mpirun* often has the -v option to provide spawn status for troubleshooting
 
- c. PMI spawning.
+ 3. PMI spawning.
 
 For more details about job spawning see [the guide section on Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch).
 
@@ -510,7 +509,8 @@ Similar issues can arise from configuring UPC++ to use a non-GNU compiler that i
 Another common failure mode in multi-node runs is failures to find networking or GPU libraries, eg:
 
 ```text
-error while loading shared libraries: libfabric.so.1: cannot open shared object file: No such file or directory
+error while loading shared libraries: libfabric.so.1: 
+   cannot open shared object file: No such file or directory
 ```
 
 This particular failure can often be solved by configuring with `--enable-rpath`, which requests GASNet to add the link-time shared library locations to the executable RPATH. Alternatively most of the same solutions suggested for the C++ shared library in [docs/local-gcc](docs/local-gcc) can also be applied to other missing shared libraries.
@@ -675,8 +675,7 @@ Under some circumstances with udp-conduit you might see a runtime error like thi
 ```
 *** FATAL ERROR(Node 0): An active message was returned to sender,
     and trapped by the default returned message handler (handler 0):
-Error Code: ECONGESTION: Congestion at destination endpoint 
-...       
+Error Code: ECONGESTION: Congestion at destination endpoint  
 ```
 
 `ECONGESTION` is the error that indicates a sending process timed out and gave up trying to send a packet to a receiver who never answered. Under default settings, this means the udp-conduit retransmit protocol gave up after around 60 seconds with no network attentiveness at the target process. The most common way this occurs is when the target process is genuinely frozen; generally because the target process is either (1) stuck in a prolonged compute loop with no UPC++ internal progress or communication calls from any thread, or (2) stopped by a debugger.  The other thing we've occasionally seen is some DDoS filters or firewalls will step in and stop delivering UDP traffic after a certain point if it exceeds an activity threshold.
