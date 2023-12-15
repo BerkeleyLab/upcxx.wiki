@@ -21,7 +21,7 @@
     1. PP = patch number, starting at 0 for a "normal" (ie not hotfix) release
     1. PP should be zero for UPCXX_SPEC_VERSION 
 1. Update version info in utils/upcxx-run:load_args()
-1. Update feature macros to match specified value:
+1. Update feature macros to match specified value in spec AND impl:
     1. UPCXX_KIND_CUDA
     1. UPCXX_KIND_HIP
     1. UPCXX_KIND_ZE
