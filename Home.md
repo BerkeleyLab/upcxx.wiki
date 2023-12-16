@@ -4,28 +4,24 @@
 
 A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
-**Nov 12, 2023**: [SC23 Tutorial: Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran](https://go.lbl.gov/sc23)
+**December 15, 2023**: A new UPC++ 2023.9.0 release is now available for download!
 
-* An in-person tutorial held at SC23, on-demand video now available! (registration required)
-
-**March 31, 2023**: A new UPC++ 2023.3.0 release is now available for download!
-
-* Notably adds experimental support for a new `ze_device` memory kind for Intel GPUs using oneAPI Level Zero
+* Notably adds experimental accelerated memory kinds support for Intel GPUs with HPE Slingshot-11
 
 ------------
 
 ### Latest Stable Downloads:
 
-* [**UPC++ Implementation 2023.3.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2023.3.0.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2023.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2023.9.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * **Note:** Usage information for public installs of UPC\+\+ at certain computing centers
-       is available [online](https://upcxx.lbl.gov/wiki/docs/site-docs.md).
+       is available [online](https://upcxx.lbl.gov/site).
      * Includes all of the documentation
      * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
 * [**UPC++ Programmer's Guide**](https://upcxx.lbl.gov/docs/html/guide.html) (online)
      * A gentle introduction to UPC++ with examples and descriptions.
-     * Also available in [PDF format](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2023.3.0.pdf)
-* [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2023.3.0.pdf) (PDF)
+     * Also available in [PDF format](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2023.9.0.pdf)
+* [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2023.9.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 * [**UPC++ Extras**](https://bitbucket.org/berkeleylab/upcxx-extras) (Repo)
      * Optional extensions, including a `dist_array` class template for scalable distributed arrays

@@ -4,9 +4,7 @@
 
 A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
-**Sun Nov 12, 2023**: [SC23 Tutorial: Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran](https://go.lbl.gov/sc23)
-
-* An in-person tutorial to be held at SC23 in Denver, CO
+**December 15, 2023**: A new UPC++ 2023.9.0 release is now available for download!
 
 ## Training Documents
 
