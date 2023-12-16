@@ -33,7 +33,7 @@ A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available!
 
 ### [Publications](../wiki/Publications)
 
-* Includes Pagoda group publications and citation information for the documentation.
+* Includes UPC++ project publications and citation information for the documentation.
 
 ### [Events](../wiki/Events)
 
@@ -111,7 +111,9 @@ Other related software:
 
 ### Acknowledgments:
 
-UPC++ is developed and maintained by the [Pagoda Project](https://go.lbl.gov/pagoda) in the [CLaSS Group](https://go.lbl.gov/class) at Lawrence Berkeley National Laboratory (LBNL), and is funded primarily by the [Exascale Computing Project](https://www.exascaleproject.org/research-project/pagoda-upc-gasnet/) (17-SC-20-SC), a collaborative effort of the U.S. Department of Energy Office of Science and the National Nuclear Security Administration.
+UPC++ is developed and maintained by staff in the [CLaSS Group](https://go.lbl.gov/class) at Lawrence Berkeley National Laboratory (LBNL), 
+funded primarily by the 
+Advanced Scientific Computing Research (ASCR) program of the U.S. Department of Energy's Office of Science.
 
 ### Contact Info
 * [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
