@@ -2,6 +2,13 @@
 
 ![OLCF Summit](../../img/system-summit.jpg)
 
+**
+The UPC++ team does not anticipate having access to Summit in 2024.  
+Consequently, the installs made in December 2023 will not be maintained.  
+Reports regarding the status of UPC++ on Summit may be submitted to the
+issue tracker (see below), but may only result in updates to this page.
+**
+
 This document is a continuous work-in-progress, intended to provide up-to-date
 information on a public install maintained by (or in collaboration with) the
 UPC++ team.  However, systems are constantly changing.  So, please report any
