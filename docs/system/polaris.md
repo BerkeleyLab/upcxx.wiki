@@ -32,8 +32,8 @@ modules will be accessible.  We recommend inclusion of this command in one's
 shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
 
 If not adding the command to one's shell startup files, the `module use ...`
-command will be required once per login shell in which you need a `upcxx`
-environment module.
+command will be required once per login shell or PBS job in which you need
+a `upcxx` environment module.
 
 Environment modules provide two alternative configurations of the UPC++ library:
 
