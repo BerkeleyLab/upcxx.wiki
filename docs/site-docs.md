@@ -31,5 +31,4 @@ centers, and assumes general familiarity with the use of the systems.
 + [OLCF Frontier](system/frontier.md)
 + [OLCF Crusher](system/crusher.md)
 + [ALCF Polaris](system/polaris.md)
-+ [ALCF Theta](system/theta.md)
 + [ALCF Sunspot](system/sunspot.md)
