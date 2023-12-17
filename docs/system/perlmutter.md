@@ -141,9 +141,9 @@ perlmutter$ module load contrib
 perlmutter$ module load upcxx
 
 perlmutter$ upcxx --version
-UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
+UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
-Copyright (c) 2022, The Regents of the University of California,
+Copyright (c) 2023, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 

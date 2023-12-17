@@ -163,7 +163,7 @@ previously, such as in one's shell startup files.
 frontier$ module load upcxx
 
 frontier$ upcxx --version
-UPC++ version 2023.3.0  / gex-2023.3.0-0-g1675232
+UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
 Copyright (c) 2023, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
