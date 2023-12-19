@@ -196,6 +196,45 @@ A `UPCXX` CMake package is provided in the UPC++ install on Frontier, as
 described in [README.md](../../README.md).  Thus with the `upcxx` environment
 module loaded, CMake should "just work".
 
+### Known Issues
+
+#### Correctness problems with intensive communication on HPE Slingshot-11
+
+Currently, there are known issues with the vendor's communications software
+stack below UPC++ and GASNet-EX which may negatively impact certain
+communication-intensive UPC++ applications (e.g. those concurrently sending
+large numbers of RPCs to one or more processes).
+
+Impacts observed have included crashes and hangs of correct UPC++ applications.
+Or course, either of those failure modes can be the result of other issues.  If
+you believe your application is impacted, please follow the steps below.
+
+1.  Try running your application on a system with a network other than
+    Slingshot-11 (but not Slingshot-10 which has a similar, but distinct, issue).
+    If the failures persist, then the problem is not the one described here.
+    You should look for defects in your application, or for other defects in
+    UPC++ or external software.
+2.  If you have observed crashes, but not hangs, then try running your
+    application with `GASNET_OFI_RECEIVE_BUFF_SIZE=recv` in the environment.
+    This disables use of a feature linked to the known source of crashes,
+    but may result in a small reduction in RPC performance.
+3.  If you have observed hangs, then try running your application with
+    all of the following environment variable settings:  
+        `GASNET_OFI_RECEIVE_BUFF_SIZE=recv`  
+        `FI_OFI_RXM_RX_SIZE=8192`  
+        `FI_CXI_DEFAULT_CQ_SIZE=13107200`  
+        `FI_MR_CACHE_MONITOR=memhooks`  
+        `FI_CXI_RX_MATCH_MODE=software`  
+        `FI_CXI_REQ_BUF_MIN_POSTED=10`  
+        `FI_CXI_REQ_BUF_SIZE=25165824`  
+    These settings will have negative impact on both performance and on memory
+    use.  However, in most cases they have been seen to be sufficient to
+    eliminate the problem(s).
+
+If none of the options above resolves crashes or hangs of your
+communication-intensive UPC++ application, you can seek assistance using the
+[issue tracker](https://upcxx-bugs.lbl.gov).
+
 ----
 
 [Information about UPC++ installs on other production systems](../site-docs.md)
