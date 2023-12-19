@@ -38,25 +38,25 @@ a `upcxx` environment module.
 Environment modules provide three alternative configurations of the UPC++ library:
 
   + `upcxx-ze-native`
-    This module include *experimental* "memory kinds" support for Aurora's
-    Intel GPUs, a UPC++ feature that enables communication to/from GPU memory
-    when utilizing `upcxx::device_allocator`.  On Aurora, operations on
-    `ze_device` memory leverage network-direct RDMA.  However, use of this
-    capability is currently in an experimental/prototype status.
-
+    This module includes *experimental* memory kinds support for Aurora's Intel
+    GPUs, a UPC++ feature that enables communication to/from GPU memory via
+    `upcxx::copy` on `upcxx::global_ptr<T, upcxx::ze_device>`.  When using this
+    module, `copy` operations on `ze_device` memory leverage network-direct RDMA
+    ("native" memory kinds).  However, use of this capability is currently in an
+    experimental/prototype status.
   + `upcxx-ze-reference`
-    This module also includes *experimental* "memory kinds" support for
-    Aurora's Intel GPUs.  However, it uses a "reference" implementation in
-    which operations on `ze_device` memory are staged through host memory and
-    *do not* leverage network-direct RDMA.  This will generally result in lower
+    This module also includes *experimental* memory kinds support for Aurora's
+    Intel GPUs.  However, it uses a "reference" implementation in which `copy`
+    operations on `ze_device` memory are staged through host memory and *do not*
+    leverage network-direct RDMA.  This will generally result in lower
     performance than use of `upcxx-ze`, but enables development of applications
     using `ze_device` under conditions where the experimental/prototype support
-    for network-direct RDMA may not be usable.
-
+    for native memory kinds may not be usable.
   + `upcxx`
-    This omits support for `upcxx::device_allocator<upcxx::ze_device>`,
-    resulting in a small potential speed-up for applications which do not
-    require this feature.
+    This module omits support for constructing an active
+    `upcxx::device_allocator<upcxx::ze_device>` object, resulting in a small
+    potential speed-up for applications which do not require a "ZE-aware" build
+    of UPC++.
 
 By default each module above will select the latest recommended version of the
 UPC++ library. One can see the installed versions with a command like `module

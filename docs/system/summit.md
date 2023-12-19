@@ -46,15 +46,17 @@ environment module.
 Environment modules provide two alternative configurations of the UPC++ library:
 
   + `upcxx-cuda`  
-    This module supports "memory kinds", a UPC++ feature that enables
-    communication to/from CUDA memory when utilizing `upcxx::device_allocator`.
-    The default version uses GPUDirect RDMA capabilities of the GPU and NIC on
-    Summit to perform GPU memory transfers at a speed comparable to host
-    memory.  
+    This module supports memory kinds, a UPC++ feature that enables
+    communication to/from GPU memory via `upcxx::copy` on `upcxx::global_ptr<T,
+    memory_kind::cuda_device>`.  When using this module, `copy` operations on
+    `cuda_device` memory leverage GPUDirect RDMA ("native" memory kinds).
     This module supports the `gcc` and `pgi` compiler families.
   + `upcxx`  
-    This module supports the `gcc` and `pgi` compiler families, but lacks
-    support for `upcxx::device_allocator<upcxx::cuda_device>`.
+    This module omits support for constructing an active
+    `upcxx::device_allocator<upcxx::cuda_device>` object, resulting in a small
+    potential speed-up for applications which do not require a "CUDA-aware"
+    build of UPC++.
+    This module supports the `gcc` and `pgi` compiler families.
 
 By default each module above will select the latest recommended version of the
 UPC++ library. One can see the installed versions with a command like `module
