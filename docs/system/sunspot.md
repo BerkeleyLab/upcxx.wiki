@@ -37,7 +37,7 @@ a `upcxx` environment module.
 
 Environment modules provide two alternative configurations of the UPC++ library:
 
-  + `upcxx-ze`
+  + `upcxx-ze-reference`
     This module include *experimental* "memory kinds" support for Sunspot's
     Intel GPUs, a UPC++ feature that enables communication to/from GPU memory
     when utilizing `upcxx::device_allocator`.  On Sunspot, operations on

@@ -37,14 +37,14 @@ a `upcxx` environment module.
 
 Environment modules provide three alternative configurations of the UPC++ library:
 
-  + `upcxx-ze`
+  + `upcxx-ze-native`
     This module include *experimental* "memory kinds" support for Aurora's
     Intel GPUs, a UPC++ feature that enables communication to/from GPU memory
     when utilizing `upcxx::device_allocator`.  On Aurora, operations on
     `ze_device` memory leverage network-direct RDMA.  However, use of this
     capability is currently in an experimental/prototype status.
 
-  + `upcxx-ze-ref`
+  + `upcxx-ze-reference`
     This module also includes *experimental* "memory kinds" support for
     Aurora's Intel GPUs.  However, it uses a "reference" implementation in
     which operations on `ze_device` memory are staged through host memory and
