@@ -32,18 +32,21 @@ modules will be accessible.  We recommend inclusion of this command in one's
 shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
 
 If not adding the command to one's shell startup files, the `module use ...`
-command will be required once per login shell in which you need a `upcxx`
-environment module.
+command will be required once per login shell or PBS job in which you need
+a `upcxx` environment module.
 
 Environment modules provide two alternative configurations of the UPC++ library:
 
   + `upcxx-cuda`  
-    This module supports "memory kinds", a UPC++ feature that enables
-    communication to/from CUDA memory when utilizing `upcxx::device_allocator`.
+    This module supports memory kinds, a UPC++ feature that enables
+    communication to/from GPU memory via `upcxx::copy` on `upcxx::global_ptr<T,
+    memory_kind::cuda_device>`.  When using this module, `copy` operations on
+    `cuda_device` memory leverage GPUDirect RDMA ("native" memory kinds).
   + `upcxx`  
-    This omits support for `upcxx::device_allocator<upcxx::cuda_device>`,
-    resulting in a small potential speed-up for applications which do not
-    require this feature.
+    This module omits support for constructing an active
+    `upcxx::device_allocator<upcxx::cuda_device>` object, resulting in a small
+    potential speed-up for applications which do not require a "CUDA-aware"
+    build of UPC++.
 
 By default each module above will select the latest recommended version of the
 UPC++ library. One can see the installed versions with a command like `module
@@ -107,9 +110,9 @@ polaris$ module use /lus/eagle/projects/CSC250STPM17/polaris/modulefiles
 polaris$ module load upcxx
 
 polaris$ upcxx --version
-UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
+UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
-Copyright (c) 2022, The Regents of the University of California,
+Copyright (c) 2023, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 

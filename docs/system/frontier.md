@@ -40,12 +40,15 @@ environment module.
 Environment modules provide two alternative configurations of the UPC++ library:
 
   + `upcxx-hip`  
-    This module supports "memory kinds", a UPC++ feature that enables
-    communication to/from CUDA memory when utilizing `upcxx::device_allocator`.
+    This module supports memory kinds, a UPC++ feature that enables
+    communication to/from GPU memory via `upcxx::copy` on `upcxx::global_ptr<T,
+    memory_kind::hip_device>`.  When using this module, `copy` operations on
+    `hip_device` memory leverage ROCm RDMA ("native" memory kinds).
   + `upcxx`  
-    This omits support for `upcxx::device_allocator<upcxx::hip>`,
-    resulting in a small potential speed-up for applications which do not
-    require this feature.
+    This module omits support for constructing an active
+    `upcxx::device_allocator<upcxx::hip_device>` object, resulting in a small
+    potential speed-up for applications which do not require a "HIP-aware" build
+    of UPC++.
 
 By default each module above will select the latest recommended version of the
 UPC++ library. One can see the installed versions with a command like `module
@@ -163,7 +166,7 @@ previously, such as in one's shell startup files.
 frontier$ module load upcxx
 
 frontier$ upcxx --version
-UPC++ version 2023.3.0  / gex-2023.3.0-0-g1675232
+UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
 Copyright (c) 2023, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.

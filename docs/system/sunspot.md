@@ -8,26 +8,146 @@ UPC++ team.  However, systems are constantly changing.  So, please report any
 errors or omissions in the [issue tracker](https://upcxx-bugs.lbl.gov).
 
 Typically installs of UPC++ are maintained only for the current default
-versions of the system-provided environment modules such as for oneAPI.
+versions of the system-provided environment modules such as for oneAPI
+and PrgEnv.
 
 This document is not a replacement for the documentation provided by the
 centers, and assumes general familiarity with the use of the system.
 
 ### General
 
-Environment modules for `upcxx` are installed in
-`/lus/gila/projects/CSC250STPM17_CNDA/sunspot/modulefiles`
+Stable installs are available through environment modules.  A wrapper is used
+to transparently dispatch commands such as `upcxx` to an install appropriate to
+the currently loaded `PrgEnv-*` (if any) and compiler (`oneapi`, `gcc`, or
+`cce`) environment modules.
 
-This installation includes experimental support for Intel GPUs using oneAPI
-Level Zero, via the `ze_device` memory kind added in UPC++ 2023.3.0.
+### Environment Modules
 
-Usage is generally similar to the other HPE Cray EX systems in
-[site-docs](../site-docs.md): [Perlmutter](perlmutter.md),
-[Frontier](frontier.md), [Crusher](crusher.md), and
-[Polaris](polaris.md).
-However, there are many differences in the details.
-If you need any additional information regarding use on this early-access
-system, you may [email us](mailto:gasnet-staff@lbl.gov).
+In order to access the UPC++ installation on Sunspot, one must run
+```bash
+$ module use /lus/gila/projects/CSC250STPM17_CNDA/sunspot/modulefiles
+```
+to add a non-default directory to the `MODULEPATH` before the UPC++ environment
+modules will be accessible.  We recommend inclusion of this command in one's
+shell startup files, such as `$HOME/.login` or `$HOME/.bash_profile`.
+
+If not adding the command to one's shell startup files, the `module use ...`
+command will be required once per login shell or PBS job in which you need
+a `upcxx` environment module.
+
+Environment modules provide two alternative configurations of the UPC++ library:
+
+  + `upcxx-ze-reference`
+    This module includes *experimental* memory kinds support for Sunspot's Intel
+    GPUs, a UPC++ feature that enables communication to/from GPU memory via
+    `upcxx::copy` on `upcxx::global_ptr<T, memory_kind::ze_device>`.  Currently,
+    `copy` operations on `ze_device` memory use a "reference" implementation
+    which stages transfers through host memory and does not yet leverage
+    network-direct RDMA.
+  + `upcxx`
+    This module omits support for constructing an active
+    `upcxx::device_allocator<upcxx::ze_device>` object, resulting in a small
+    potential speed-up for applications which do not require a "ZE-aware" build
+    of UPC++.
+
+By default each module above will select the latest recommended version of the
+UPC++ library. One can see the installed versions with a command like `module
+avail upcxx` and optionally explicitly select a particular version with a
+command of the form: `module load upcxx/20XX.YY.ZZ`.
+
+On Sunspot, the UPC++ environment modules select a default network of `ofi`.
+You can optionally specify this explicitly on the compile line with
+`upcxx -network=ofi ...`.
+
+### Caveats
+
+The installs provided on Sunspot for `PrgEnv-cray` and `PrgEnv-gnu` utilize the
+Cray Programming Environment, and the `cc` and `CC` compiler wrappers in
+particular.  It is possible to use `upcxx` (or `CC` and `upcxx-meta`) to link
+code compiled with the "native compliers" such as `g++` and `clang++` (provided
+they match the `PrgEnv-*` module).  However, direct use of the native compilers
+to link UPC++ code is not supported with these installs.
+
+When using the oneAPI compilers of the default Intel "Aurora SDK" environment,
+it is possible to use `upcxx` (or `icpx` with `upcxx-meta`) to link together
+object files created using `upcxx` or `icpx`.  The ability to link UPC++
+applications using the "native" `icpx` differs from the case when using
+`PrgEnv-cray` or `PrgEnv-gnu`.
+
+### Job launch
+
+The `upcxx-run` utility provided with UPC++ is a relatively simple wrapper,
+which in the case of Sunspot uses `aprun`.  To have full control over process
+placement, thread pinning and GPU allocation, users are advised to consider
+launching their UPC++ applications directly with `aprun`.  However, one should
+do so only with the `upcxx` or `upcxx-ze` environment module loaded to ensure
+the appropriate environment variable settings.
+
+If you would normally have passed `-shared-heap` to `upcxx-run`, then it is
+particularly important that both `UPCXX_SHARED_HEAP_SIZE` and
+`GASNET_MAX_SEGSIZE` be set accordingly.  The values of those and other
+potentially relevant environment variables set (or inherited) by `upcxx-run`
+can be listed by adding `-show` to your `upcxx-run` command (which will print
+useful information but not run anything).
+Additional information is available in the
+[Advanced Job Launch](https://upcxx.lbl.gov/docs/html/guide.html#advanced-job-launch)
+chapter of the UPC++ v1.0 Programmer's Guide.
+
+### Single-node runs
+
+On a system like Sunspot, there are multiple complications related to launch
+of executables compiled for `-network=smp` such that no use of `aprun` (or
+simple wrappers around it) can provide a satisfactory solution in general.
+Therefore, we recommend that for single-node (shared memory) application runs
+on Sunspot, one should compile for the default network (ofi).  It is also
+acceptable to use `-network=mpi`, such as may be required for some hybrid
+applications (UPC++ and MPI in the same executable).  However, note that in
+multi-node runs `-network=mpi` imposes a significant performance penalty.
+
+### Batch jobs
+
+By default, PBS jobs (both batch and interactive) do *not* inherit the
+necessary settings from the submit-time environment, meaning both the `module
+use ...` and `module load upcxx` may be required in batch jobs which use
+`upcxx-run`.  This is shown in the example below.
+
+### Interactive example:  
+```bash
+uan-0002$ module use /lus/gila/projects/CSC250STPM17_CNDA/sunspot/modulefiles
+
+uan-0002$ module load upcxx
+
+uan-0002$ upcxx --version
+UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
+Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
+Copyright (c) 2023, The Regents of the University of California,
+through Lawrence Berkeley National Laboratory.
+https://upcxx.lbl.gov
+
+g++ (GCC) 11.2.0 20210728 (Cray Inc.)
+Copyright (C) 2021 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+uan-0002$ upcxx -O hello-world.cpp -o hello-world.x
+
+uan-0002$ qsub -l walltime=10:00,filesystems=home -A ... -l select=2:system=sunspot -I
+
+x1922c3s0b0n0$ module use /lus/gila/projects/CSC250STPM17_CNDA/sunspot/modulefiles
+x1922c3s0b0n0$ module load upcxx
+
+x1922c3s0b0n0$ upcxx-run -n 4 -N 2 ./hello-world.x
+Hello world from process 0 out of 4 processes
+Hello world from process 1 out of 4 processes
+Hello world from process 2 out of 4 processes
+Hello world from process 3 out of 4 processes
+```
+
+### CMake
+
+A `UPCXX` CMake package is provided in the UPC++ install on Sunspot, as
+described in [README.md](../../README.md).  Thus with the `upcxx` environment
+module loaded, CMake should "just work".
 
 ----
 

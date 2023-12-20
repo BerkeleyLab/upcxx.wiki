@@ -2,6 +2,13 @@
 
 ![OLCF Summit](../../img/system-summit.jpg)
 
+**
+The UPC++ team does not anticipate having access to Summit in 2024.  
+Consequently, the installs made in December 2023 will not be maintained.  
+Reports regarding the status of UPC++ on Summit may be submitted to the
+issue tracker (see below), but may only result in updates to this page.
+**
+
 This document is a continuous work-in-progress, intended to provide up-to-date
 information on a public install maintained by (or in collaboration with) the
 UPC++ team.  However, systems are constantly changing.  So, please report any
@@ -39,15 +46,17 @@ environment module.
 Environment modules provide two alternative configurations of the UPC++ library:
 
   + `upcxx-cuda`  
-    This module supports "memory kinds", a UPC++ feature that enables
-    communication to/from CUDA memory when utilizing `upcxx::device_allocator`.
-    The default version uses GPUDirect RDMA capabilities of the GPU and NIC on
-    Summit to perform GPU memory transfers at a speed comparable to host
-    memory.  
+    This module supports memory kinds, a UPC++ feature that enables
+    communication to/from GPU memory via `upcxx::copy` on `upcxx::global_ptr<T,
+    memory_kind::cuda_device>`.  When using this module, `copy` operations on
+    `cuda_device` memory leverage GPUDirect RDMA ("native" memory kinds).
     This module supports the `gcc` and `pgi` compiler families.
   + `upcxx`  
-    This module supports the `gcc` and `pgi` compiler families, but lacks
-    support for `upcxx::device_allocator<upcxx::cuda_device>`.
+    This module omits support for constructing an active
+    `upcxx::device_allocator<upcxx::cuda_device>` object, resulting in a small
+    potential speed-up for applications which do not require a "CUDA-aware"
+    build of UPC++.
+    This module supports the `gcc` and `pgi` compiler families.
 
 By default each module above will select the latest recommended version of the
 UPC++ library. One can see the installed versions with a command like `module
@@ -272,9 +281,9 @@ summit$ module load gcc   # since default `xl` is not supported
 summit$ module load upcxx-cuda
 
 summit$ upcxx -V
-UPC++ version 2022.9.0  / gex-2022.9.0-0-gc2b830e
+UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
-Copyright (c) 2022, The Regents of the University of California,
+Copyright (c) 2023, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
