@@ -36,6 +36,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/dzakr2>
 * <https://go.lbl.gov/erich-strohmaier>
 * <https://go.lbl.gov/exabiome>
+* <https://go.lbl.gov/fortran>
 * <https://go.lbl.gov/fortran-2018>
 * <https://go.lbl.gov/flang-new-experimental>
 * <https://go.lbl.gov/flang-testing>
@@ -46,6 +47,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/gasnet-2022_3_0>
 * <https://go.lbl.gov/gasnet-2022_9_0>
 * <https://go.lbl.gov/gasnet-2023_3_0>
+* <https://go.lbl.gov/gasnet-2023_9_0>
 * <https://go.lbl.gov/gasnet-bugs>
 * <https://go.lbl.gov/gasnet-zoom>
 * <https://go.lbl.gov/hipmer>
@@ -76,6 +78,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/paw22>
 * <https://go.lbl.gov/paw23>
 * <https://go.lbl.gov/paw24>
+* <https://go.lbl.gov/prif>
 * <https://go.lbl.gov/rambutan>
 * <https://go.lbl.gov/sc20>
 * <https://go.lbl.gov/sc21>
@@ -85,6 +88,9 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/pagoda-sc22-roundtable>
 * <https://go.lbl.gov/sc23>
 * <https://go.lbl.gov/sc23-slack>
+* <https://go.lbl.gov/sc23-repo>
+* <https://go.lbl.gov/sc23.zip>
+* <https://go.lbl.gov/sc23.tar.gz>
 * <https://go.lbl.gov/sc24>
 * <https://go.lbl.gov/sc25>
 * <https://go.lbl.gov/steven-hofmeyr>
@@ -98,6 +104,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/upcxx-2022_3_0>
 * <https://go.lbl.gov/upcxx-2022_9_0>
 * <https://go.lbl.gov/upcxx-2023_3_0>
+* <https://go.lbl.gov/upcxx-2023_9_0>
 * <https://go.lbl.gov/upcxx-bof23>
 * <https://go.lbl.gov/upcxx-bugs>
 * <https://go.lbl.gov/upcxx-legacy-pubs>
