@@ -25,7 +25,7 @@ the currently loaded `PrgEnv-*` (if any) and compiler (`oneapi`, `gcc`, or
 
 In order to access the UPC++ installation on Aurora, one must run
 ```bash
-$ module use /lus/gecko/projects/CSC250STPM17_CNDA/aurora/modulefiles
+$ module use /lus/flare/projects/CSC250STPM17_CNDA/aurora/modulefiles
 ```
 to add a non-default directory to the `MODULEPATH` before the UPC++ environment
 modules will be accessible.  We recommend inclusion of this command in one's
@@ -121,7 +121,7 @@ use ...` and `module load upcxx` may be required in batch jobs which use
 
 ### Interactive example:  
 ```bash
-aurora-uan-0010$ module use /lus/gecko/projects/CSC250STPM17_CNDA/aurora/modulefiles
+aurora-uan-0010$ module use /lus/flare/projects/CSC250STPM17_CNDA/aurora/modulefiles
 
 aurora-uan-0010$ module load upcxx
 
@@ -141,7 +141,7 @@ aurora-uan-0010$ upcxx -O hello-world.cpp -o hello-world.x
 
 aurora-uan-0010$ qsub -l walltime=10:00,filesystems=home -A ... -l select=2 -I
 
-x4204c0s5b0n0$ module use /lus/gecko/projects/CSC250STPM17_CNDA/aurora/modulefiles
+x4204c0s5b0n0$ module use /lus/flare/projects/CSC250STPM17_CNDA/aurora/modulefiles
 x4204c0s5b0n0$ module load upcxx
 
 x4204c0s5b0n0$ upcxx-run -n 4 -N 2 ./hello-world.x
