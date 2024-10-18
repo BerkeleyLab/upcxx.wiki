@@ -176,6 +176,11 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 
 # UPC++ v1.0 Application Partners: Publications and Presentations #
 
+* Kirtus Leyba, Steven Hofmeyr, Stephanie Forrest, Judy Cannon, and Melanie Moses.    
+"[**SIMCoV-GPU: Accelerating an Agent-Based Model for Exascale**](https://doi.org/10.1145/3625549.3658692)",    
+In Proceedings of the [International Symposium on High-Performance Parallel and Distributed Computing (HPDC '24)](https://www.hpdc.org/2024/program.html).    
+https://doi.org/10.1145/3625549.3658692
+
 * Julian Bellavita, Mathias Jacquelin, Esmond G. Ng, Dan Bonachea, Johnny Corbino, Paul H. Hargrove.     
 "[**symPACK: A GPU-Capable Fan-Out Sparse Cholesky Solver**](pubs/PAW-ATM23_symPACK-author.pdf)",     
 In *[2023 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'23)](https://go.lbl.gov/paw-atm23)*.   
