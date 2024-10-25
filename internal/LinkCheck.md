@@ -65,7 +65,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/matcha>
 * <https://go.lbl.gov/nexport>
 * <https://go.lbl.gov/pagoda>
-* <https://go.lbl.gov/pagoda-partner>
+* <https://go.lbl.gov/pagoda-partners>
 * <https://go.lbl.gov/pagoda-zoom>
 * <https://go.lbl.gov/paradise>
 * <https://go.lbl.gov/paul-hargrove>
