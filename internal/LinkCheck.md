@@ -8,9 +8,11 @@ This page exists to hold a list of links for regular scanning by our link checki
 
 **Please keep this list sorted alphabetically for ease of audit**
 
+* <https://go.lbl.gov/alt.fortran>
 * <https://go.lbl.gov/amcr>
 * <https://go.lbl.gov/amcrd>
 * <https://go.lbl.gov/amcrd-pubs>
+* <https://go.lbl.gov/assert>
 * <https://go.lbl.gov/berkeley-llvm>
 * <https://go.lbl.gov/blcr>
 * <https://go.lbl.gov/bonachea>
@@ -33,14 +35,17 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/dan.bonachea>
 * <https://go.lbl.gov/dobonachea>
 * <https://go.lbl.gov/devastator>
+* <https://go.lbl.gov/devastator-paper>
 * <https://go.lbl.gov/dzakr2>
 * <https://go.lbl.gov/erich-strohmaier>
 * <https://go.lbl.gov/exabiome>
+* <https://go.lbl.gov/fiats>
 * <https://go.lbl.gov/fortran>
 * <https://go.lbl.gov/fortran-2018>
 * <https://go.lbl.gov/flang-new-experimental>
 * <https://go.lbl.gov/flang-testing>
 * <https://go.lbl.gov/flexflow>
+* <https://go.lbl.gov/fortran-2023>
 * <https://go.lbl.gov/gasnet>
 * <https://go.lbl.gov/gasnet20>
 * <https://go.lbl.gov/gasnet-2021_9_0>
@@ -51,10 +56,16 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/gasnet-bugs>
 * <https://go.lbl.gov/gasnet-zoom>
 * <https://go.lbl.gov/hipmer>
+* <https://go.lbl.gov/icar>
+* <https://go.lbl.gov/inference-engine>
+* <https://go.lbl.gov/iso_fortran_binding_m>
 * <https://go.lbl.gov/johnny-corbino>
+* <https://go.lbl.gov/julienne>
 * <https://go.lbl.gov/katherine-yelick>
 * <https://go.lbl.gov/matcha>
+* <https://go.lbl.gov/nexport>
 * <https://go.lbl.gov/pagoda>
+* <https://go.lbl.gov/pagoda-partner>
 * <https://go.lbl.gov/pagoda-zoom>
 * <https://go.lbl.gov/paradise>
 * <https://go.lbl.gov/paul-hargrove>
@@ -91,7 +102,6 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/sc23-repo>
 * <https://go.lbl.gov/sc23.zip>
 * <https://go.lbl.gov/sc23.tar.gz>
-* <https://go.lbl.gov/sc24>
 * <https://go.lbl.gov/sc25>
 * <https://go.lbl.gov/steven-hofmeyr>
 * <https://go.lbl.gov/sympack>
