@@ -199,7 +199,7 @@ In *[2022 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-AT
 https://doi.org/10.1109/PAW-ATM56565.2022.00009
 
 * B. B. Fraguela, D. Andrade.    
-"[**The new UPC++ DepSpawn high performance library for data-flow computing with hybrid parallelism**](https://gac.udc.es/~basilio/papers/Fraguela22-UPCxxDepSpawn.pdf)".    
+"[**The new UPC++ DepSpawn high performance library for data-flow computing with hybrid parallelism**](https://www.iccs-meeting.org/archive/iccs2022/papers/133500752.pdf)".    
 International Conference on Computational Science (ICCS 2022).
 Lecture Notes in Computer Science vol. 13350. pp. 761–774, June 2022.     
 http://doi.org/10.1007/978-3-031-08751-6_55
