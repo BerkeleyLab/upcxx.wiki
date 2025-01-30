@@ -30,12 +30,12 @@ Copyright (C) 1985-2017 Intel Corporation.  All rights reserved.
 ```
 
 
-## NERSC Cori (GPU nodes)
+## NERSC Cori (GPU nodes, decommissioned Mar 2023)
 
 Some (not all) NERSC users have access to a set of multi-GPU nodes operated
 within the Cori infrastructure.  They are NOT Cray XC nodes, and use InfiniBand
 for communication.  More info on the hardware and software is available
-[here](https://docs-dev.nersc.gov/cgpu/).  Some of the usage instructions are
+[here](https://web.archive.org/web/20230329172855/https://docs-dev.nersc.gov/cgpu/).  Some of the usage instructions are
 applied in the example, below.
 
 There are stable installs and nightly builds for Intel and GNU compilers.  These
