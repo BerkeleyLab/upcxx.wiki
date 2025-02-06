@@ -1,4 +1,4 @@
-# Using UPC++ on OLCF Summit
+# Using UPC++ on OLCF Summit (system retired Nov 2024)
 
 ![OLCF Summit](../../img/system-summit.jpg)
 
@@ -196,7 +196,7 @@ So, use of the `--by-*` options may interact in undesired ways with explicit
 use of those options and with any options documented as conflicting with them.
 
 To become familiar with use of `jsrun` on Summit, you should read the
-[Summit User Guide](https://docs.olcf.ornl.gov/systems/summit_user_guide.html).
+[Summit User Guide](https://web.archive.org/web/20240926180051/https://docs.olcf.ornl.gov/systems/summit_user_guide.html).
 Other than `--help`, which `upcxx-jsrun` acts on alone, all `jsrun` options
 are available via `upcxx-jsrun` with the caveats noted above.
 
@@ -336,7 +336,7 @@ upcxx-cuda` will show what it sets).
 
 ![OLCF Summit Node Architecture](../../img/summit-node-architecture.jpg)
 > Node Architecture of OLCF Summit, highlighting component connections    
-> Image credit: [OLCF Summit User Guide](https://docs.olcf.ornl.gov/systems/summit_user_guide.html)
+> Image credit: [OLCF Summit User Guide](https://web.archive.org/web/20240926180051/https://docs.olcf.ornl.gov/systems/summit_user_guide.html)
 
 Each Summit compute node has two CPU sockets, each with its own I/O bus.  Each
 I/O bus has a connection to the single InfiniBand Host Channel Adapter (HCA).
