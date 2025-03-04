@@ -29,7 +29,6 @@ centers, and assumes general familiarity with the use of the systems.
 + [NERSC Perlmutter](system/perlmutter.md)
 + [OLCF Summit](system/summit.md)
 + [OLCF Frontier](system/frontier.md)
-+ [OLCF Crusher](system/crusher.md)
 + [ALCF Polaris](system/polaris.md)
 + [ALCF Aurora](system/aurora.md)
 + [ALCF Sunspot](system/sunspot.md)
