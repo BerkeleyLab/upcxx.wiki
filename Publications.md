@@ -23,6 +23,11 @@ https://doi.org/10.25344/S4P01J
 
 ## UPC++ Other Publications
 
+* Paul H. Hargrove, Dan Bonachea.    
+"[**Investigation into the Performance Benefits of Exposing Network Backpressure in UPC++ and GASNet-EX**](https://doi.org/10.25344/S4088R)",     
+Lawrence Berkeley National Laboratory Technical Report (LBNL-2001668), May 2025.     
+https://doi.org/10.25344/S4088R
+
 * Dan Bonachea, Amir Kamil.  
 "[**Optimization of Asynchronous Communication Operations through Eager Notifications**](pubs/PAW-ATM21-upcxx-eager.pdf)",  
 In *[2021 IEEE/ACM Parallel Applications Workshop, Alternatives To MPI+X (PAW-ATM'21)](https://go.lbl.gov/paw-atm21)*, St. Louis, MO, Nov 2021. 10 pages.   
