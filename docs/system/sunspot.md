@@ -1,4 +1,4 @@
-# Using UPC++ on ALCF Sunspot
+# Using UPC++ on ALCF Sunspot (system retired Feb 2025)
 
 ![ALCF Sunspot](../../img/system-sunspot.jpg)
 
