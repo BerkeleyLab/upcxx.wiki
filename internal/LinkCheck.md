@@ -20,6 +20,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/caf-pri>
 * <https://go.lbl.gov/cafpri>
 * <https://go.lbl.gov/caffeine>
+* <https://go.lbl.gov/caffeine-highlight-2025>
 * <https://go.lbl.gov/class>
 * <https://go.lbl.gov/costin-iancu>
 * <https://go.lbl.gov/crd>
@@ -40,6 +41,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/erich-strohmaier>
 * <https://go.lbl.gov/exabiome>
 * <https://go.lbl.gov/fiats>
+* <https://go.lbl.gov/fiats-highlight-2025>
 * <https://go.lbl.gov/fortran>
 * <https://go.lbl.gov/fortran-2018>
 * <https://go.lbl.gov/flang-new-experimental>
@@ -61,6 +63,7 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/iso_fortran_binding_m>
 * <https://go.lbl.gov/johnny-corbino>
 * <https://go.lbl.gov/julienne>
+* <https://go.lbl.gov/julienne-highlight-2025>
 * <https://go.lbl.gov/katherine-yelick>
 * <https://go.lbl.gov/matcha>
 * <https://go.lbl.gov/nexport>
