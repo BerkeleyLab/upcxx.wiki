@@ -1,4 +1,4 @@
-# Using UPC++ on ALCF Polaris
+# Using UPC++ on ALCF Polaris (UPC++ installs retired Sep 2025)
 
 ![ALCF Polaris](../../img/system-polaris.jpg)
 

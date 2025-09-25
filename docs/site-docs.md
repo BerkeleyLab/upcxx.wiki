@@ -29,6 +29,6 @@ centers, and assumes general familiarity with the use of the systems.
 + [NERSC Perlmutter](system/perlmutter.md)
 + [OLCF Summit (retired)](system/summit.md)
 + [OLCF Frontier](system/frontier.md)
-+ [ALCF Polaris](system/polaris.md)
++ [ALCF Polaris (retired)](system/polaris.md)
 + [ALCF Aurora](system/aurora.md)
 + [ALCF Sunspot (retired)](system/sunspot.md)
