@@ -286,6 +286,16 @@ These same benefits also apply to `upcxx::copy` when applied to host memory, or 
 
 ---
 
+### Does `upcxx::copy` with host memory kind arguments match the performance of analogous calls to `upcxx::rput` or `upcxx::rget`?
+
+Yes.
+
+Very early versions of `upcxx::copy` on host memory had a performance penalty relative to `upcxx::{rput,rget}`. However since version 2021.9.0, `upcxx::copy` has been fully specialized for arguments with host memory kind. When the memory kinds are statically host, this specialization happens at compile-time and it internally calls `rput` or `rget`, so performance should be identical. If the arguments to `upcxx::copy` have `memory_kind::any`, then there's one runtime branch to check the dynamic kind, followed by a call to `rput` or `rget` as appropriate for host-memory arguments.
+
+So you should confidently use `upcxx::copy` anywhere a device argument is possible and trust it to provide the most efficient RMA mechanism available.
+
+---
+
 ### Are data transfers still one-sided when using RMA with remote completion?
 
 Yes, with a caveat. UPC++ allows RMA transfers (`rput` and `copy`) to request target-side remote completion notification, sometimes known as "signaling put". This feature is described in [the guide section on Remote Completions](https://upcxx.lbl.gov/docs/html/guide.html#remote-completions).
