@@ -11,7 +11,10 @@
          1. dev-check all the c++ standard groups for 14, 17, 20, 23
     1. Any test failures should have corresponding triaged issues, with workarounds whenever possible
 1. Valgrind check for memory leaks in GPU tests on dirac CX5: (not covered by GitLab)
-    * `configure --enable-valgrind --enable-cuda --enable-hip --with-hip-home=/opt/rocm --with-hip-platform=nvidia ` 
+    * `module purge`
+    * `module load cuda valgrind gcc/11.4.0`
+    * `configure --enable-valgrind --enable-cuda`
+    * `make -j16 all`
     * `env UPCXX_VERBOSE=1 UPCXX_OVERSUBSCRIBED=1 OMP_NUM_THREADS=1 TEST_ARGS_PERSONA_EXAMPLE=100 make -j16 dev-check-debug NETWORKS=smp RUN_WRAPPER='timeout -k 15m 10m $(VALGRIND_WRAPPER)' NO_TESTS=neg-`
    * Any leaks should be triaged and fixed or annotated as known issues. Currently includes:
          1. `test-issue478-*`: Issue #536 
