@@ -8,7 +8,7 @@
               1. `--disable-ccs-rpc`
               1. `--enable-discontig-ranks`
          1. dev-check all the "exhaustive" compiler groupings, to maximize compiler version coverage
-         1. dev-check all the c++ standard groups for 14, 17, 20, 23
+         1. dev-check all the "std-cxxNN" groups
     1. Any test failures should have corresponding triaged issues, with workarounds whenever possible
 1. Valgrind check for memory leaks in GPU tests on dirac CX5: (not covered by GitLab)
     * `module purge`
