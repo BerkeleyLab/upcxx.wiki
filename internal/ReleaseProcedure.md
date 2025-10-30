@@ -32,7 +32,7 @@
 1. Update ChangeLog 
     1. Review list of commits looking for any user-facing bug-fixes, improvements or breaking changes not represented
     1. Sort issue list by issue number
-    1. Ensure that document links for older release sections are updated
+    1. If needed, update spec links for past release sections.  Specifically, if `docs/spec.pdf` is being updated for this release, then older "conforms to" sections need to change to point to versioned PDFs in bitbucket `downloads/`.
     1. Insert excerpt of recent GASNet-EX improvements impacting UPC++
 1. Update configure default URL to point at EX release tarball. This should look like: 
      `https://gasnet.lbl.gov/EX/GASNet-YYYY.M.P.tar.gz`    
