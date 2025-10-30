@@ -13,7 +13,7 @@ A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available!
      * **Note:** Usage information for public installs of UPC\+\+ at certain computing centers
        is available [online](https://upcxx.lbl.gov/site).
      * Includes all of the documentation
-     * See [README.md](../wiki/README), [ChangeLog.md](../wiki/ChangeLog), and [INSTALL.md](../wiki/INSTALL) 
+     * See [README.md](README), [ChangeLog.md](ChangeLog), and [INSTALL.md](INSTALL) 
 * [**UPC++ Programmer's Guide**](https://upcxx.lbl.gov/docs/html/guide.html) (online)
      * A gentle introduction to UPC++ with examples and descriptions.
      * Also available in [PDF format](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2023.9.0.pdf)
@@ -23,19 +23,19 @@ A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available!
      * Optional extensions, including a `dist_array` class template for scalable distributed arrays
      * Extended example codes and tutorial materials
 
-### [Training Materials](../wiki/Training)
+### [Training Materials](Training)
 
 * Learning to use the library
 
-### [Publications](../wiki/Publications)
+### [Publications](Publications)
 
 * Includes UPC++ project publications and citation information for the documentation.
 
-### [Events](../wiki/Events)
+### [Events](Events)
 
 * Upcoming and past training events for UPC++, and an archive of prior releases.
 
-### [User Testimonials](../wiki/Testimonials)
+### [User Testimonials](Testimonials)
 
 * See what real users have to say about UPC++!
 
@@ -78,7 +78,7 @@ UPC++ exposes a PGAS memory model, including one-sided communication (RMA and RP
 
 * **Progress guarantees**. Because UPC++ has no internal service threads, the library makes progress only when a core enters an active UPC++ call.  However, the "persona" concept makes writing progress threads simple.
 
-A [comparison to the feature set of UPC++ v0.1](../wiki/VS01) is also available.
+A [comparison to the feature set of UPC++ v0.1](VS01) is also available.
 
 ### Related Links:
 
