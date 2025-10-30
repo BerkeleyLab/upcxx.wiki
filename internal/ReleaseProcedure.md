@@ -4,7 +4,7 @@
     1. Manually run the following non-standard GitLab experiments:
          1. Single-rank `CI_RANKS=1`
          1. Any high-risk non-default configure options not covered in GitLab, eg
-              1. Previous GASNet release: `--with-gasnet=https://bitbucket.org/berkeleylab/gasnet/get/master.tar.gz`
+              1. GASNet release used in previous UPC++ release: `--with-gasnet=https://bitbucket.org/berkeleylab/gasnet/downloads/GASNet-YYYY.M.P.tar.gz`
               1. `--disable-ccs-rpc`
               1. `--enable-discontig-ranks`
          1. dev-check all the "exhaustive" compiler groupings, to maximize compiler version coverage
