@@ -4,11 +4,13 @@
 
 A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
+**October 31, 2025**: A new UPC++ 2025.10.0 release is now available for download!
+
 ------------
 
 ### Latest Stable Downloads:
 
-* [**UPC++ Implementation 2023.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2023.9.0.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2025.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2025.10.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * **Note:** Usage information for public installs of UPC\+\+ at certain computing centers
        is available [online](https://upcxx.lbl.gov/site).
