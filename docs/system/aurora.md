@@ -115,10 +115,11 @@ Copyright (c) 2023, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
-g++ (GCC) 11.2.0 20210728 (Cray Inc.)
-Copyright (C) 2021 Free Software Foundation, Inc.
-This is free software; see the source for copying conditions.  There is NO
-warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+Intel(R) oneAPI DPC++/C++ Compiler 2025.2.0 (2025.2.0.20250605)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /opt/aurora/25.190.0/oneapi/compiler/2025.2/bin/compiler
+Configuration file: /opt/aurora/25.190.0/oneapi/compiler/2025.2/bin/compiler/../icpx.cfg
 
 aurora-uan-0010$ upcxx -O hello-world.cpp -o hello-world.x
 
