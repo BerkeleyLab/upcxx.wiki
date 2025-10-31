@@ -8,8 +8,7 @@ UPC++ team.  However, systems are constantly changing.  So, please report any
 errors or omissions in the [issue tracker](https://upcxx-bugs.lbl.gov).
 
 Typically installs of UPC++ are maintained only for the current default
-versions of the system-provided environment modules such as for oneAPI
-and PrgEnv.
+versions of the system-provided environment modules such as for oneAPI.
 
 This document is not a replacement for the documentation provided by the
 centers, and assumes general familiarity with the use of the system.
@@ -18,8 +17,7 @@ centers, and assumes general familiarity with the use of the system.
 
 Stable installs are available through environment modules.  A wrapper is used
 to transparently dispatch commands such as `upcxx` to an install appropriate to
-the currently loaded `PrgEnv-*` (if any) and compiler (`oneapi`, `gcc`, or
-`cce`) environment modules.
+the currently loaded compiler (e.g. `oneapi`) environment module(s).
 
 ### Environment Modules
 
@@ -66,21 +64,6 @@ command of the form: `module load upcxx/20XX.YY.ZZ`.
 On Aurora, the UPC++ environment modules select a default network of `ofi`.
 You can optionally specify this explicitly on the compile line with
 `upcxx -network=ofi ...`.
-
-### Caveats
-
-The installs provided on Aurora for `PrgEnv-cray` and `PrgEnv-gnu` utilize the
-Cray Programming Environment, and the `cc` and `CC` compiler wrappers in
-particular.  It is possible to use `upcxx` (or `CC` and `upcxx-meta`) to link
-code compiled with the "native compliers" such as `g++` and `clang++` (provided
-they match the `PrgEnv-*` module).  However, direct use of the native compilers
-to link UPC++ code is not supported with these installs.
-
-When using the oneAPI compilers of the default Intel "Aurora SDK" environment,
-it is possible to use `upcxx` (or `icpx` with `upcxx-meta`) to link together
-object files created using `upcxx` or `icpx`.  The ability to link UPC++
-applications using the "native" `icpx` differs from the case when using
-`PrgEnv-cray` or `PrgEnv-gnu`.
 
 ### Job launch
 
