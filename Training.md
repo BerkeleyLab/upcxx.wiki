@@ -4,7 +4,7 @@
 
 A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
 
-**December 15, 2023**: A new UPC++ 2023.9.0 release is now available for download!
+**October 31, 2025**: A new UPC++ 2025.10.0 release is now available for download!
 
 ## Training Documents
 
