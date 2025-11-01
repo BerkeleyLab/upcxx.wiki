@@ -412,7 +412,7 @@ For details on `upcxx`, see [the guide section on Compiling UPC++ Programs](http
 For CMake projects, a UPCXX CMake package is provided in the installation directory. To use it in a CMake project, append the UPC++ installation directory to the `CMAKE_PREFIX_PATH` variable (`cmake ... -DCMAKE_PREFIX_PATH=/path/to/upcxx/install/prefix ...`), then use `find_package(UPCXX)` in the
 CMakeLists.txt file of the project.
 
-Some advanced use cases (notably when composing a hybrid of UPC++ with certain other parallel programming models) might require more manual control of the underlying compiler commands. For those use cases there is also a `upcxx-meta` script that directly supplies the relevant compiler flags, analogously to the `pkg-config` tool. For details on `upcxx-meta`, see [the README section](https://bitbucket.org/berkeleylab/upcxx/wiki/README#markdown-header-compiling-against-upc4343-in-makefiles).
+Some advanced use cases (notably when composing a hybrid of UPC++ with certain other parallel programming models) might require more manual control of the underlying compiler commands. For those use cases there is also a `upcxx-meta` script that directly supplies the relevant compiler flags, analogously to the `pkg-config` tool. For details on `upcxx-meta`, see [the README section](https://bitbucket.org/berkeleylab/upcxx/wiki/README#markdown-header-compiling-against-upc-in-makefiles).
 
 ---
 
@@ -663,7 +663,6 @@ The [GASNet website](https://gasnet.lbl.gov/) includes links to documentation re
 1. The [GASNet README](https://gasnet.lbl.gov/dist-ex/README) provides detailed information on running jobs using GASNet (every UPC++ program is also a GASNet program). This notably includes documentation on environment variables that influence the operation of UPC++/GASNet jobs.
 2. The [GASNet ChangeLog](https://gasnet.lbl.gov/dist-ex/ChangeLog) documents detailed changes deployed at the network level in each release (GASNet-EX releases are often synchronized with UPC++ releases).
 3. GASNet conduit READMEs provide detailed network-specific documentation regarding UPC++ jobs using that particular network backend. These notably include network-specific environment variables that influence the operation of UPC++/GASNet jobs.  For example:
-    * [aries-conduit README](https://gasnet.lbl.gov/dist-ex/aries-conduit/README)
     * [ibv-conduit README](https://gasnet.lbl.gov/dist-ex/ibv-conduit/README)
     * [ofi-conduit README](https://gasnet.lbl.gov/dist-ex/ofi-conduit/README)
     * [smp-conduit README](https://gasnet.lbl.gov/dist-ex/smp-conduit/README)
