@@ -82,8 +82,8 @@
     1. Extract the packaged git hash:    
     `gzip -cd upcxx-2017.9.0.tar.gz | git get-tar-commit-id`
     1. Validate the git hash matches the tip of master holding the release tag.
-    1. Unpack the tarball and inspect the contents of README.md and src/version.hpp for correct versioning.
-1. Advance patch version number on develop branch in src/version.hpp  
+    1. Unpack the tarball and inspect the contents of src/version.hpp and utils/upcxx-run:load_args() for correct versioning.
+1. Advance patch version number on develop branch in src/version.hpp and utils/upcxx-run:load_args()
 1. Change configure URL back to `https://gasnet-bugs.lbl.gov/nightly/unlisted/GASNet-stable.tar.gz` on develop 
 1. Tag the develop branch to match the new content of src/version.hpp  
     `git tag -a -m 'tagging YYYY.M.P for development' upcxx-YYYY.M.P develop`  
@@ -101,7 +101,8 @@
     wiki/pubs/*.pdf  
 1. ~~~Update the [GASNet-EX version table](http://upcxx.lbl.gov/wiki/GASNet-EX%20Version%20Table) in the wiki~~~
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
-1. Update NEWS and Download sections of wiki/Home.md with info on the new release download including links, moving old links to a new line in the Previous Releases section
+1. Update NEWS and Download sections of wiki/Home.md with info on the new release download, including links
+1. Update NEWS and Previous Releases sections of wiki/Events.md, with info on the new and previous releases, respectively
 1. Run the script `wiki/internal/import-release.sh` to import the documentation from the release, overwriting the corresponding files in the working copy.
     1. `git add` any new documents and remove any obsolete ones
     1. Audit the changes before committing to look for information loss.
@@ -118,10 +119,10 @@
 1. Send the announcement
     To: upcxx@googlegroups.com, upcxx-announce@lbl.gov
     Bcc: pagoda@lbl.gov
-    Reply-to: pagoda@lbl.gov
+    Reply-to: gasnet-staff@lbl.gov
 1. Ask Dan or Paul to update the [SourceForge download mirror](https://sourceforge.net/projects/gasnet/files/UPC%2B%2B/)
-1. Bug Paul to install on NERSC, Summit, Dirac, Kotten, etc. ...
-1. Email Todd Gamblin and Sameer Shende to request the release cutoff dates for the next Spack + E4S releases
+1. Bug Paul to install on systems at NERSC, OLCF, ALCF and on local systems
+1. Bug Dan to update the UPC++ Spack package
 1. Update this list
 
 Post-release management goop  
