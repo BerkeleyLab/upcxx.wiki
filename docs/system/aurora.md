@@ -109,9 +109,9 @@ aurora-uan-0010$ module use /lus/flare/projects/CSC250STPM17_CNDA/aurora/modulef
 aurora-uan-0010$ module load upcxx
 
 aurora-uan-0010$ upcxx --version
-UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
+UPC++ version 2025.10.0  / gex-2025.8.0-0-ge3628f258
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
-Copyright (c) 2023, The Regents of the University of California,
+Copyright (c) 2025, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 

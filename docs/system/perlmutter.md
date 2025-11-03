@@ -144,15 +144,16 @@ perlmutter$ module load contrib
 perlmutter$ module load upcxx
 
 perlmutter$ upcxx --version
-UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
+UPC++ version 2025.10.0  / gex-2025.8.0-0-ge3628f258
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
-Copyright (c) 2023, The Regents of the University of California,
+Copyright (c) 2025, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
-nvc++ 21.11-0 64-bit target on x86-64 Linux -tp zen2-64
-NVIDIA Compilers and Tools
-Copyright (c) 2021, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+g++-13 (SUSE Linux) 13.2.1 20240206 [revision 67ac78caf31f7cb3202177e6428a46d829b70f23]
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 perlmutter$ upcxx -O hello-world.cpp -o hello-world.x
 

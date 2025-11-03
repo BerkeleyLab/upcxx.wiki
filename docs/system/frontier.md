@@ -81,7 +81,7 @@ The `MODULEPATH` may change each time one loads a `PrgEnv-*` module, among
 others.  This could silently give the E4S SDK installs precedence over the ones
 documented here.  Consequently, it is advisable to check prior to loading a
 `upcxx` or `upcxx-hip` environment module, as follows.  A command such as
-`module --redirect show upcxx/2023.3.0 | grep -m1 /sw/frontier`
+`module --redirect show upcxx/2023.9.0 | grep -m1 /sw/frontier`
 will show the full path of the modulefile which would be loaded (*without*
 making changes to ones environment).  If the output does *not* begin with
 `/sw/frontier/ums/ums014/modulefiles`, then one should repeat `module load
@@ -166,16 +166,16 @@ previously, such as in one's shell startup files.
 frontier$ module load upcxx
 
 frontier$ upcxx --version
-UPC++ version 2023.9.0  / gex-2023.9.0-0-g5b1e532
+UPC++ version 2025.10.0  / gex-2025.8.0-0-ge3628f258
 Citing UPC++ in publication? Please see: https://upcxx.lbl.gov/publications
-Copyright (c) 2023, The Regents of the University of California,
+Copyright (c) 2025, The Regents of the University of California,
 through Lawrence Berkeley National Laboratory.
 https://upcxx.lbl.gov
 
-Cray clang version 15.0.0  (324a8e7de6a18594c06a0ee5d8c0eda2109c6ac6)
+Cray clang version 18.0.1  (ac9591613de6fa834bf54862b433bbc16834c13d)
 Target: x86_64-unknown-linux-gnu
 Thread model: posix
-InstalledDir: /opt/cray/pe/cce/15.0.0/cce-clang/x86_64/share/../bin
+InstalledDir: /opt/cray/pe/cce/18.0.1/cce-clang/x86_64/share/../bin
 
 frontier$ upcxx -O hello-world.cpp -o hello-world.x
 
