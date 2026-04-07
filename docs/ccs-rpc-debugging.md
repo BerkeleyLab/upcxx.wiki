@@ -4,12 +4,12 @@
 
 The purpose of this document is to give an overview of the debugging
 information produced by the cross-code segment (CCS) RPC feature (see
-[ccs-rpc.md](ccs-rpc.md) for a general overview).  Situations where CCS is
+[ccs-rpc](ccs-rpc) for a general overview).  Situations where CCS is
 require but not enabled and various errors from invalid usage of CCS will be
 covered.
 
 Linking with `-Wl,--build-id` is recommended when debugging a CCS-enabled
-application (see [debugging.md](debugging.md)). Otherwise, the debugger may
+application (see [debugging](debugging)). Otherwise, the debugger may
 modify the code segment, interfering with the ability for UPC++ to identify
 and verify code segments by their hashes. This link option will embed an
 invariant identifier at link-time. A segment in an executable or library

@@ -155,7 +155,7 @@ reverifying and continuing.
 Disabling CCS verification enforcement may be necessary for advanced use cases
 such as intentional asymmetry and heterogeneity.
 
-See [ccs-rpc-debugging.md](ccs-rpc-debugging.md) for practical examples of 
+See [ccs-rpc-debugging](ccs-rpc-debugging) for practical examples of 
 debugging CCS RPCs.
 
 ## Supported Configurations
