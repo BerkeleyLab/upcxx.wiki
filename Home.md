@@ -1,29 +1,23 @@
 # UPC++ Version 1.0
 
-### NEWS:
-
-A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
-
-**October 31, 2025**: A new UPC++ 2025.10.0 release is now available for download!
-
-------------
-
 ### Latest Stable Downloads:
 
-* [**UPC++ Implementation 2025.10.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-2025.10.0.tar.gz) (tar.gz)
+* [**UPC++ Implementation 2025.10.0**](https://github.com/BerkeleyLab/upcxx/releases/download/upcxx-2025.10.0/upcxx-2025.10.0.tar.gz) (tar.gz)
      * Contains everything you need to start using UPC++ on supported platforms
      * **Note:** Usage information for public installs of UPC\+\+ at certain computing centers
        is available [online](https://upcxx.lbl.gov/site).
      * Includes all of the documentation
-     * See [README.md](README), [ChangeLog.md](ChangeLog), and [INSTALL.md](INSTALL) 
+     * See [README](README), [ChangeLog](ChangeLog), and [INSTALL](INSTALL) 
 * [**UPC++ Programmer's Guide**](https://upcxx.lbl.gov/docs/html/guide.html) (online)
      * A gentle introduction to UPC++ with examples and descriptions.
-     * Also available in [PDF format](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2023.9.0.pdf)
-* [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2023.9.0.pdf) (PDF)
+     * Also available in [PDF format](https://github.com/BerkeleyLab/upcxx/releases/download/upcxx-2023.9.0/upcxx-guide-2023.9.0.pdf)
+* [**UPC++ Specification**](https://github.com/BerkeleyLab/upcxx/wiki/pubs/upcxx-spec-2023.9.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 * [**UPC++ Extras**](https://bitbucket.org/berkeleylab/upcxx-extras) (Repo)
      * Optional extensions, including a `dist_array` class template for scalable distributed arrays
      * Extended example codes and tutorial materials
+
+------------
 
 ### [Training Materials](Training)
 
@@ -40,6 +34,8 @@ A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available!
 ### [User Testimonials](Testimonials)
 
 * See what real users have to say about UPC++!
+
+------------
 
 ### Overview
 
