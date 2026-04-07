@@ -1,21 +1,15 @@
 # [UPC++ v1.0](Home) Training Materials
 
-### NEWS:
-
-A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available! ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)    
-
-**October 31, 2025**: A new UPC++ 2025.10.0 release is now available for download!
-
 ## Training Documents
 
 
 * Self-paced Programmer's Guide:
 
-    - [**UPC++ Programmer's Guide (HTML/web format)**](https://upcxx.lbl.gov/docs/html/guide.html)    [**(PDF format)**](https://bitbucket.org/berkeleylab/upcxx/raw/master/docs/guide.pdf)
+    - [**UPC++ Programmer's Guide (HTML/web format)**](https://upcxx.lbl.gov/docs/html/guide.html)    [**(PDF format)**](https://github.com/BerkeleyLab/upcxx/raw/refs/heads/master/docs/guide.pdf)
 
 * Formal Library Specification:
 
-    - [**UPC++ Specification**](https://bitbucket.org/berkeleylab/upcxx/raw/master/docs/spec.pdf)
+    - [**UPC++ Specification**](https://github.com/BerkeleyLab/upcxx/raw/refs/heads/master/docs/spec.pdf)
 
 * SC21 UPC++ Tutorial
     - [**Tutorial slides**](pubs/SC21-UPCXX-tutorial-slides.pdf)
@@ -23,16 +17,16 @@ A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available!
 
 * Other Useful Documentation:
 
-    - [**Basic compile and command-line instructions (README)**](README.md)
-    - [**UPC++ at NERSC, OLCF, and ALCF**](docs/site-docs)
-    - [**Debugging UPC++ programs**](docs/debugging.md)
+    - [**Basic compile and command-line instructions (README)**](README)
+    - [**UPC++ at NERSC, OLCF, and ALCF**](site-docs)
+    - [**Debugging UPC++ programs**](debugging)
     - [**Frequently Asked Questions (FAQ)**](FAQ)
-    - [**Software change history (ChangeLog)**](ChangeLog.md)
-    - [**Implementation-defined behavior**](docs/implementation-defined.md)
-    - [**Mixing UPC++ with MPI**](docs/mpi-hybrid.md)
-    - [**Mixing UPC++ with UPC**](docs/upc-hybrid.md)
-    - [**UPC++ with oversubscribed cores**](docs/oversubscription.md)
-    - [**UPC++ RPC into shared libraries**](docs/ccs-rpc.md)
+    - [**Software change history (ChangeLog)**](ChangeLog)
+    - [**Implementation-defined behavior**](implementation-defined)
+    - [**Mixing UPC++ with MPI**](mpi-hybrid)
+    - [**Mixing UPC++ with UPC**](upc-hybrid)
+    - [**UPC++ with oversubscribed cores**](oversubscription)
+    - [**UPC++ RPC into shared libraries**](ccs-rpc)
 
 * Introductory Research Paper:
 
@@ -40,7 +34,7 @@ A [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) is now available!
         * [**Talk slides**](pubs/ipdps19-upcxx-slides.pdf)
 
 For citation info and other publications, please see [**Publications**](Publications)    
-For user support, please see [**Contact Info**](Home#markdown-header-contact-info)
+For user support, please see [**Contact Info**](Home#contact-info)
 
 ## Video Tutorials from the [UPC++ YouTube Channel](https://upcxx.lbl.gov/youtube) (please subscribe!)
 
@@ -68,4 +62,4 @@ If you additionally need MPI support, there is also a larger ["full" variant of 
 ```bash
 docker run -it --rm upcxx/linux-amd64-full
 ```
-For details on hybrid programming with MPI, see [Mixing UPC++ with MPI](docs/mpi-hybrid.md).
+For details on hybrid programming with MPI, see [Mixing UPC++ with MPI](mpi-hybrid).
