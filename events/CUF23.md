@@ -22,7 +22,7 @@ A majority of HPC system users utilize scripting languages such as Python to pro
 
 ## Tutorial Videos 
 
-[![CUF23 Tutorial Videos](../img/tutorial-cuf23.png)](https://www.youtube.com/watch?v=yjpJwTOIppw&list=PLnnjACv-CMkEfWj9Os-t1ARCw8ooSGgLX&index=1 "Play CUF23 Tutorial Videos")
+[![CUF23 Tutorial Videos](img/tutorial-cuf23.png)](https://www.youtube.com/watch?v=yjpJwTOIppw&list=PLnnjACv-CMkEfWj9Os-t1ARCw8ooSGgLX&index=1 "Play CUF23 Tutorial Videos")
 
 
 ----

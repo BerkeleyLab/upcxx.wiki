@@ -1,6 +1,6 @@
 # Using UPC++ on ALCF Aurora
 
-![ALCF Aurora](../../img/system-aurora.jpg)
+![ALCF Aurora](img/system-aurora.jpg)
 
 This document is a continuous work-in-progress, intended to provide up-to-date
 information on a public install maintained by (or in collaboration with) the

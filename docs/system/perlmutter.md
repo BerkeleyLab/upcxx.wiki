@@ -1,6 +1,6 @@
 # Using UPC++ on NERSC Perlmutter
 
-![Perlmutter](../../img/system-perlmutter.jpg)
+![Perlmutter](img/system-perlmutter.jpg)
 
 This document is a continuous work-in-progress, intended to provide up-to-date
 information on a public install maintained by (or in collaboration with) the

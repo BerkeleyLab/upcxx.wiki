@@ -1,6 +1,6 @@
 # Using UPC++ on OLCF Frontier
 
-![OLCF Frontier](../../img/system-frontier.jpg)
+![OLCF Frontier](img/system-frontier.jpg)
 
 This document is a continuous work-in-progress, intended to provide up-to-date
 information on a public install maintained by (or in collaboration with) the
