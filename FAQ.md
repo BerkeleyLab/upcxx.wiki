@@ -17,7 +17,7 @@ For training materials to get started using UPC++, see the [UPC++ Training Page]
 
 ### What systems support UPC++?
 
-UPC++ runs on a variety of systems, ranging from laptops to custom supercomputers. The complete list of officially supported platforms (and C++ compilers) appears in the [UPC++ INSTALL document](INSTALL.md). This currently includes systems with x86_64, ARM64 and PowerPC64 architectures running Linux, macOS or Windows (with WSL). It's also been successfully used on other POSIX-like systems, despite not being officially supported.
+UPC++ runs on a variety of systems, ranging from laptops to custom supercomputers. The complete list of officially supported platforms (and C++ compilers) appears in the [UPC++ INSTALL document](INSTALL). This currently includes systems with x86_64, ARM64 and PowerPC64 architectures running Linux, macOS or Windows (with WSL). It's also been successfully used on other POSIX-like systems, despite not being officially supported.
 
 ---
 
@@ -29,7 +29,7 @@ There are several ways to access a working UPC++ environment:
 
 We maintain public installs of UPC++ at several DOE centers.
 
-See [UPC++ at NERSC, OLCF, and ALCF](docs/site-docs)
+See [UPC++ at NERSC, OLCF, and ALCF](site-docs)
 
 #### Download and install from source     
 
@@ -58,7 +58,7 @@ If you additionally need MPI support, there is also a larger ["full" variant of 
 ```bash
 docker run -it --rm upcxx/linux-amd64-full
 ```
-For details on hybrid programming with MPI, see [Mixing UPC++ with MPI](docs/mpi-hybrid.md).
+For details on hybrid programming with MPI, see [Mixing UPC++ with MPI](mpi-hybrid).
 
 ---
 
@@ -412,7 +412,7 @@ For details on `upcxx`, see [the guide section on Compiling UPC++ Programs](http
 For CMake projects, a UPCXX CMake package is provided in the installation directory. To use it in a CMake project, append the UPC++ installation directory to the `CMAKE_PREFIX_PATH` variable (`cmake ... -DCMAKE_PREFIX_PATH=/path/to/upcxx/install/prefix ...`), then use `find_package(UPCXX)` in the
 CMakeLists.txt file of the project.
 
-Some advanced use cases (notably when composing a hybrid of UPC++ with certain other parallel programming models) might require more manual control of the underlying compiler commands. For those use cases there is also a `upcxx-meta` script that directly supplies the relevant compiler flags, analogously to the `pkg-config` tool. For details on `upcxx-meta`, see [the README section](https://bitbucket.org/berkeleylab/upcxx/wiki/README#markdown-header-compiling-against-upc-in-makefiles).
+Some advanced use cases (notably when composing a hybrid of UPC++ with certain other parallel programming models) might require more manual control of the underlying compiler commands. For those use cases there is also a `upcxx-meta` script that directly supplies the relevant compiler flags, analogously to the `pkg-config` tool. For details on `upcxx-meta`, see [the README section](README#compiling-against-upc-in-makefiles).
 
 ---
 
@@ -432,13 +432,13 @@ For details on `upcxx-run` see [the guide section on Running UPC++ Programs](htt
 
 ### What is the best way to debug UPC++ programs?
 
-See [docs/debugging](docs/debugging.md) for tips on debugging UPC++ codes.
+See [docs/debugging](debugging) for tips on debugging UPC++ codes.
 
 ---
 
 ### How can I use Valgrind with UPC++?
 
-See [docs/debugging](docs/debugging.md) for information about using the Valgrind instrumentation framework in UPC++ programs.
+See [docs/debugging](debugging) for information about using the Valgrind instrumentation framework in UPC++ programs.
 
 ---
 
@@ -512,9 +512,9 @@ Sometimes job startup can fail with shared library loading errors of the form:
 
 These are especially likely to crop up in multi-node runs, where a job spawning program is starting processes across remote nodes on your behalf, but those processes might not see appropriate `LD_LIBRARY_PATH`/`LD_RUN_PATH` environment variables. There are many different possible causes for such errors, and the identity of the missing shared library is usually the best clue of how to proceed.
 
-One common case of the error above is configuring UPC++ with a GNU C++ compiler that is not the default compiler for the Linux distro, meaning the supporting shared libraries are not present in the loader's default shared library search path (e.g. `/lib64`). Please [see docs/local-gcc](docs/local-gcc) for tips on using UPC++ with a non-default GCC compiler on Linux.
+One common case of the error above is configuring UPC++ with a GNU C++ compiler that is not the default compiler for the Linux distro, meaning the supporting shared libraries are not present in the loader's default shared library search path (e.g. `/lib64`). Please [see docs/local-gcc](local-gcc) for tips on using UPC++ with a non-default GCC compiler on Linux.
 
-Similar issues can arise from configuring UPC++ to use a non-GNU compiler that is not fully integrated with the system programming environment. Please [see docs/alt-compilers](docs/alt-compilers) for tips on using UPC++ with non-GNU compilers on Linux.
+Similar issues can arise from configuring UPC++ to use a non-GNU compiler that is not fully integrated with the system programming environment. Please [see docs/alt-compilers](alt-compilers) for tips on using UPC++ with non-GNU compilers on Linux.
 
 Another common failure mode in multi-node runs is failures to find networking or GPU libraries, eg:
 
@@ -523,7 +523,7 @@ error while loading shared libraries: libfabric.so.1:
    cannot open shared object file: No such file or directory
 ```
 
-This particular failure can often be solved by configuring with `--enable-rpath`, which requests GASNet to add the link-time shared library locations to the executable RPATH. Alternatively most of the same solutions suggested for the C++ shared library in [docs/local-gcc](docs/local-gcc) can also be applied to other missing shared libraries.
+This particular failure can often be solved by configuring with `--enable-rpath`, which requests GASNet to add the link-time shared library locations to the executable RPATH. Alternatively most of the same solutions suggested for the C++ shared library in [docs/local-gcc](local-gcc) can also be applied to other missing shared libraries.
 
 ---
 
@@ -630,7 +630,7 @@ For details, see [the guide section on OpenMP Interoperability](https://upcxx.lb
 
 If exactly one thread per process ever makes UPC++ calls over the lifetime of the program, then yes. This is analogous to `MPI_THREAD_FUNNELED`, and is permitted under UPC++ threadmode=seq. However threadmode=seq does NOT allow UPC++ communication calls from multiple threads per process, *even* if those calls are serialized by the caller to avoid concurrency (the analog of `MPI_THREAD_SERIALIZED`).
 
-For more details on what is permitted in threadmode=seq [see docs/implementation-defined](https://bitbucket.org/berkeleylab/upcxx/wiki/docs/implementation-defined.md#markdown-header-upcxx_threadmodeseq-restrictions).
+For more details on what is permitted in threadmode=seq [see docs/implementation-defined](implementation-defined#upcxx_threadmodeseq-restrictions).
 
 ---
 
