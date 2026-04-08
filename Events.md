@@ -39,15 +39,15 @@ For more information, see [this coverage in HPCWire](https://doi.org/10.25344/S4
 
 * Slides are now available from this virtual event!
 
-**May 27, 2020**: [UPC++ Tutorial at ALCF](https://www.exascaleproject.org/event/alcf-ecp-upc-webinar/)
+**May 27, 2020**: [UPC++ Tutorial at ALCF](https://web.archive.org/web/20250506140200/https://www.exascaleproject.org/event/alcf-ecp-upc-webinar/)
 
 * [Video recording](https://www.youtube.com/watch?v=z38vIFlkbcA)
 
 **Feb 6, 2020**: [UPC++ Tutorial at ECP Annual Meeting](https://whova.com/embedded/session/aecm_202001/802126/)
 
-**Dec 16, 2019**: [UPC++ Tutorial at NERSC](https://www.exascaleproject.org/event/upcpp/)
+**Dec 16, 2019**: [UPC++ Tutorial at NERSC](https://web.archive.org/web/20250329173011/https://www.exascaleproject.org/event/upcpp/)
 
-**Nov 1, 2019**: [UPC++ Tutorial at NERSC](https://www.exascaleproject.org/event/upc/)
+**Nov 1, 2019**: [UPC++ Tutorial at NERSC](https://web.archive.org/web/20250412010827/https://www.exascaleproject.org/event/upc/)
 
 ---
 

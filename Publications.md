@@ -117,7 +117,7 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, February 2018.
 Poster at SuperComputing (SC17), November 2017.
 
 * "[**UPC and UPC++: Partitioned Global Address Space Languages**](pubs/ATPESC_2017_Yelick-Kamil.pdf)",  
-Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](https://extremecomputingtraining.anl.gov/archive/atpesc-2017/agenda-2017/), August 2017.  
+Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](https://web.archive.org/web/20241209130310/https://extremecomputingtraining.anl.gov/archive/atpesc-2017/agenda-2017/), August 2017.  
 [Video presentation](https://www.youtube.com/watch?v=e-p6eQeqyN8&list=PLGj2a3KTwhRZ27MGmWkskykQGsSPmrMi_#t=30m50s)
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](https://gasnet.lbl.gov/upcxx-ecp17-poster.pdf)",  
