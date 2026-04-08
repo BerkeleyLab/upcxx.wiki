@@ -2,14 +2,14 @@
 
 This is the ChangeLog for public releases of [UPC++](https://upcxx.lbl.gov).
 
-For information on using UPC++, see: [README.md](README.md)    
-For information on installing UPC++, see: [INSTALL.md](INSTALL.md)
+For information on using UPC++, see: [README.md](README)    
+For information on installing UPC++, see: [INSTALL.md](INSTALL)
 
 ### 2025.10.31: Release 2025.10.0
 
 * NEW: Experimental APIs for immediate-mode RPC communication, to help avoid 
   injection stalls in the presence of network congestion.
-    - See [docs/implementation-defined.md](docs/implementation-defined.md) for more details.
+    - See [docs/implementation-defined.md](implementation-defined) for more details.
 
 General features/enhancements: (see specification and programmer's guide for full details)
 
@@ -65,7 +65,7 @@ See the [UPC++ issue tracker](https://upcxx-bugs.lbl.gov) for status of known bu
 General features/enhancements: (see specification and programmer's guide for full details)
 
 * NEW: Experimental accelerated memory kinds support for Intel GPUs with HPE Slingshot-11
-    - See [INSTALL.md](INSTALL.md) for more information
+    - See [INSTALL.md](INSTALL) for more information
 * Reduce CPU overheads along the round-trip LPC return path in `persona::lpc()`
 * Reduce CPU overheads for some small `copy()` operations involving CUDA/HIP GPUs
 * New `*_device::uuid()` query for GPU hardware UUID
@@ -79,7 +79,7 @@ Infrastructure changes:
   range are silently raised or lowered to meet this requirement.
 * Support for an additional compiler family on HPE Cray EX systems:
     - Intel oneAPI compilers via PrgEnv-intel
-    - See [INSTALL.md](INSTALL.md) for details such as minimum versions.
+    - See [INSTALL.md](INSTALL) for details such as minimum versions.
 * Support for the Cray XC platform is now deprecated and will be removed in a
   future release.
 
@@ -138,7 +138,7 @@ Breaking changes:
 Improvements to GPU memory kinds:
 
 * NEW: Experimental support for Intel GPUs using oneAPI Level Zero, 
-  see [INSTALL.md](INSTALL.md) for details.
+  see [INSTALL.md](INSTALL) for details.
     - `configure --enable-ze` flag activates new `ze_device` memory kind
     - This memory kind implementation is currently reference-only and is
       believed to be functionally correct, but has not been tuned for performance.
@@ -174,7 +174,7 @@ Infrastructure changes:
 * Support for additional compiler families on HPE Cray EX systems:
     - AMD compilers via PrgEnv-amd and PrgEnv-aocc
     - Nvidia compilers via PrgEnv-nvidia and PrgEnv-nvhpc
-    - See [INSTALL.md](INSTALL.md) for details such as minimum versions.
+    - See [INSTALL.md](INSTALL) for details such as minimum versions.
 * AMD "AOCC" compilers 2.3+ are now supported on Linux/x86\_64 hosts.
 * UPC++ library build now outputs a GASNet-EX configuration summary near the end.
 * Integration with Berkeley UPC is now deprecated and may be removed in a future release.
@@ -235,7 +235,7 @@ General features/enhancements: (see specification and programmer's guide for ful
 
 * NEW: Memory kinds support for HPE Cray EX systems with AMD and NVIDIA GPUs
   now leverages GPUDirect RDMA (GDR) and ROCmRDMA acceleration technology on
-  supported networks.  See [INSTALL.md](INSTALL.md) for full details.
+  supported networks.  See [INSTALL.md](INSTALL) for full details.
 * `upcxx-run` verbosity levels have been adjusted, moving some of the spammier/non-scalable
   output to verbosity level three (i.e., `upcxx-run -vvv`).
 * Fixed several compatibility issues with the ROCm/HIP SDK
@@ -262,7 +262,7 @@ Serialization changes:
 Infrastructure changes:
 
 * Improved configure defaults have reduced the complexity of building
-  on an HPE Cray EX system.  See [INSTALL.md](INSTALL.md) for details.
+  on an HPE Cray EX system.  See [INSTALL.md](INSTALL) for details.
 * Added initial/experimental support for the RISC-V architecture.
   If you have an interest in this platform, please contact us!
 * The set of tests run by `make check` has been adjusted to improve coverage and balance.
@@ -331,7 +331,7 @@ Improvements to GPU memory kinds:
 This release features a number of synergistic improvements to the UPC++ memory kinds
 feature that supports efficient PGAS communication involving GPU memory buffers.
 
-* NEW: Memory kinds support for AMD GPUs using ROCm/HIP, see [INSTALL.md](INSTALL.md).
+* NEW: Memory kinds support for AMD GPUs using ROCm/HIP, see [INSTALL.md](INSTALL).
     New `configure --enable-hip` flag activates new `upcxx::hip_device` class.
     This includes accelerated support for `upcxx::copy()` using ROCmRDMA on 
     recent InfiniBand network hardware - see GASNet-EX documentation for details.
@@ -352,7 +352,7 @@ General features/enhancements: (see specification and programmer's guide for ful
 
 * Experimental support for making RPC calls to functions in executable code segments
   other than the core UPC++ application, such as those in dynamic libraries. For
-  more information, see [docs/ccs-rpc.md](docs/ccs-rpc.md).
+  more information, see [docs/ccs-rpc.md](ccs-rpc).
 * Performance improvements to `atomic_domain` operations using shared-memory bypass.
 * New query `upcxx::local_team_position()` provides job topology information
 * `team` and `atomic_domain<T>` are now DefaultConstructible and have a new `is_active()` query
@@ -365,7 +365,7 @@ Infrastructure changes:
     - Supports Slingshot-10 and Slingshot-11 NICs via GASNet-EX's
       experimental support for the OFI network API (aka "libfabric").
     - Supports PrgEnv-gnu and PrgEnv-cray.
-    - See [INSTALL.md](INSTALL.md) for instructions to enable the
+    - See [INSTALL.md](INSTALL) for instructions to enable the
       appropriate support for this platform.
 * Memory kinds implementation internals have been factored and restructured, simplifying
   the addition of new memory kinds in future releases.
@@ -410,7 +410,7 @@ Breaking changes:
 * UPC++ headers no longer have the undocumented side-effect of including `<cassert>`. 
   Users are highly encouraged to use `UPCXX_ASSERT()` instead, which offers
   more features and automatically tracks `UPCXX_CODEMODE`. 
-  See [docs/implementation-defined.md](docs/implementation-defined.md) for more details.
+  See [docs/implementation-defined.md](implementation-defined) for more details.
 * UPC++ headers no longer have the undocumented side-effect of including some
   system headers. User programs should directly include system headers they need.
 * Library classes `team`, `cuda_device`, `atomic_domain<T>` and `device_allocator<D>`
@@ -422,7 +422,7 @@ Breaking changes:
 * An active `device_allocator<Device>` object must now be deactivated prior to
   destruction, via either `Device::destroy()` or `device_allocator::destroy()`.
 * RPC calls across code segments must now use multi-segment CCS mode. Cases where
-  this "magically" worked are now prohibited. See [docs/ccs-rpc.md](docs/ccs-rpc.md)
+  this "magically" worked are now prohibited. See [docs/ccs-rpc.md](ccs-rpc)
   for more details.
 * The oldest-supported PGI compiler version is raised to 19.3 on all platforms.
 * `bench/cuda_microbenchmark` performance test renamed to `bench/gpu_microbenchmark`
@@ -449,7 +449,7 @@ shared memory bypass. For details, see: [doi:10.25344/S42C71](https://doi.org/10
   notification for improved performance.
 * New `UPCXX_DEFER_COMPLETION` macro for controlling whether `as_future()` and
   `as_promise()` request eager or deferred notification (see
-  [implementation-defined.md](docs/implementation-defined.md) for details).
+  [implementation-defined.md](implementation-defined) for details).
 * New overloads of fetching atomics that avoid overheads of non-empty futures
   and promises.
 * Performance improvements to contiguous RMA (`rput`, `rget`) using shared-memory bypass.
@@ -462,7 +462,7 @@ General features/enhancements: (see specification and programmer's guide for ful
 
 * `upcxx::rpc` and `upcxx::rpc_ff` calls that encounter shared heap exhaustion
   while allocating internal buffers will now throw an exception instead of crashing.
-  For details, see [implementation-defined.md](docs/implementation-defined.md)
+  For details, see [implementation-defined.md](implementation-defined)
 * New `team::create` factory constructs teams with less communication than `team::split`
   when each participant can enumerate the membership of its own new team.
 * The following future operations are now permitted before UPC++ initialization:
@@ -560,7 +560,7 @@ General features/enhancements: (see specification and programmer's guide for ful
 * On platforms with NVIDIA-branded CUDA devices and NVIDIA- or Mellanox-branded InfiniBand
   network adapters (such as OLCF Summit), `upcxx::copy()` uses GPUDirect RDMA
   (GDR) hardware support to offload RMA operations involving GPU memory.
-* See [INSTALL.md](INSTALL.md) for instructions to enable UPC++ CUDA support
+* See [INSTALL.md](INSTALL) for instructions to enable UPC++ CUDA support
   and for a list of detailed requirements and known issues.
 * New `shared_segment_{size,used}` queries return snapshots of the host shared segment
   size and utilization.
@@ -638,7 +638,7 @@ Breaking changes:
 * When compiling for the default "seq" threading mode, interprocess
   communication may only be initiated by the primordial thread, 
   and now additionally requires use of the master persona. 
-  For details, see [docs/implementation-defined.md](docs/implementation-defined.md).
+  For details, see [docs/implementation-defined.md](implementation-defined).
 * Array types are now prohibited as the element-type template argument to 
   `upcxx::new_` and `upcxx::new_array`.
 * The following *unspecified* identifiers, previously in the `upcxx` namespace,
@@ -669,7 +669,7 @@ This prototype is recommended for any users who want to exercise the memory kind
 feature with CUDA-enabled GPUs. All other UPC++ users are recommended to use the
 latest stable release.
 
-See [INSTALL.md](INSTALL.md) for instructions to enable UPC++ CUDA support
+See [INSTALL.md](INSTALL) for instructions to enable UPC++ CUDA support
 and for a list of caveats and known issues with the current GDR-accelerated
 implementation.
 
@@ -688,7 +688,7 @@ Requirements changes:
 
 * The PGI/NVIDIA C++ compiler is not supported in this prototype release, due to a
   known problem with the optimizer. Users are advised to use a supported version
-  of the Intel, GNU or LLVM/Clang C++ compiler instead. See [INSTALL.md](INSTALL.md)
+  of the Intel, GNU or LLVM/Clang C++ compiler instead. See [INSTALL.md](INSTALL)
   for details on supported compilers.
 
 Notable issues resolved
@@ -849,7 +849,7 @@ Infrastructure and requirements changes:
 * The `install` and `run-tests` scripts have been replaced with a `configure`
   script (with GNU autoconf-compatible options) and corresponding `make all`,
   `make check` and `make install` steps.
-  See [INSTALL.md](INSTALL.md) for step-by-step instructions.
+  See [INSTALL.md](INSTALL) for step-by-step instructions.
 * The minimum required GNU Make has risen from 3.79 to 3.80 (released in 2002).
 * There is no longer a requirement for Python2.7.  While `upcxx-run` still
   requires a Python interpreter, both Python3 and Python2 (>= 2.7.5) are
@@ -929,17 +929,17 @@ New features/enhancements: (see specification and programmer's guide for full de
   now required by the runtime, thus alleviating some pressure on the shared heap.
 * Environment variable `UPCXX_OVERSUBSCRIBED` has been added to control whether the 
   runtime should yield to OS (`sched_yield()`) within calls to `upcxx::progress()`).
-  See [docs/oversubscription.md](docs/oversubscription.md).
+  See [docs/oversubscription.md](oversubscription).
 * Release tarball downloads now embed a copy of GASNet-EX that is used by default during install.
   Git clones of the repo will still default to downloading GASNet-EX during install.
   The `GASNET` envvar can still be set at install time to change the default behavior.
-* A CMake module for UPC++ is now installed. See 'Using UPC++ with CMake' in [README.md](README.md)
+* A CMake module for UPC++ is now installed. See 'Using UPC++ with CMake' in [README.md](README)
 * `atomic_domain<float>` and `atomic_domain<double>` are now implemented
-* Interoperability support for Berkeley UPC's `-pthreads` mode, see [docs/upc-hybrid.md](docs/upc-hybrid.md)
+* Interoperability support for Berkeley UPC's `-pthreads` mode, see [docs/upc-hybrid.md](upc-hybrid)
 * New define `UPCXX_SPEC_VERSION` documents the implemented revision of the UPC++ specification
 
 Support has been added for the following compilers/platforms 
-(for details, see 'System Requirements' in [INSTALL.md](INSTALL.md)):
+(for details, see 'System Requirements' in [INSTALL.md](INSTALL)):
 
 * PGI v19.1+ on Linux/x86\_64
 * PGI v18.10+ on Linux/ppc64le
@@ -1008,13 +1008,13 @@ Embeds a GASNet-EX library that addresses the following notable issues
 
 New features/enhancements: (see specification and programmer's guide for full details)
 
-* Prototype Memory Kinds support for CUDA-based NVIDIA GPUs, see [INSTALL.md](INSTALL.md).
+* Prototype Memory Kinds support for CUDA-based NVIDIA GPUs, see [INSTALL.md](INSTALL).
     Note the CUDA support in this UPC++ release is a proof-of-concept reference implementation
     which has not been tuned for performance. In particular, the current implementation of
     `upcxx::copy` does not utilize hardware offload and is expected to underperform 
     relative to solutions using RDMA, GPUDirect and similar technologies.
     Performance will improve in an upcoming release.
-* Support for interoperability with Berkeley UPC, see [upc-hybrid.md](docs/upc-hybrid.md)
+* Support for interoperability with Berkeley UPC, see [upc-hybrid.md](upc-hybrid)
 * There is now an offline installer package for UPC++, for systems lacking connectivity
 * Barrier synchronization performance has been improved
 * Installer now defaults to more build parallelism, improving efficiency (see `UPCXX_MAKE`)
