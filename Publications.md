@@ -56,12 +56,12 @@ https://doi.org/10.1145/3144779.3169108
 
 * "[**Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**](https://sc23.conference-program.com/presentation/?id=tut156&sess=sess235)",     
 Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC23), November 12, 2023.    
-[More information](events/SC23)
+[More information](SC23)
 
 * "[**Virtual Tutorial: Introduction to High-Performance Parallel Distributed Computing using Chapel, UPC++ and Coarray Fortran**](https://go.lbl.gov/cuf23)",     
 ECP/OLCF/NERSC Tutorial, July 26-27, 2023.
 
-* "[**UPC++ Users Virtual Birds-of-a-Feather**](events/2023.2.BoF.md)", Feb 16, 2023.    
+* "[**UPC++ Users Virtual Birds-of-a-Feather**](2023.2.BoF)", Feb 16, 2023.    
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM23-Poster-Pagoda.pdf)",     
 Poster at Exascale Computing Project (ECP) Annual Meeting, Jan 2023.
@@ -71,7 +71,7 @@ Poster at Exascale Computing Project (ECP) Annual Meeting, May 2022.
 
 * "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](https://web.archive.org/web/20211126135142/https://sc21.supercomputing.org/presentation/?id=tut113&sess=sess215)",    
 Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC21), Nov 15, 2021.    
-[More information](events/SC21)
+[More information](SC21)
 
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](pubs/AHM21-Poster-Pagoda.pdf)",     
 Poster at Exascale Computing Project (ECP) Annual Meeting, April 2021.
@@ -81,9 +81,9 @@ Berkeley Lab CS Seminar, February 22, 2021.
 
 * "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](https://web.archive.org/web/20210121054520/https://sc20.supercomputing.org/presentation/?id=tut107&sess=sess277)",    
 Tutorial at the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC20), Nov 10, 2020.    
-[More information](events/SC20)
+[More information](SC20)
 
-* "[**UPC++ Users Interactive Webinar**](events/2020.8.BoF.md)", Aug 26, 2020.    
+* "[**UPC++ Users Interactive Webinar**](2020.8.BoF)", Aug 26, 2020.    
 [**Slides from the event**](https://drive.google.com/drive/folders/1jdWpBlq6KSt7fShvmt-KO58_HPGU2IzA)
 
 * "[**UPC++: An Asynchronous RMA/RPC Library for Distributed C++ Applications**](pubs/ALCF20-UPCXX-tutorial-slides.pdf)",    
