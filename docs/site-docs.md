@@ -6,8 +6,8 @@ installations and is not a guide to installing or programming UPC++.
 
 For other types of information:
 
-* General information about UPC++ and additional links, see: [README.md](../README.md)
-* Installing the UPC++ software, see: [INSTALL.md](../INSTALL.md)
+* General information about UPC++ and additional links, see: [README.md](README)
+* Installing the UPC++ software, see: [INSTALL.md](INSTALL)
 * Tutorial on programming with UPC++, see: [UPC++ Programmer's Guide](guide.pdf)
 * Formal details on UPC++ semantics, see: [UPC++ Specification](spec.pdf)
 

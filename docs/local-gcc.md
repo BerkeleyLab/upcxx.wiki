@@ -2,7 +2,7 @@
 
 Due to its use of C++11 features, UPC++ requires a fairly modern C++ compiler
 and associated standard library.  The minimum requirements are documented 
-in [README.md](../README.md).
+in [README.md](README).
 Unfortunately, not all current Linux distributions come with
 compilers that meet this minimum.  By default, Clang++ on Linux uses the
 libstdc++ of the default g++ and therefore is not a useful alternative.

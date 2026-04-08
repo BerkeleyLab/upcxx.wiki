@@ -193,7 +193,7 @@ Hello from 3 of 4
 ### CMake
 
 A `UPCXX` CMake package is provided in the UPC++ install on Frontier, as
-described in [README.md](../../README.md).  Thus with the `upcxx` environment
+described in [README.md](README).  Thus with the `upcxx` environment
 module loaded, CMake should "just work".
 
 ### Known Issues
@@ -237,7 +237,7 @@ communication-intensive UPC++ application, you can seek assistance using the
 
 ----
 
-[Information about UPC++ installs on other production systems](../site-docs.md)
+[Information about UPC++ installs on other production systems](site-docs)
 
 Please report any errors or omissions in the
 [issue tracker](https://upcxx-bugs.lbl.gov).

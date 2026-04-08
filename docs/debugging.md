@@ -115,7 +115,7 @@ some known-benign valgrind messages. These files are installed in the following 
 
 Finally, valgrind doesn't handle process/thread contention very efficiently,
 so regardless of system core count it's recommended to enable UPC++'s 
-[oversubscription support](oversubscription.md) to help reduce running time.
+[oversubscription support](oversubscription) to help reduce running time.
 
 Here's a complete example:
 

@@ -4,7 +4,7 @@ These instructions are for UPC\+\+ runtime maintainers only.
 
 THIS INTERNAL DOCUMENTATION IS NOT CAREFULLY MAINTAINED AND MAY BE OUT OF DATE.
 
-Software requirements are detailed in [INSTALL.md](../INSTALL.md).  
+Software requirements are detailed in [INSTALL.md](INSTALL).  
 Because we do not employ autoconf, automake or CMake, the requirements for
 maintainers of UPC\+\+ are no different than for the end-users.  However, the
 manner in which the tools might be used does differ.
@@ -32,7 +32,7 @@ available, but their use is deprecated.  Additionally, the legacy variable
 `GASNET_CONFIGURE_ARGS` is still honored, but all unrecognized options to
 the UPC\+\+ configure script are appended to it (giving them precedence).
 
-[INSTALL.md](../INSTALL.md) has more information on the `configure` options
+[INSTALL.md](INSTALL) has more information on the `configure` options
 supported for end-users while "Internal-Only Configuration Options", below,
 documents some unsupported ones.
 
@@ -172,7 +172,7 @@ Additional make targets:
   Runs or removes tests build by `dev-{tests,check}{,-opt,-debug}` targets.
 
 All make targets described here (as well as those documented for the end-user
-in [INSTALL.md](../INSTALL.md)) are intended to be parallel-make-safe (Eg `make
+in [INSTALL.md](INSTALL)) are intended to be parallel-make-safe (Eg `make
 -j<N> ...`).  Should you experience a failure with a parallel make, please
 report it as a bug.
 
