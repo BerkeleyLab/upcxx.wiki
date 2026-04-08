@@ -292,7 +292,7 @@ to be included in the generated `upcxx_config.hpp` or `gasnet.{debug,opt}.mak`
 files.  To be run, a script must be added to one of the variables
 `UPCXX_CONFIG_SCRIPTS` or `GASNET_CONFIG_SCRIPTS` in `bld/config.mak`.
 
-More details appear in [utils/config/README.md](https://bitbucket.org/berkeleylab/upcxx/src/master/utils/config/README.md).
+More details appear in [utils/config/README.md](https://github.com/BerkeleyLab/upcxx/blob/master/utils/config/README.md).
 
 #### To add tests or examples
 
@@ -388,7 +388,7 @@ value of `$PATH` when it is run.  In particular, use of `${0%.runcmd}` shown
 above is recommend to preserve any directory part in `$0` (which `basename`
 would remove, for instance).
 
-See [hello_via_shell.sh](https://bitbucket.org/berkeleylab/upcxx/src/master/test/hello_via_shell.sh) for an example script
+See [hello_via_shell.sh](https://github.com/BerkeleyLab/upcxx/blob/master/test/hello_via_shell.sh) for an example script
 demonstrating several of the best practices given above.
 
 #### To add tests that are intended to generate a compile error

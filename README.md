@@ -103,7 +103,7 @@ $($meta CXX) $($meta LDFLAGS) -o my-app my-app1.o my-app2.o -lm $($meta LIBS)
 ```
 
 For an example of a Makefile which builds UPC++ applications, look at
-[example/prog-guide/Makefile](https://bitbucket.org/berkeleylab/upcxx/src/master/example/prog-guide/Makefile). This directory also
+[example/prog-guide/Makefile](https://github.com/BerkeleyLab/upcxx/blob/master/example/prog-guide/Makefile). This directory also
 has code for running all the examples given in the programmer's guide. To use
 that `Makefile`, first set the `UPCXX_INSTALL` shell variable to the
 `<upcxx-install-path>`.

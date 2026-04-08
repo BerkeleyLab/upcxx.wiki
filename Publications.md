@@ -10,12 +10,12 @@ https://doi.org/10.25344/S4V88H
 [Talk slides](pubs/ipdps19-upcxx-slides.pdf)
 
 * Dan Bonachea, Amir Kamil.  
-"[**UPC++ v1.0 Specification, Revision 2023.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-spec-2023.9.0.pdf)",  
+"[**UPC++ v1.0 Specification, Revision 2023.9.0**](https://github.com/BerkeleyLab/upcxx/wiki/pubs/upcxx-spec-2023.9.0.pdf)",  
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001561). 15 Dec 2023.         
 https://doi.org/10.25344/S4J592
 
 * John Bachan, Scott B. Baden, Dan Bonachea, Johnny Corbino, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Daniel Waters.    
-"[**UPC++ v1.0 Programmer's Guide, Revision 2023.9.0**](https://bitbucket.org/berkeleylab/upcxx/downloads/upcxx-guide-2023.9.0.pdf)",  
+"[**UPC++ v1.0 Programmer's Guide, Revision 2023.9.0**](https://github.com/BerkeleyLab/upcxx/wiki/pubs/upcxx-guide-2023.9.0.pdf)",  
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001560). 14 Dec 2023.         
 https://doi.org/10.25344/S4P01J
 
