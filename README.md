@@ -25,16 +25,16 @@ use of the UPC++ software implementation.
 
 Other topics are covered in the following documents:
 
-* Installing the UPC++ software, see: [INSTALL.md](INSTALL.md)
+* Installing the UPC++ software, see: [INSTALL](INSTALL)
 * Tutorial on programming with UPC++, see: [UPC++ Programmer's Guide](docs/guide.pdf)
 * Formal details on UPC++ semantics, see: [UPC++ Specification](docs/spec.pdf)
-* Software change history of UPC++, see: [ChangeLog.md](ChangeLog.md)
-* Debugging UPC++ programs, see: [docs/debugging.md](docs/debugging.md)
-* Using UPC++ and MPI in the same program, see: [docs/mpi-hybrid.md](docs/mpi-hybrid.md).
-* Using UPC++ and UPC in the same program, see: [docs/upc-hybrid.md](docs/upc-hybrid.md).
-* Using UPC++ with oversubscribed cores, see: [docs/oversubscription.md](docs/oversubscription.md)
-* Implementation-defined behavior, see: [docs/implementation-defined.md](docs/implementation-defined.md) 
-* Using UPC++ with dynamic libraries, see: [docs/ccs-rpc.md](docs/ccs-rpc.md)
+* Software change history of UPC++, see: [ChangeLog](ChangeLog)
+* Debugging UPC++ programs, see: [docs/debugging](debugging)
+* Using UPC++ and MPI in the same program, see: [docs/mpi-hybrid](mpi-hybrid).
+* Using UPC++ and UPC in the same program, see: [docs/upc-hybrid](upc-hybrid).
+* Using UPC++ with oversubscribed cores, see: [docs/oversubscription](oversubscription)
+* Implementation-defined behavior, see: [docs/implementation-defined](implementation-defined) 
+* Using UPC++ with dynamic libraries, see: [docs/ccs-rpc](ccs-rpc)
 * Copyright notice and licensing agreement, see: [LICENSE.txt](LICENSE.txt)
 
 Usage information for public installs of UPC\+\+ at certain computing centers
@@ -150,7 +150,7 @@ influence which backend `upcxx-meta` selects:
   within the parameters set by the specification. The value `seq` adds
   thread-safety restrictions on the majority of upcxx routines (mostly that
   communication can only be initiated by a single thread) at the benefit of
-  lower library-internal overhead. See [docs/implementation-defined.md](docs/implementation-defined.md)
+  lower library-internal overhead. See [docs/implementation-defined](implementation-defined)
   for detailed requirements. The default value is always `seq`.
   
 * `UPCXX_CODEMODE=[opt|debug]`: `opt` is for highly compiler-optimized
@@ -186,7 +186,7 @@ See `upcxx-run -h` for a complete list of options.
 
 --------------------------------------------------------------------------
 The canonical version of this document is located here:
-    https://upcxx.lbl.gov/wiki/README.md
+    https://upcxx.lbl.gov/wiki/README
 
 For more information, please visit the [UPC++ home page](https://upcxx.lbl.gov)
 
