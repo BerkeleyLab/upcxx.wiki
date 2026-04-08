@@ -6,7 +6,7 @@ C++ standard library is not recent enough to meet the requirements of UPC++.
 
 Due to its use of C++11 features, UPC++ requires a fairly modern C++ compiler
 and associated standard library.  The minimum requirements are documented in
-[README.md](../README.md).  When using a non-GNU compiler, the default is most
+[README.md](README).  When using a non-GNU compiler, the default is most
 often to use the C++ standard library of `/usr/bin/g++`.  Unfortunately, not
 all current Linux distributions have a sufficiently recent `g++` to meet the
 requirements of UPC++.
@@ -40,7 +40,7 @@ approaches to override it:
 The "override" instructions can only ensure that a C++ compiler will use the
 correct header search path and linker search path.  That leaves the matter
 of the runtime linker (loader) search path to be dealt with.  The document
-[local-gcc.md](local-gcc.md) describes means to address runtime linking, and
+[local-gcc.md](local-gcc) describes means to address runtime linking, and
 the majority of the approaches described there are relevant to non-GNU C++
 compilers as well.  The sections below will clarify which.
 
@@ -87,7 +87,7 @@ in the absence of an explicit `--gcc-toolchain` option.
 ### Runtime Linker Search Path
 
 All approaches to control of the runtime linker search path given in
-[local-gcc.md](local-gcc.md) are also applicable to `clang++`.  This includes
+[local-gcc.md](local-gcc) are also applicable to `clang++`.  This includes
 static linking of compiler-dependent libraries, where `clang++` is command line
 compatible with `g++`.
 
@@ -164,7 +164,7 @@ location.
 ### Runtime Linker Search Path
 
 All approaches to control of the runtime linker search path given in
-[local-gcc.md](local-gcc.md) are also applicable to `icpc`.  This includes
+[local-gcc.md](local-gcc) are also applicable to `icpc`.  This includes
 static linking of compiler-dependent libraries, where `icpc` is command line
 compatible with `g++`.
 
@@ -269,7 +269,7 @@ invocation.
 ### Runtime Linker Search Path
 
 Nearly all approaches to control of the runtime linker search path given in
-[local-gcc.md](local-gcc.md) are also applicable to `pgc++`.  The exception is
+[local-gcc.md](local-gcc) are also applicable to `pgc++`.  The exception is
 static linking of compiler-dependent libraries, where `pgc++` is not command
 line compatible with `g++` and has no equivalent.
 
