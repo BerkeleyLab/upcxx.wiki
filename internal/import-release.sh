@@ -31,6 +31,15 @@ function fatal_error {
   exit 1
 }
 
+fatal_error "This script has not been updated for github-based release and wiki"
+# TODO: Internal markdown links on github have inconsistent requirements:
+# In the source tree:
+#  * internal links must INCLUDE relative path and INCLUDE .md suffix
+# In the wiki: 
+#  * directory structure of all markdown files is effectively flattended to top level
+#  * internal links must EXCLUDE relative path and EXCLUDE .md suffix
+
+
 echo "Importing BRANCH=$BRANCH from REPO=$REPO"
 set -e
 if [ ! -d .git ] ; then
