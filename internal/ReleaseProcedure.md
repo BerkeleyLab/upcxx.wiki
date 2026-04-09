@@ -1,3 +1,5 @@
+# WARNING: Has not been fully updated for github hosting
+
 * [UPCXX nightly test results](https://upc-bugs.lbl.gov/upc_tests/index.php?date=newest&opt_dbg=both&branch=ALL&failtype_inc=Exclude&keyword_cnt=5&keyword%5B%5D=upcxx)
 
 1. Verify that GitLab/pushbuild CI is passing on all supported platforms
@@ -32,7 +34,7 @@
 1. Update ChangeLog 
     1. Review list of commits looking for any user-facing bug-fixes, improvements or breaking changes not represented
     1. Sort issue list by issue number
-    1. If needed, update spec links for past release sections.  Specifically, if `docs/spec.pdf` is being updated for this release, then older "conforms to" sections need to change to point to versioned PDFs in bitbucket `downloads/`.
+    1. If needed, update spec links for past release sections.  Specifically, if `docs/spec.pdf` is being updated for this release, then older "conforms to" sections need to change to point to versioned PDFs in <https://github.com/BerkeleyLab/upcxx/wiki/pubs/>.
     1. Insert excerpt of recent GASNet-EX improvements impacting UPC++
 1. Update configure default URL to point at EX release tarball. This should look like: 
      `https://gasnet.lbl.gov/EX/GASNet-YYYY.M.P.tar.gz`    
@@ -94,12 +96,12 @@
     `git push origin upcxx-YYYY.M.P`
     1. Consider also merging upcxx-extras develop branch to master, and tagging as `upcxx-extras-YYYY.MM.DD`
 1. Review and revise the release announcement  
-1. Navigate to the [wiki](https://bitbucket.org/berkeleylab/upcxx/wiki/browse/) and git clone it to your local system
+1. Navigate to the [wiki](https://github.com/BerkeleyLab/upcxx/wiki/) and git clone it to your local system
 1. Add any new publications (eg updated spec or guide) to  
     wiki/Publications.md  
     wiki/pagoda.bib  
     wiki/pubs/*.pdf  
-1. ~~~Update the [GASNet-EX version table](http://upcxx.lbl.gov/wiki/GASNet-EX%20Version%20Table) in the wiki~~~
+1. OBSOLETE: Update the [GASNet-EX version table](http://upcxx.lbl.gov/wiki/GASNet-EX%20Version%20Table) in the wiki
 1. Update all 3 issue trackers: add this release to Versions, next one to Milestones and as default Milestone    
 1. Update NEWS and Download sections of wiki/Home.md with info on the new release download, including links
 1. Update NEWS and Previous Releases sections of wiki/Events.md, with info on the new and previous releases, respectively
@@ -113,8 +115,8 @@
         3. cvs up this directory and upcxx directory on the backup webservers
     1. Ask Dan to run deadlinkchecker scan on the updated site
     1. Run an [W3C link check on the guide](https://validator.w3.org/checklink?uri=https%3A%2F%2Fupcxx.lbl.gov%2Fdocs%2Fhtml%2Fguide.html&hide_redirects=on&hide_type=all&depth=&check=Check) to validate internal linkage (ignore warnings about "data URIs")
-    1. Run an [W3C link check on the FAQ](https://validator.w3.org/checklink?uri=https%3A%2F%2Fbitbucket.org%2Fberkeleylab%2Fupcxx%2Fwiki%2FFAQ%3Fiframe%3Dtrue%26spa%3D0&hide_redirects=on&hide_type=all&depth=&check=Check) to validate anchor linkage to the guide
-    1. Run an [W3C link check on INSTALL](https://validator.w3.org/checklink?uri=https%3A%2F%2Fbitbucket.org%2Fberkeleylab%2Fupcxx%2Fwiki%2FINSTALL%3Fiframe%3Dtrue%26spa%3D0&hide_redirects=on&hide_type=all&depth=&check=Check) to validate anchor linkage
+    1. Run an [W3C link check on the FAQ](https://validator.w3.org/checklink?uri=https%3A%2F%2Fgithub.com%2FBerkeleyLab%2Fupcxx%2Fwiki%2FFAQ&hide_redirects=on&hide_type=all&depth=&check=Check) to validate anchor linkage to the guide
+    1. Run an [W3C link check on INSTALL](https://validator.w3.org/checklink?uri=https%3A%2F%2Fgithub.com%2FBerkeleyLab%2Fupcxx%2Fwiki%2FINSTALL&hide_redirects=on&hide_type=all&depth=&check=Check) to validate anchor linkage
 1. Add md5sum of each download (code, guide, spec) to announcement
 1. Send the announcement
     To: upcxx@googlegroups.com, upcxx-announce@lbl.gov
