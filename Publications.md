@@ -123,7 +123,7 @@ Presentation at [Argonne Training Program on Extreme-Scale Computing (ATPESC)](h
 * "[**UPC++ and GASNet: PGAS Support for Exascale Apps and Runtimes**](https://gasnet.lbl.gov/upcxx-ecp17-poster.pdf)",  
 Poster at Exascale Computing Project (ECP) Annual Meeting, January 2017. 
 
-## [UPC++ v0.1 Publications](https://bitbucket.org/pagoda-archive/legacy-upcpp/wiki/Publications) ##
+## [UPC++ v0.1 Publications](https://web.archive.org/web/20250521152341/https://bitbucket.org/pagoda-archive/legacy-upcpp/wiki/Publications)
 
 # GASNet / GASNet-EX : Selected Publications and Presentations ([BibTeX file](pagoda.bib))
 [GASNet-EX](https://gasnet.lbl.gov) is the communications runtime used by UPC++.     
