@@ -99,7 +99,6 @@ This page exists to hold a list of links for regular scanning by our link checki
 * <https://go.lbl.gov/sc22-flang-testing>
 * <https://go.lbl.gov/pagoda-sc22-roundtable>
 * <https://go.lbl.gov/sc23>
-* <https://go.lbl.gov/sc23-slack>
 * <https://go.lbl.gov/sc23-repo>
 * <https://go.lbl.gov/sc23.zip>
 * <https://go.lbl.gov/sc23.tar.gz>

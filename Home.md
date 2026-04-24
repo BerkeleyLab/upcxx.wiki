@@ -111,6 +111,6 @@ Advanced Scientific Computing Research (ASCR) program of the U.S. Department of 
 
 ### Contact Info
 * [UPC++ Issue Tracker](https://upcxx-bugs.lbl.gov) - Bug reporting, feature requests, etc
-* [UPC++ Support Slack](https://join.slack.com/t/upcxx/signup) - Real-time support discussions ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)
+* [UPC++ Support Slack](https://go.lbl.gov/upcxx-slack) - Real-time support discussions ([email us](mailto:gasnet-staff@lbl.gov) if you need a workspace invite)
 * [UPC++ Support Forum](https://groups.google.com/g/upcxx) ([email](mailto:upcxx@googlegroups.com)) - Email-based forum where you may ask questions or browse prior discussions
 * [Staff email](mailto:pagoda@lbl.gov) - for private communication or non-technical questions

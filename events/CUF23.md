@@ -141,7 +141,7 @@ However, we strongly recommend use of `bash` for this training event.
     + [cuf23.tar.gz](https://go.lbl.gov/cuf23.tar.gz) (gzip-compressed tar archive)
     + [cuf23.zip](https://go.lbl.gov/cuf23.zip) (Zip archive)
     + Browsable [git repository](https://go.lbl.gov/cuf23-repo)
-* [Slack workspace](https://upcxx.slack.com/) for discussion and support
+* [Slack workspace](https://go.lbl.gov/upcxx-slack) for discussion and support
 
 ### Chapel Resources
 
