@@ -5,7 +5,7 @@
 
 * Self-paced Programmer's Guide:
 
-    - [**UPC++ Programmer's Guide (HTML/web format)**](https://upcxx.lbl.gov/docs/html/guide.html)    [**(PDF format)**](https://github.com/BerkeleyLab/upcxx/raw/refs/heads/master/docs/guide.pdf)
+    - [**UPC++ Programmer's Guide**](https://upcxx.lbl.gov/docs/html/guide.html)
 
 * Formal Library Specification:
 

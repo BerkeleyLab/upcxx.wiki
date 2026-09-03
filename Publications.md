@@ -15,9 +15,10 @@ Lawrence Berkeley National Laboratory Tech Report (LBNL-2001561). 15 Dec 2023.
 https://doi.org/10.25344/S4J592
 
 * John Bachan, Scott B. Baden, Dan Bonachea, Johnny Corbino, Max Grossman, Paul H. Hargrove, Steven Hofmeyr, Mathias Jacquelin, Amir Kamil, Brian van Straalen, Daniel Waters.    
-"[**UPC++ v1.0 Programmer's Guide, Revision 2023.9.0**](https://github.com/BerkeleyLab/upcxx/wiki/pubs/upcxx-guide-2023.9.0.pdf)",  
+"[**UPC++ v1.0 Programmer's Guide, Revision 2023.9.0**](https://upcxx.lbl.gov/docs/html/guide.html)",
 Lawrence Berkeley National Laboratory Tech Report (LBNL-2001560). 14 Dec 2023.         
-https://doi.org/10.25344/S4P01J
+https://doi.org/10.25344/S4P01J    
+*Note: the PDF version of the Guide is suitable for printing, but the [online version](https://upcxx.lbl.gov/docs/html/guide.html) should be preferred for reference purposes*
 
 * [Older revisions of the UPC++ v1.0 Specification and Programmer's Guide](https://bitbucket.org/berkeleylab/upcxx/downloads/)
 

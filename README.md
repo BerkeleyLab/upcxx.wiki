@@ -26,7 +26,7 @@ use of the UPC++ software implementation.
 Other topics are covered in the following documents:
 
 * Installing the UPC++ software, see: [INSTALL](INSTALL)
-* Tutorial on programming with UPC++, see: [UPC++ Programmer's Guide](docs/guide.pdf)
+* Tutorial on programming with UPC++, see: [UPC++ Programmer's Guide](https://upcxx.lbl.gov/docs/html/guide.html)
 * Formal details on UPC++ semantics, see: [UPC++ Specification](docs/spec.pdf)
 * Software change history of UPC++, see: [ChangeLog](ChangeLog)
 * Debugging UPC++ programs, see: [docs/debugging](debugging)

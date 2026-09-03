@@ -10,7 +10,6 @@
      * See [README](README), [ChangeLog](ChangeLog), and [INSTALL](INSTALL) 
 * [**UPC++ Programmer's Guide**](https://upcxx.lbl.gov/docs/html/guide.html) (online)
      * A gentle introduction to UPC++ with examples and descriptions.
-     * Also available in [PDF format](https://github.com/BerkeleyLab/upcxx/releases/download/upcxx-2023.9.0/upcxx-guide-2023.9.0.pdf)
 * [**UPC++ Specification**](https://github.com/BerkeleyLab/upcxx/wiki/pubs/upcxx-spec-2023.9.0.pdf) (PDF)
      * Formal specification of the UPC++ library interface.
 * [**UPC++ Extras**](https://bitbucket.org/berkeleylab/upcxx-extras) (Repo)

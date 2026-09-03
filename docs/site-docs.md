@@ -8,7 +8,7 @@ For other types of information:
 
 * General information about UPC++ and additional links, see: [README.md](README)
 * Installing the UPC++ software, see: [INSTALL.md](INSTALL)
-* Tutorial on programming with UPC++, see: [UPC++ Programmer's Guide](guide.pdf)
+* Tutorial on programming with UPC++, see: [UPC++ Programmer's Guide](https://upcxx.lbl.gov/docs/html/guide.html)
 * Formal details on UPC++ semantics, see: [UPC++ Specification](spec.pdf)
 
 This documentation is a continuous work-in-progress, intended to provide
