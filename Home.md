@@ -1,4 +1,4 @@
-# UPC++ Version 1.0
+# UPC++ Version 1.0 <img src="img/upcxx-orange-clear.gif" alt="UPC++ Logo" height="60" align="right"> 
 
 ### Latest Stable Downloads:
 
