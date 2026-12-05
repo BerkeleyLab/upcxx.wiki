@@ -1,4 +1,4 @@
-# [UPC++ v1.0](Home) Events
+# [UPC++ v1.0](Home) Events [<img src="img/upcxx-orange-clear.gif" height="60" align="right">](Home)
 
 ## Upcoming Events:
 

@@ -1,4 +1,4 @@
-# UPC++ v1.0 Testimonials #
+# [UPC++ v1.0](Home) Testimonials [<img src="img/upcxx-orange-clear.gif" height="60" align="right">](Home)
 
 Below are some testimonials from users of the [UPC++ library](https://upcxx.lbl.gov)
 

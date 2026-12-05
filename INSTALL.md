@@ -1,4 +1,4 @@
-# UPC\+\+ Installation #
+# [UPC++ v1.0](Home) Installation [<img src="img/upcxx-orange-clear.gif" height="60" align="right">](Home)
 
 This file documents software installation of [UPC++](https://upcxx.lbl.gov).
 

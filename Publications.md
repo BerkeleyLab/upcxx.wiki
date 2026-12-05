@@ -1,4 +1,4 @@
-# UPC++ v1.0 Publications #
+# [UPC++ v1.0](Home) Publications [<img src="img/upcxx-orange-clear.gif" height="60" align="right">](Home)
 
 ## UPC++ Primary Publications and Documents ([BibTeX file](pagoda.bib))
 Please use the following information for citations:

@@ -1,4 +1,4 @@
-## ChangeLog
+# [UPC++ v1.0](Home) ChangeLog [<img src="img/upcxx-orange-clear.gif" height="60" align="right">](Home)
 
 This is the ChangeLog for public releases of [UPC++](https://upcxx.lbl.gov).
 

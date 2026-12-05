@@ -1,4 +1,4 @@
-# [UPC++ v1.0](Home) Training Materials
+# [UPC++ v1.0](Home) Training Materials [<img src="img/upcxx-orange-clear.gif" height="60" align="right">](Home)
 
 ## Training Documents
 

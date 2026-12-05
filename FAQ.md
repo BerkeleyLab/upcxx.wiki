@@ -1,4 +1,4 @@
-# UPC\+\+ FAQs
+# [UPC++ v1.0](Home) FAQs [<img src="img/upcxx-orange-clear.gif" height="60" align="right">](Home)
 
 Below are some Frequently Asked Questions (FAQs) for UPC++.
 
